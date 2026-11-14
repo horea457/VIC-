@@ -1,141 +1,45 @@
-# Allied Healthcare International (AHCI) — 2010-05-12 VIC Long
+# Allied Healthcare International (AHCI) — 2010-05-12 매수 아이디어
 
-> **Idea unit:** 2010-05-12 Allied Healthcare International common equity Long.
-> **Research as-of:** 2026-09-21. 원 SQL Long과 실제 방향이 일치한다.
+**판정:** 강한 성공. 인수로 주당 가치 실현. 작성자 SpocksBrainX.
 
----
+**아이디어 유형:** 장기 계약이 있는 돌봄 서비스 저평가.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Allied Healthcare International / AHCI |
-| VIC 게시일 / 작성자 | 2010-05-12 / SpocksBrainX |
-| 실제 방향 | Common equity Long |
-| implied 당시 가격 | 약 **$2.49** |
-| cash/share | 약 **$0.92** |
-| cash | 약 **$41m** |
-| debt | **none** |
-| trailing FCF yield on ex-cash market cap | 약 **16%** |
-| recurring revenue | 약 **84%**, 3~5 year agreements |
-| key mix | homecare growth / staffing decline |
-| terminal event | Saga acquisition |
-| takeout price | **$3.90 cash/share** |
-| approximate gross return | **+56~57%** |
-| 최종 판정 | **강한 성공 — cash-rich recurring-care platform sold strategically** |
+2011년 Saga가 주당 $3.90에 현금 인수했다. 기존 분석이 역산한 진입가 약 $2.49와 비교한 비용 전 수익률은 약 56~57%다.
 
-> **결론:** 2010 follow-up은 2009 $1.20 idea보다 가격이 많이 올랐지만, cash $0.92/share와 no debt를 제외하면 trailing FCF yield가 약 16%이고 매출의 84%가 3~5년 계약에 기반해 여전히 싸다고 봤다. management의 cash use는 답답했지만 2011 Saga가 $3.90/share 현금에 회사를 인수하면서 value가 외부 buyer를 통해 실현됐다. implied entry 약 $2.49 기준 gross return은 약 **56~57%**다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문 투자논지
+Allied Healthcare는 돌봄 서비스를 제공했고 매출의 84%가 3~5년 계약에서 나왔다. 2009년 제안 이후 주가가 올랐지만, 부채 없이 주당 현금 $0.92를 보유한 점을 반영하면 과거 잉여현금흐름이 사업 가격의 약 16%라고 봤다.
 
-원문:
-- cash $41m / $0.92 share
-- no debt
-- market cap의 약 37%가 cash
-- ex-cash FCF yield ~16%
-- 84% recurring revenue
-- homecare growth
-- temporary staffing secular decline
-- acquisition or strategic action optionality
+장기 계약이 현금을 유지하고 그 현금이 주주에게 돌아오거나 인수 매력으로 작용하면 매수가 정당화됐다. 회사가 현금을 활용하는 속도는 불확실했다.
 
-을 제시했다.
+## 투자 성과
 
----
+게시일로부터 1개월·6개월·1년·3년·5년의 일관된 가격 시계열은 확보하지 못했다. 위 성과는 확인 가능한 시점과 지급 조건을 기준으로 했다.
 
-## 2. Claim Map
+## 실제로 벌어진 일
 
-### C1. cash downside protection — **강한 성공**
-balance sheet가 strategic value의 큰 일부였다.
+FY2010 영업이익은 $1,350만이었다. 영업현금흐름 $1,600만에서 설비투자 $280만을 빼면 $1,320만이었다. [1]
 
-### C2. homecare grows while staffing shrinks — **성공**
-mix transition이 계속 진행됐다.
+Saga는 2011년 7월 현금 인수를 발표했고 10월 20일 종결됐다. [2][3]
 
-### C3. recurring-contract quality — **강한 성공**
-buyer가 stable homecare platform에 premium을 지급했다.
+## 왜 성공하거나 실패했나
 
-### C4. management capital allocation concern — **우회적으로 해결**
-내부 M&A보다 외부 strategic buyer가 cash와 franchise를 인수했다.
+현금이 많은 계약형 사업의 저평가 논지: 맞음. 가치는 회사 내부의 현금 집행보다 외부 인수로 실현됐다.
 
-### C5. rerating — **강한 성공**
-$3.90 cash takeout.
+## 비슷한 아이디어를 다시 본다면
 
----
+장기 계약을 근거로 매수할 때는 계약 갱신과 남은 현금 사용처까지 따져야 한다.
 
-## 3. 실제 경로
+## 비슷한 사례
 
-| 시점 | 사건 |
-|---|---|
-| 2010-05 | VIC Long, implied ~$2.49 |
-| 2010~11 | cash-rich homecare strategy 지속 |
-| 2011-07-29 | Saga deal announced |
-| 2011-10-20 | deal completed |
-| consideration | **$3.90 cash/share** |
+기존 분석은 2009년 Allied Healthcare의 약 $1.20 매수 제안을 언급했다. 2010년은 이미 가격이 오른 뒤에도 현금과 기존 계약을 감안하면 저평가됐다는 후속 제안이었다.
 
----
+## 근거 자료
 
-## 4. Payoff
-
-cash/share가 market cap의 약 37%라는 원문으로 implied price:
-
-**$0.92 / 0.37 ≈ $2.49**
-
-따라서 approximate return:
-
-**$3.90 / $2.49 - 1 ≈ +56.6%**
-
----
-
-## 5. 2009 vs 2010 Vintage
-
-| 항목 | 2009 | 2010 |
-|---|---|---|
-| entry | $1.20 | ~$2.49 |
-| cash | attractive | $0.92/share |
-| thesis | crisis mispricing | quality + cash + FCF |
-| exit | $3.90 | $3.90 |
-| return | +225% | ~+57% |
-
-같은 terminal event라도 **entry price가 expected IRR을 결정**한다.
-
----
-
-## 6. 재사용 가능한 교훈
-
-1. follow-up idea는 같은 회사라도 entry multiple을 다시 계산한다.
-2. recurring revenue는 계약기간·counterparty quality까지 본다.
-3. cash-rich small cap은 management가 cash를 못 쓰면 M&A target이 될 수 있다.
-4. business mix transition은 growing segment와 shrinking segment를 분리한다.
-5. 같은 exit라도 entry price가 2배면 return은 완전히 달라진다.
-
----
-
-## 7. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Cash/FCF thesis | 강한 성공 |
-| Recurring revenue | 강한 성공 |
-| Strategic optionality | 강한 성공 |
-| Security outcome | 강한 성공 |
-| Thesis score | 9.3/10 |
-| Process score | 9.8/10 |
-| 종합 | **강한 성공 — implied ~$2.49→$3.90 cash** |
-
-### 한 문장 교훈
-
-> **좋은 회사의 두 번째 투자에서는 회사보다 새 진입가격이 더 중요하다.**
-
----
-
-## 8. Sources / Validation Notes
-
-1. VIC original / uploaded SQL, 2010-05-12.
-2. Saga acquisition announcement: https://www.sec.gov/Archives/edgar/data/890634/000095012311070268/c20624exv99w1.htm
-3. Acquisition completion: https://www.sec.gov/Archives/edgar/data/890634/000095012311090979/c23516exv99w1.htm
-
-### 데이터 품질
-- T0 thesis: **A**
-- implied entry: **B/A-**
-- takeout: **A**
+1. <https://www.sec.gov/Archives/edgar/data/0000890634/000095012310111337/c09389exv99w1.htm>
+2. <https://www.sec.gov/Archives/edgar/data/890634/000095012311070268/c20624exv99w1.htm>
+3. <https://www.sec.gov/Archives/edgar/data/890634/000095012311090979/c23516exv99w1.htm>

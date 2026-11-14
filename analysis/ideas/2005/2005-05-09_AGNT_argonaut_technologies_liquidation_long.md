@@ -1,142 +1,44 @@
-# Argonaut Technologies (AGNT) — 2005-05-09 VIC Liquidation Long
+# Argonaut Technologies (AGNT) — 2005-05-09 청산 지분 매수 아이디어
 
-> **Idea unit:** 2005-05-09 Argonaut Technologies common equity liquidation Long.
-> **Research as-of:** 2026-09-18. 원 SQL Long과 실제 방향이 일치한다.
+**판정:** 주요 촉매는 성공. 최종 청산 회수는 일부만 검증. 작성자 valuearb856.
 
----
+**아이디어 유형:** 자산 매각과 청산 분배.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Argonaut Technologies / AGNT |
-| VIC 게시일 / 작성자 | 2005-05-09 / valuearb856 |
-| 실제 방향 | Liquidation Long |
-| 당시 implied price | 약 **$0.91** (원문의 8~20% return range에서 역산) |
-| management liquidation range | **$0.98~$1.10** |
-| first expected distribution | **$0.70** |
-| asset buyer | Biotage AB |
-| shareholder vote | **2005-06-01 승인** |
-| actual first distribution | **$0.70/share** |
-| additional company estimate | **$0.28~0.32** after initial distribution |
-| Nasdaq delisting | **2005-07-08** |
-| 최종 판정 | **catalyst 성공 / 최종 liquidation recovery는 공개자료로 완전 검증 불가** |
+주주 승인을 받은 뒤 2005년 7월 첫 분배금 $0.70을 지급했다. 회사는 당시 추가로 $0.28~0.32를 예상했다. 상장 등록을 끝낸 이후의 최종 지급 장부가 없어 전체 수익률은 확인하지 못했다.
 
-> **결론:** 원문은 operating-business turnaround가 아니라 이미 합의된 Biotage asset sale과 뒤이은 liquidation을 샀다. 주주승인은 예정대로 이뤄졌고 회사는 2005년 7월 실제로 **$0.70/share**를 첫 현금분배했다. 당시 회사는 추가 $0.28~0.32를 예상했다. 다만 deregistration 뒤 최종 모든 분배를 공개 SEC 자료만으로 완전 복원하기 어렵기 때문에 exact realized IRR은 만들지 않는다. **첫 catalyst와 downside mechanics는 성공**, final recovery는 부분 검증 상태다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 회사 Identity
+Argonaut Technologies가 합의한 Biotage 자산 매각 뒤 남는 현금을 주주에게 돌려주는 상황을 샀다. 주주 승인과 매각을 거쳐 선순위 비용과 부채를 충당한 뒤, 주당 현금 분배가 매입가를 넘으면 수익이 난다.
 
-Argonaut Technologies는 pharmaceutical/life-science R&D용:
-- chemistry consumables,
-- instruments,
-- drug-development tools
+예상 수익률에서 역산한 매수가는 약 $0.91이었다. 첫 분배는 가까운 촉매였지만 남은 돈은 채무·충당금과 청산 처리에 걸리는 시간에 따라 달라졌다.
 
-을 제공했다.
+## 투자 성과
 
-Biotage는 2005 chemistry consumables business와 관련 assets를 인수했다.
+게시일로부터 1개월·6개월·1년·3년·5년의 일관된 가격 시계열은 확보하지 못했다. 위 성과는 확인 가능한 시점과 지급 조건을 기준으로 했다.
 
-이 회사를 Argonaut Group 보험사와 혼동하면 안 된다.
+## 실제로 벌어진 일
 
----
+Biotage가 공개한 인수 대상 부문의 2004년 매출은 약 1억 스웨덴크로나였다. [1]
 
-## 2. 원문 투자논지
+Nasdaq은 2004년 10월 최소 입찰가 $1.00 요건을 충족하지 못했다고 통보했다. [2]
 
-원문은 매우 단순했다.
+## 왜 성공하거나 실패했나
 
-- liquidation value $0.98~1.10
-- deal break risk 낮음
-- 6월 1일 shareholder vote
-- 첫 distribution $0.70
-- 대부분 자본이 3개월 안에 돌아옴
-- low liquidity라 position size 제한
+매각 승인과 첫 분배 논지: 맞음. 추가 분배와 최종 수익률: 확인 불가.
 
-즉 alpha source는 **discount-to-liquidation-value + short duration**이었다.
+## 비슷한 아이디어를 다시 본다면
 
----
+청산은 첫 지급과 마지막 지급을 별도 사건으로 놓고, 최종 충당금이 풀리는 날짜까지 고려해야 한다.
 
-## 3. Claim Map
+## 비슷한 사례
 
-### C1. Biotage deal closes — **성공**
-주주들이 asset sale을 승인했다.
+기존 분석에 적힌 사례 없음.
 
-### C2. first distribution $0.70 — **정확히 성공**
-2005년 7월 $0.70/share 지급.
+## 근거 자료
 
-### C3. additional $0.28~0.32 — **당시 회사 추정 확인**
-최종 모든 지급액은 deregistration 이후 공개자료로 완전 재구성하지 못했다.
-
-### C4. capital returned quickly — **성공**
-첫 $0.70가 약 2개월 내 현금화됐다.
-
-### C5. 8~20% total return — **최종 검증 유보**
-final liquidation cash-flow series가 불완전하다.
-
----
-
-## 4. 실제 경로
-
-| 날짜 | 사건 |
-|---|---|
-| 2005-05-09 | VIC liquidation Long |
-| 2005-06-01 | shareholders approve Biotage transaction |
-| 2005-06-22 | initial distribution record date |
-| 2005-07 | **$0.70/share** distribution |
-| 2005-07-08 | Nasdaq delisting / Form 15 |
-| 이후 | private wind-down / further distributions |
-
----
-
-## 5. Return Reconstruction 원칙
-
-liquidation return은:
-
-**Σ cash distributions / purchase price - 1**
-
-이다.
-
-하지만 deregistered company의 후속 지급자료가 불완전하면 management estimate를 realized cash처럼 쓰면 안 된다.
-
----
-
-## 6. 재사용 가능한 교훈
-
-1. liquidation idea는 operating forecast보다 distribution waterfall을 본다.
-2. 첫 대규모 분배 시점이 IRR을 크게 좌우한다.
-3. deregistration 이후 정보 공백을 사전 리스크로 본다.
-4. management liquidation estimate와 actual distributions를 분리한다.
-5. liquidity가 작은 event trade는 capacity constraint를 별도 평가한다.
-
----
-
-## 7. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Asset-sale catalyst | 성공 |
-| First distribution | 강한 성공 |
-| Timing | 성공 |
-| Final recovery | 미확정 |
-| Thesis score | 8.0/10 provisional |
-| Process score | 9.8/10 |
-| 종합 | **부분/강한 성공 — 핵심 $0.70 distribution 실현, final recovery 미완전 검증** |
-
-### 한 문장 교훈
-
-> liquidation 투자에서 **추정 NAV보다 실제로 언제 얼마의 현금이 계좌에 들어오는지가 진짜 수익률**이다.
-
----
-
-## 8. Sources / Validation Notes
-
-1. VIC original: https://www.valueinvestorsclub.com/idea/Argonaut/9933719431
-2. Argonaut/Biotage transaction announcement: https://www.sec.gov/Archives/edgar/data/1112880/000110465905008004/a05-4086_2ex99d1.htm
-3. $0.70 first distribution and $0.28~0.32 additional estimate: https://www.sec.gov/Archives/edgar/data/1112880/000119312505139026/dex20.htm
-4. Nasdaq delisting/Form 15: https://www.sec.gov/Archives/edgar/data/1112880/000119312505139026/d8k.htm
-5. Biotage 2005 annual report.
-
-### 데이터 품질
-- T0 thesis: **A**
-- first distribution: **A**
-- final aggregate distribution: **미확정**
+1. <https://www.globenewswire.com/news-release/2005/02/22/323319/3127/en/Biotage-acquires-Argonaut-Technologies-Consumable-Division.html>
+2. <https://www.sec.gov/Archives/edgar/data/0001112880/000119312505090887/ddefm14a.htm>

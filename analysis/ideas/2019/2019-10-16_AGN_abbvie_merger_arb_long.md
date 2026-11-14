@@ -1,129 +1,44 @@
-# Allergan / AbbVie Merger Arbitrage (AGN) — 2019-10-16 VIC Long Spread
+# Allergan / AbbVie Merger Arbitrage (AGN) — 2019-10-16 합병 차익거래 아이디어
 
-> **Idea unit:** 2019-10-16 Allergan merger-arbitrage spread Long against AbbVie consideration.
-> **Research as-of:** 2026-09-18. 원 SQL Long과 실제 방향이 일치한다.
+**판정:** 강한 성공. 종결은 늦었으나 약정 조건대로 완료. 작성자 honeycreek.
 
----
+**아이디어 유형:** 서명된 AbbVie 거래의 합병 차익거래.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| Target | Allergan plc |
-| Acquirer | AbbVie Inc. |
-| VIC 게시일 / 작성자 | 2019-10-16 / honeycreek |
-| 실제 방향 | **Long merger spread** |
-| consideration | **$120.30 cash + 0.8660 ABBV share** |
-| 당시 spread | 약 **7.9%** |
-| author expected IRR | 약 **17%** after fees/borrow/dividends |
-| expected close | early 2020 |
-| actual close | **2020-05-08** |
-| 최종 판정 | **강한 성공 — deal closed at stated terms; timing slightly later than expected** |
+작성자는 2020년 초 종결을 봤다. 거래는 그보다 늦은 2020년 5월 8일 약정대로 끝났다. 약 7.9%는 당시 총 차이이며 실제 연환산 수익률은 확인하지 못했다.
 
-> **결론:** 2019 아이디어는 Allergan standalone valuation이 아니라 AbbVie signed deal의 spread를 사는 merger arb였다. 각 AGN share는 $120.30 cash + 0.8660 ABBV share를 받는 구조였고, 당시 spread는 약 7.9%였다. 거래는 2020년 5월 8일 정확한 terms로 완료됐다. 원문의 “early 2020”보다 다소 늦었지만 break가 발생하지 않았으므로 **arb thesis는 강한 성공**이다. 정확 realized IRR은 ABBV hedge, dividends, borrow/fees를 복원하지 않아 단정하지 않는다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. Deal Structure
+Allergan 한 주를 사면 종결 때 현금 $120.30과 AbbVie 주식 0.8660주를 받을 권리가 생기는 구조였다. 주가를 적용한 지급 예정액과 Allergan의 실제 가격 간격은 게시 시점 약 7.9%였다.
 
-각 AGN share:
-- cash **$120.30**
-- stock **0.8660 ABBV**
+투자 수익은 Allergan 신약이나 장기 이익 전망보다 거래 성사 여부와 종결 시점에 민감했다. 주식 부분을 헤지할 수 있어도 배당, 공매도 비용과 일정 지연은 남아 있었다.
 
-따라서 hedged trade는 대략:
+## 투자 성과
 
-**Long 1 AGN / Short 0.8660 ABBV**
+게시일로부터 1개월·6개월·1년·3년·5년의 일관된 가격 시계열은 확보하지 못했다. 위 성과는 확인 가능한 시점과 지급 조건을 기준으로 했다.
 
-이다.
+## 실제로 벌어진 일
 
----
+Allergan 주주들은 VIC 게시 이틀 전인 2019년 10월 14일 인수안을 승인했다. 공시된 찬성률은 99.64%였다. [1]
 
-## 2. 원문 투자논지
+Allergan의 2019년 보고 순매출은 $161억으로 전년보다 1.9% 증가했다. [2]
 
-원문은:
-- definitive agreement,
-- financing certainty,
-- antitrust divestiture feasibility,
-- shareholder approval,
-- AbbVie incentive to close
+## 왜 성공하거나 실패했나
 
-를 근거로 약 90% close probability를 제시했다.
+거래 종결과 지급 조건 유지 논지: 맞음. 2020년 초 종결 논지: 틀림.
 
----
+## 비슷한 아이디어를 다시 본다면
 
-## 3. Claim Map
+예정일 지연은 거래가 성공해도 연환산 성과를 낮춘다. 수수료와 헤지 비용은 시나리오에 보유 기간별로 넣어야 한다.
 
-### C1. deal closes — **강한 성공**
-2020-05-08 완료.
+## 비슷한 사례
 
-### C2. stated terms preserved — **성공**
-$120.30 + 0.8660 ABBV.
+기존 분석에 적힌 사례 없음.
 
-### C3. early-2020 close — **조금 지연**
-May 2020로 넘어갔다.
+## 근거 자료
 
-### C4. 7.9% spread capture — **성공 방향**
-gross economics는 실현됐지만 exact hedge P&L은 별도다.
-
-### C5. 17% IRR — **정확 검증 유보**
-actual hedge execution과 close delay 때문에 exact realized IRR은 산출하지 않는다.
-
----
-
-## 4. 실제 경로
-
-| 날짜 | 사건 |
-|---|---|
-| 2019-10-16 | VIC arb post |
-| 2020 Q1 | regulatory process 지속 |
-| 2020-05-08 | AbbVie completes Allergan acquisition |
-| final terms | $120.30 cash + 0.8660 ABBV |
-
----
-
-## 5. Merger-Arb Return Formula
-
-**Arb P&L = cash + stock consideration - target cost - hedge cost ± dividends - fees/borrow**
-
-따라서 target chart만으로 merger-arb return을 계산하면 안 된다.
-
----
-
-## 6. 재사용 가능한 교훈
-
-1. mixed consideration은 acquirer hedge ratio를 정확히 맞춘다.
-2. close probability와 timing을 별도 변수로 둔다.
-3. regulatory delay는 deal success와 return timing을 모두 바꾼다.
-4. target stock 상승률과 arb return을 혼동하지 않는다.
-5. exact IRR은 실제 hedge fills 없이는 확정하지 않는다.
-
----
-
-## 7. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Deal completion | 강한 성공 |
-| Terms | 성공 |
-| Timing | 약간 지연 |
-| Spread thesis | 성공 |
-| Thesis score | 9.5/10 |
-| Process score | 9.8/10 |
-| 종합 | **강한 성공 — stated consideration으로 deal 완료** |
-
-### 한 문장 교훈
-
-> merger arb에서는 **좋은 회사가 아니라 signed contract와 break mechanics를 산다.**
-
----
-
-## 8. Sources / Validation Notes
-
-1. VIC original / uploaded SQL, 2019-10-16.
-2. AbbVie acquisition closing, 2020-05-08.
-3. Final consideration: $120.30 cash + 0.8660 ABBV share per Allergan share.
-
-### 데이터 품질
-- T0 arb thesis: **A**
-- closing terms/date: **A**
-- exact realized IRR: **not reconstructed**
+1. <https://news.abbvie.com/2019-10-14-Allergan-Shareholders-Approve-Proposed-Acquisition-by-AbbVie>
+2. <https://news.abbvie.com/2020-02-10-Allergan-Reports-Fourth-Quarter-and-Full-Year-2019-Financial-Results>

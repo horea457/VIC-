@@ -1,129 +1,49 @@
-# Agrium (AGU) — 2002-03-09 VIC Long
+# Agrium (AGU) — 2002-03-09 매수 아이디어
 
-> **Idea unit:** 2002-03-09 Agrium common equity Long.
-> **Research as-of:** 2026-09-18. 원 SQL은 Short지만 원문은 명백한 **Long**이다.
+**판정:** 장기 강한 성공. 목표 주가 도달은 지연. 작성자 fw51.
 
----
+**아이디어 유형:** 비료 공급 부족을 이용한 경기 회복 투자.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Agrium / AGU |
-| VIC 게시일 / 작성자 | 2002-03-09 / fw51 |
-| 실제 방향 | Common equity Long |
-| 원 SQL 방향 | **Short — 오류** |
-| 당시 가격 | 약 **$9** |
-| target | **$35~40 by 2004/05** |
-| peak EPS thesis | 약 **$4/share** |
-| valuation | 약 **6x 2002 EBITDA / ~15% FCF yield** |
-| 핵심 논지 | nitrogen supply tightness + low-cost gas + retail/potash downside support |
-| actual 2005 earnings | **$542.9m** |
-| actual 2005 diluted EPS | **$4.89** |
-| 2005 YE stock area | 약 **$22** |
-| 2007 YE stock | **$60+** |
-| terminal event | 2018 Nutrien merger |
-| exchange ratio | **2.23 NTR shares per AGU** |
-| 최종 판정 | **운영 강한 성공 / 목표주가 timing 지연 / 장기 매우 강한 성공** |
+기존 분석은 2005년 말 주가를 약 $22로 기록했다. 약 $9 진입가 대비 가격 기준 약 +144%지만 $35~40 목표에는 못 미쳤다. 기존 분석의 2005년 희석 주당이익 $4.89는 리서치 메모가 인용한 공시 수치와 다르다.
 
-> **결론:** 원문은 North American nitrogen supply가 구조적으로 줄고 natural-gas feedstock economics가 Agrium에 유리해지면 peak EPS가 약 $4까지 갈 수 있다고 봤다. 실제 2005 diluted EPS는 **$4.89**로 forecast를 넘어섰다. 다만 2005 말 주가는 약 $22로 원문 $35~40 target에는 미달했다. 이후 농업·비료 upcycle이 더 진행되며 2007 말 주가는 $60을 크게 넘었다. 즉 operating call은 매우 정확했지만 **주가 목표 시점은 약 2년 빨랐다.**
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문 투자논지
+Agrium을 매수해 북미 질소 비료 생산 감소와 천연가스 원료의 비용 차이를 이용하자는 제안이었다. 공급이 빡빡해질 때 제품 가격이 원료비보다 더 오르면 생산자의 단위 이익이 커진다.
 
-원문 핵심:
-- North American ammonia/nitrogen plant closures,
-- 높은 natural-gas 원가로 marginal supply 퇴출,
-- Agrium의 상대적으로 유리한 feedstock assets,
-- potash/phosphate/retail diversification,
-- 높은 FCF yield,
-- industry consolidation.
+약 $9에 사서 한창 좋을 때 주당이익 약 $4, 2004~2005년 주가 $35~40을 기대했다. 비료 가격, 가스 조달비, 시장 배수가 모두 기대한 방향으로 움직여야 해당 시점에 목표를 달성할 수 있었다.
 
-즉 fertilizer demand보다 **supply curve와 marginal producer economics**가 핵심이었다.
+## 투자 성과
 
----
+게시일로부터 1개월·6개월·1년·3년·5년의 일관된 가격 시계열은 확보하지 못했다. 위 성과는 확인 가능한 시점과 지급 조건을 기준으로 했다.
 
-## 2. Claim Map
+## 실제로 벌어진 일
 
-### C1. nitrogen supply tightness — **강한 성공**
-2000년대 중반 fertilizer margins와 earnings가 크게 개선됐다.
+리서치 메모가 인용한 2005년 40-F의 조정 표에는 순이익 $2억8,300만과 희석 주당이익 $2.12가 나온다. 기존 분석의 $4.89를 이 자료에서 확인할 수 없었다. [1]
 
-### C2. peak EPS ~$4 — **초과 달성**
-2005 diluted EPS **$4.89**.
+후속 공시의 비교 표에서 희석 주당이익은 2007년 $3.25, 2008년 $8.34였다. 기존 분석과 달리 이 표로 보면 $4를 넘어선 시점도 목표 기간보다 늦었다. [2]
 
-### C3. downside support from diversified assets — **성공**
-retail과 other nutrients가 pure nitrogen cyclicality를 완화했다.
+2005년 회사 자료에 따르면 암모니아 현금 원가의 약 86%가 가스였다. 가스 가격 상승에 대응해 유럽과 북미의 여러 생산자가 감산을 발표했다. [3]
 
-### C4. $35~40 by 2004/05 — **timing 실패**
-2005 YE는 약 $22.
+## 왜 성공하거나 실패했나
 
-### C5. long-term strategic value — **강한 성공**
-2018 PotashCorp와 merger-of-equals를 통해 Nutrien 형성.
+장기 공급 부족과 이익 증가 논지: 맞음. 2004~2005년 주가 목표 논지: 틀림. 이익이 목표 수준에 이른 시점도 공시를 적용하면 당초보다 늦다.
 
----
+## 비슷한 아이디어를 다시 본다면
 
-## 3. 실제 경로
+경기 정점의 이익에 도달하는 시점과 시장이 그 이익에 배수를 부여하는 시점은 다를 수 있다.
 
-| 시점 | 결과 |
-|---|---|
-| 2002-03 | VIC Long @ ~$9 |
-| FY2005 | net earnings $542.9m / diluted EPS $4.89 |
-| 2005 YE | stock ~$22 |
-| 2007 YE | stock $60+ |
-| 2016 | PotashCorp merger agreement |
-| 2018-01-01 | Nutrien combination effective |
-| exchange | **2.23 NTR shares per AGU** |
+## 비슷한 사례
 
----
+기존 분석에 적힌 사례 없음.
 
-## 4. 무엇을 맞혔고 무엇을 틀렸나
+## 근거 자료
 
-원문은 **earnings denominator를 맞혔다.**
+1. <https://www.sec.gov/Archives/edgar/data/0000943003/000113031906000160/o30190exv99w2.htm>
+2. <https://www.sec.gov/Archives/edgar/data/0000943003/000095012310021921/o59478exv99w2.htm>
+3. <https://www.sec.gov/Archives/edgar/data/0000943003/000113031906000160/o30190exv99w1.htm>
 
-틀린 것은 market timing:
-- EPS가 $4.89에 도달해도 바로 target multiple이 붙지 않았고,
-- commodity-cycle enthusiasm은 2006~07에 더 강해졌다.
-
----
-
-## 5. 재사용 가능한 교훈
-
-1. fertilizer는 demand보다 marginal supply cost를 먼저 본다.
-2. natural gas는 nitrogen producer의 핵심 feedstock 변수다.
-3. peak EPS forecast와 peak multiple timing을 분리한다.
-4. diversified retail assets는 commodity downturn의 완충재다.
-5. corporate lineage return은 merger exchange ratio를 보존한다.
-
----
-
-## 6. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Commodity-cycle thesis | 강한 성공 |
-| EPS forecast | 매우 강한 성공 |
-| Target timing | 실패 |
-| Long-run security outcome | 매우 강한 성공 |
-| Thesis score | 9.3/10 |
-| Process score | 9.8/10 |
-| 종합 | **강한 성공 — EPS는 예상보다 높았고 주가 target은 늦게 달성** |
-
-### 한 문장 교훈
-
-> cyclical 투자에서는 **이익의 방향을 맞히는 것과 시장이 그 이익에 peak multiple을 주는 시점을 맞히는 것은 다른 문제**다.
-
----
-
-## 7. Sources / Validation Notes
-
-1. VIC original: https://www.valueinvestorsclub.com/idea/Agrium/9750286254
-2. Agrium 2005 Form 10-K — net earnings $542.9m, diluted EPS $4.89: https://www.sec.gov/Archives/edgar/data/855931/000113031906000177/o30149e10vkxpdfy.pdf
-3. Nutrien merger completion / exchange ratio 2.23 NTR per AGU: https://www.nutrien.com/news/press-releases/agrium-and-potashcorp-merger-completed-forming-nutrien-a-leader-in-global-agriculture-1551
-4. SEC merger lineage: https://www.sec.gov/Archives/edgar/data/943003/000119312518058285/d464546dex992.htm
-
-### 데이터 품질
-- T0 thesis: **A**
-- earnings: **A**
-- long-run price timing: **B**
-- merger exchange ratio: **A**
+검토 필요: 2005년 희석 주당이익이 기존 분석과 공시에서 다르다. 이익 목표의 달성 시점을 공시 기준으로 재검토해야 한다.

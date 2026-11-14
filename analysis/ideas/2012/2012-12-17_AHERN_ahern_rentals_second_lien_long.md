@@ -1,126 +1,44 @@
-# Ahern Rentals (AHERN) — 2012-12-17 VIC Second-Lien Long
+# Ahern Rentals (AHERN) — 2012-12-17 담보채 매수 아이디어
 
-> **Idea unit:** Ahern Rentals Senior Secured Second Lien Notes Long @ **65**.  
-> **Research as-of:** 2026-09-20. Source SQL has `is_short=true`, but the original thesis explicitly says **“Buy ... Second Lien Notes @ 65”**; direction is corrected to Long.
+**판정:** 매우 강한 성공. 할인 담보채가 액면과 이자로 회수됨. 작성자 eal820.
 
----
+**아이디어 유형:** 구조조정에서의 후순위 담보채권 회수.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Ahern Rentals / AHERN |
-| VIC 게시일 / 작성자 | 2012-12-17 / eal820 |
-| 실제 Security | Senior Secured Second Lien Notes |
-| 실제 방향 | **Long** |
-| entry | **65 cents on the dollar** |
-| thesis type | Distressed credit / fulcrum-security / bankruptcy reorganization |
-| 핵심 논지 | second lien이 fulcrum이 될 가능성 + equipment-rental recovery + branch operating leverage |
-| bankruptcy filing | 2011-12-22 |
-| plan confirmation | 2013-06-05/06 |
-| emergence | 2013-06-24 |
-| 실제 recovery | **par + pre-petition interest** |
-| 최종 판정 | **매우 강한 성공 — fulcrum equity는 아니었지만 65 매수 채권이 par+interest로 현금 회수** |
+기존 소유주가 지분을 지켰고 두 번째 담보 순위 채권자는 인정된 채권의 원금 전액과 파산 신청 전 이자를 받았다. 65 대비 원금만으로 약 +53.8%다.
 
-> **결론:** 원문은 65에 거래되던 second lien이 구조조정의 fulcrum이 되어 equity를 받을 가능성을 봤다. 최종 결과는 오히려 더 단순하고 좋았다. Ahern의 기존 오너들은 지분 100%를 유지했고, second-lien holders는 **허용채권 100%, 즉 par + pre-petition interest**를 받았다. 65 매수 기준 원금 회수만으로 약 **+53.8%**이고 이자가 추가됐다. 투자 논지의 “equity conversion” 경로는 빗나갔지만 **recovery underwriting**은 크게 맞았다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문 투자논지
+Ahern Rentals의 두 번째 담보 순위 채권을 액면 100당 약 65에 사자는 제안이었다. 선순위 채권을 갚은 뒤 기업가치가 남으면 후순위 담보채권이 새 지분을 받거나 현금을 회수할 수 있다고 봤다.
 
-원문은 Ahern Rentals의 9.25% Senior Secured Second Lien Notes를 65에 매수했다.
+작성자는 해당 채권이 구조조정의 경계에 있어 채권자가 새 주주가 될 가능성을 봤다. 기업가치와 법원이 인정하는 청구액이 그 경계를 결정했다.
 
-핵심은:
-- 2012년 revenue 약 $389m, branch network 70개+,
-- 장비렌탈 업황 회복,
-- 2009년 이후 branch build-out 비용이 먼저 반영되고 revenue ramp가 늦게 나타난 operating leverage,
-- debtor exclusivity 종료로 creditor plan 제출 가능,
-- Oppenheimer EV estimate 약 $680~790m,
-- 약 $240m second-lien claims가 capital structure에서 fulcrum이 될 가능성
+## 투자 성과
 
-이었다.
+게시일로부터 1개월·6개월·1년·3년·5년의 일관된 가격 시계열은 확보하지 못했다. 위 성과는 확인 가능한 시점과 지급 조건을 기준으로 했다.
 
-원문은 reorganized equity를 받는 시나리오에서 큰 upside를 계산했지만, 동시에 illiquidity/value-trap risk도 인지했다.
+## 실제로 벌어진 일
 
----
+이 채권은 2013년 8월 만기, 이자율 9.25%였다. 선순위 신용한도 다음에 담보권을 갖는 구조였다. [1]
 
-## 2. 실제 bankruptcy outcome
+이 구조조정보다 훨씬 뒤인 2022년에 United Rentals가 약 $20억 현금 인수를 발표했다. 2012년 채권자의 회수액과 별개의 거래다. [2]
 
-2013년 6월 법원은 Ahern의 amended reorganization plan을 승인했다. 결과는:
+## 왜 성공하거나 실패했나
 
-- Don Ahern / John Paul Ahern이 reorganized equity **100% 유지**
-- second lien holders: **face amount + accrued prepetition interest**
-- 기타 creditors: **100% allowed claims**
-- 회사는 2013-06-24 Chapter 11에서 공식적으로 exit
+담보가치와 높은 회수 논지: 맞음. 채권이 주식으로 전환된다는 경로: 틀림.
 
-즉 second lien은 equity로 전환되지 않았다.
+## 비슷한 아이디어를 다시 본다면
 
----
+채권 회수 가치와 회수 방법을 따로 평가하면 현금 상환과 주식 전환을 같은 척도에서 비교할 수 있다.
 
-## 3. Return 구조
+## 비슷한 사례
 
-가격 65에 매수해 par 100을 회수하면:
+기존 분석에 적힌 사례 없음.
 
-**100 / 65 - 1 = +53.8%**
+## 근거 자료
 
-여기에 pre-petition interest가 추가된다. 게시일에서 emergence까지 약 반년이므로 realized IRR은 매우 높다.
-
-이 아이디어에서 중요한 것은 “fulcrum security라는 명칭을 맞혔는가”보다 **downside waterfall과 enterprise value가 65보다 충분히 높은가**였다.
-
----
-
-## 4. 왜 성공했나
-
-### ① Asset coverage를 equity story보다 먼저 봤다
-원문은 장비 렌탈 industry multiples, fleet value, EBITDA recovery를 여러 방법으로 교차검증했다.
-
-### ② 업황 회복이 bankruptcy 협상력을 바꿨다
-회사가 Chapter 11 동안 revenue와 EBITDA를 개선하면서 refinance가 가능해졌다.
-
-### ③ 65라는 entry price가 legal-path error를 흡수했다
-작성자가 예상한 equity conversion이 일어나지 않아도 par recovery만으로 큰 return이 가능했다.
-
----
-
-## 5. 재사용 가능한 Distressed Credit 식
-
-**Expected recovery = Σ(state probability × security recovery in state)**
-
-그리고:
-
-**Credit IRR ≠ reorganized equity upside only**
-
-좋은 distressed credit은 특정 restructuring path를 맞히지 않아도, 여러 가능한 경로에서 매입가보다 recovery가 충분히 높아야 한다.
-
----
-
-## 6. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Direction metadata | raw Short → **Long correction** |
-| EV / recovery underwriting | 매우 성공 |
-| Fulcrum-equity path | 실패 |
-| Security recovery | 매우 성공 |
-| Timing | 매우 성공 |
-| Thesis score | **9.5/10** |
-| Process score | **9.9/10** |
-
-### 한 문장 교훈
-
-> **distressed credit에서 가장 좋은 margin of safety는 ‘어떤 plan이 이겨도 매입가보다 recovery가 높다’는 구조다.**
-
----
-
-## 7. Sources / Validation Notes
-
-1. VIC original / uploaded SQL, 2012-12-17.
-2. Ahern plan confirmation: https://www.rermag.com/news-analysis/headline-news/article/20948068/ahern-reorganization-plan-confirmed-by-bankruptcy-court
-3. Ahern emergence: https://www.rermag.com/news-analysis/headline-news/article/20948140/ahern-rentals-emerges-from-chapter-11
-4. Bankruptcy case summary: https://www.lopucki.law.ufl.edu/companyinfo.php?name=Ahern+Rentals%2C+Inc.
-5. Later strategic value cross-check — United Rentals acquired Ahern in 2022 for about $2.0bn cash.
-
-### 데이터 품질
-- T0 thesis: **A**
-- bankruptcy outcome: **A-/B+**
-- recovery terms: **A-/B+**, multiple independent contemporaneous reports agree
+1. <https://www.sec.gov/Archives/edgar/data/0001337913/000110465907023130/a07-6007_110k.htm>
+2. <https://www.sec.gov/Archives/edgar/data/1067701/000110465922117558/tm2230360d1_ex99-1.htm>

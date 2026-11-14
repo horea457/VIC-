@@ -1,147 +1,44 @@
-# Alamos Gold (AGI) — 2022-06-24 VIC Long
+# Alamos Gold (AGI) — 2022-06-24 매수 아이디어
 
-> **Idea unit:** 2022-06-24 Alamos Gold common equity Long.
-> **Research as-of:** 2026-09-18. 원 SQL Long과 실제 방향이 일치한다.
+**판정:** 주가는 매우 강한 성공. 당초 생산 일정과 원가 목표는 미달. 작성자 beethoven.
 
----
+**아이디어 유형:** 광산 증설을 통한 생산 성장과 단위 원가 하락.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Alamos Gold / AGI |
-| VIC 게시일 / 작성자 | 2022-06-24 / beethoven |
-| 실제 방향 | Common equity Long |
-| 당시 가격 | high-$6s |
-| 핵심 논지 | Island Gold Phase III + Mulatos PDA + Lynn Lake + falling AISC + strong balance sheet |
-| 원문 2027 생산 | standalone 기준 **700k oz+** |
-| 원문 2025 AISC | 약 **$800/oz** |
-| 원문 NAV | 약 **$9.93 @ $1,900 gold / $14.53 @ $2,300 gold** |
-| 2026 current company perimeter | Magino acquisition 포함 Island Gold District 확대 |
-| 2026 guidance | **570~650k oz** |
-| 2027 guidance | **650~730k oz** |
-| 2028 guidance | **755~835k oz** |
-| 2026 AISC guide | **$1,500~1,600/oz** |
-| Lynn Lake first production | 현재 계획 **H1 2029** |
-| 최종 판정 | **주가 매우 강한 성공 / 원래 일정·AISC forecast는 큰 폭 미달** |
+6달러대 후반에서 2026년 30달러대 중반으로 올라 가격 성과는 강했다. 반면 Lynn Lake 가동은 2029년으로 밀렸고 2026년 총유지비용 가이던스는 온스당 $1,500~1,600이었다.
 
-> **결론:** 2022 글은 Alamos가 Island Gold Phase III, Mulatos PDA, Lynn Lake를 순차적으로 실행하면 2027 생산량이 700k oz를 넘고 AISC가 2025년 약 $800까지 내려갈 것으로 봤다. 주식 자체는 high-$6s에서 2026년 mid-$30s 수준의 multi-bagger가 됐지만, original operating timeline은 그대로 실현되지 않았다. Island Gold shaft schedule은 2026~27로 늦어졌고, Lynn Lake initial production은 2029로 밀렸으며, 2026 consolidated AISC guide는 $1,500~1,600/oz다. 반면 2024 Magino 인수와 Island Gold District 통합으로 장기 생산능력 자체는 원문보다 더 커졌다. **security return은 강한 성공, original schedule은 부분 실패**로 분리해야 한다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문 투자논지
+Island Gold Phase III, Mulatos PDA, Lynn Lake를 차례로 개발하면 2027년 생산이 70만 온스를 넘고, 2025년 온스당 총유지비용이 약 $800까지 낮아질 것으로 봤다.
 
-원문은 네 가지를 동시에 샀다.
+같은 설비에서 더 많은 금을 생산하거나 고품위 광석 비중이 높아지면 단위 비용이 낮아져 금값이 그대로여도 현금이 늘 수 있는 구조였다. 핵심 가정은 여러 프로젝트가 순서대로 제때 완공된다는 것이었다.
 
-1. **Island Gold Phase III** — 생산량과 unit cost의 큰 폭 개선.
-2. **Mulatos PDA** — 낮은 capex의 증산.
-3. **Lynn Lake** — 2027 신규 생산.
-4. **Strong balance sheet** — growth capex를 내부자금으로 감당.
+## 투자 성과
 
-원문은 당시 약 465k oz 생산이 2027 700k oz 이상으로 늘고 AISC는 2025 약 $800까지 떨어질 것으로 봤다.
+게시일로부터 1개월·6개월·1년·3년·5년의 일관된 가격 시계열은 확보하지 못했다. 위 성과는 확인 가능한 시점과 지급 조건을 기준으로 했다.
 
----
+## 실제로 벌어진 일
 
-## 2. Claim Map
+2023년 Lynn Lake 개정 타당성 조사에서 초기 10년 평균 생산량은 연 17만6,000온스였다. 당시 회사가 언급한 첫 생산 시점은 이르면 2027년 하반기였다. [1]
 
-### C1. 생산량 2027 700k oz+ — **방향은 성공, 일정은 지연**
-현재 2027 guidance는 650~730k oz다. 범위 상단은 원문 목표에 도달하지만 company perimeter가 Magino 인수로 달라졌다.
+2024년 7월 Magino를 보유한 Argonaut Gold 인수가 끝났다. Argonaut 한 주에 Alamos 0.0185주와 Florida Canyon Gold 0.1주를 지급했다. [2]
 
-### C2. AISC 약 $800 by 2025 — **강한 실패**
-2026 consolidated guide도 $1,500~1,600/oz다. 금·노무·소모품 inflation과 project mix를 원문이 과소평가했다.
+## 왜 성공하거나 실패했나
 
-### C3. Island Gold Phase III가 큰 value uplift — **강한 성공 방향**
-공사는 실제 진행됐고 이후 Magino와의 통합으로 Island Gold District 장기 생산계획이 훨씬 커졌다.
+광산 기반 장기 성장과 주가 성과 논지: 맞음. 원래 일정과 원가 논지: 틀림. Magino 인수와 Island Gold District 통합으로 장기 생산능력이 커졌지만 원문의 경로와 달랐다.
 
-### C4. Lynn Lake 2027 생산 — **실패**
-현재 initial production 예상은 H1 2029다.
+## 비슷한 아이디어를 다시 본다면
 
-### C5. stock/NAV rerating — **강한 성공**
-주가는 high-$6s에서 2026 mid-$30s 수준으로 크게 상승했다.
+광산 주가가 올라도 어떤 프로젝트가 생산을 늘렸는지와 실제 단위 원가가 계획에 맞았는지를 다시 대조해야 한다.
 
----
+## 비슷한 사례
 
-## 3. 실제 경로
+기존 분석에 적힌 사례 없음.
 
-| 시점 | 결과 |
-|---|---|
-| 2022-06 | VIC Long, high-$6s |
-| 2024 | Argonaut/Magino acquisition으로 Island Gold District 확대 |
-| 2025 | production / reserve base 확대 |
-| 2026 | Island Gold shaft/expansion 공사 지속 |
-| 2027 | current production guide 650~730k oz |
-| 2028 | current production guide 755~835k oz |
-| 2029 H1 | current Lynn Lake initial-production target |
+## 근거 자료
 
----
-
-## 4. 왜 수익은 좋았는데 Forecast는 틀렸는가
-
-주가를 올린 것은 원문 schedule 그대로의 execution이 아니라:
-
-- gold price 상승,
-- Island Gold quality,
-- Magino acquisition,
-- reserve growth,
-- larger district-level plan,
-- strong balance sheet
-
-의 조합이었다.
-
-즉 **original mechanism 일부 + 새로운 corporate actions + macro beta**가 함께 수익을 만들었다.
-
----
-
-## 5. Claim별 판정
-
-| Claim | Weight | 판정 |
-|---|---:|---|
-| Island Gold value | 25% | 강한 성공 |
-| 2027 production | 20% | 부분 성공 |
-| 2025 AISC $800 | 20% | 강한 실패 |
-| Lynn Lake 2027 | 15% | 실패 |
-| security return | 20% | 매우 강한 성공 |
-
----
-
-## 6. 재사용 가능한 교훈
-
-1. mining forecast는 ounces와 AISC를 별도 확률변수로 둔다.
-2. project schedule은 1~2년 지연을 base-case stress에 넣는다.
-3. acquisition으로 company perimeter가 바뀌면 original forecast와 reported result를 그대로 비교하지 않는다.
-4. commodity beta와 company execution contribution을 분리한다.
-5. 주가 성공이 원래 operating forecast의 정확성을 의미하지 않는다.
-
----
-
-## 7. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Asset-quality thesis | 강한 성공 |
-| Production direction | 성공 |
-| Schedule accuracy | 미흡 |
-| AISC forecast | 실패 |
-| Security outcome | 매우 강한 성공 |
-| Thesis score | 8.0/10 |
-| Process score | 9.8/10 |
-| 종합 | **주가 매우 강한 성공 / operating timeline은 부분 실패** |
-
-### 한 문장 교훈
-
-> 광산주는 **좋은 자산을 맞히는 것과 몇 년 몇 월에 어떤 원가로 생산하는지를 맞히는 것이 전혀 다른 문제**다.
-
----
-
-## 8. Sources / Validation Notes
-
-1. VIC original / uploaded SQL, 2022-06-24.
-2. Alamos Gold 2025 year-end results and 2026 guidance.
-3. Alamos Gold Island Gold District Expansion Study, 2026.
-4. Alamos Gold three-year production guidance, 2026.
-5. Current Lynn Lake construction / production schedule.
-
-### 데이터 품질
-- T0 thesis: **A**
-- current operating guidance: **A**
-- exact share-price IRR: **not reconstructed; multi-bagger direction clear**
+1. <https://www.sec.gov/Archives/edgar/data/1178819/000117881923000106/ex99209302023mda.htm>
+2. <https://www.sec.gov/Archives/edgar/data/1178819/000117881924000038/ex991alamosandargonautclos.htm>

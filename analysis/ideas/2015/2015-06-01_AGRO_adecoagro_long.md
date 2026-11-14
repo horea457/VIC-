@@ -1,147 +1,44 @@
-# Adecoagro (AGRO) — 2015-06-01 VIC Long
+# Adecoagro (AGRO) — 2015-06-01 매수 아이디어
 
-> **Idea unit:** 2015-06-01 Adecoagro common equity Long.
-> **Research as-of:** 2026-09-18. 원 SQL은 Short지만 원문은 명백한 **Long**이다.
+**판정:** 정책과 영업이익 논지는 적중. 현금흐름과 목표가는 미달. 작성자 thrive25.
 
----
+**아이디어 유형:** 정책 정상화에 따른 농업 수익 회복.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Adecoagro / AGRO |
-| VIC 게시일 / 작성자 | 2015-06-01 / thrive25 |
-| 실제 방향 | Common equity Long |
-| 원 SQL 방향 | **Short — 오류** |
-| 당시 가격 | **$9.66** |
-| target | **$27 (+179%)** |
-| 원문 2017 FCF | 약 **$163m** |
-| 2016 EBITDA forecast | **$300~340m** |
-| 실제 2016 adj. EBITDA | **$298m** |
-| 실제 2017 AFCF before expansion capex | **$78.0m** |
-| 실제 2017 adjusted FCF | **$7.2m** |
-| SQL 1Y | **+15.0%** |
-| SQL 2Y | **+11.1%** |
-| SQL 3Y | **-17.9%** |
-| 최종 판정 | **정책·EBITDA thesis 적중 / FCF·valuation target 실패** |
+2016년 조정 EBITDA는 $2억9,800만으로 예상 하단에 가까웠다. 반면 2017년 조정 잉여현금흐름은 $720만이었다.
 
-> **결론:** 원문은 Kirchner 이후 Argentina 정상화를 핵심 catalyst로 봤고 이 부분은 매우 정확했다. Macri 정부는 실제로 대부분의 FX controls를 완화하고 corn/wheat export duties를 없애거나 줄였으며 peso는 크게 절하됐다. Adecoagro의 2016 adjusted EBITDA도 $298m으로 원문 $300~340m forecast 하단에 거의 도달했다. 그러나 2017 adjusted FCF는 **$7.2m**으로 원문 $163m과 크게 달랐다. 정책은 맞았지만 maintenance/expansion capex와 cash conversion bridge가 과도했다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문 투자논지
+Adecoagro는 아르헨티나 등에서 농업과 농산물 가공을 운영했다. 글은 새 정부가 환전 통제와 수출세를 완화하면 실질 판매 조건이 나아져 이익이 늘어날 것으로 봤다.
 
-원문은 세 축을 샀다.
+진입가는 $9.66, 목표가는 $27이었다. 2016년 EBITDA $3억~3억4,000만과 2017년 조정 잉여현금흐름 $1억6,300만을 기대했다. 농업 마진이 좋아지는 것 외에 유지·확장 투자에 들어가는 돈도 예상 범위 안이어야 했다.
 
-1. Argentina regime change
-2. Brazil sugar/ethanol capex cycle 종료
-3. farmland NAV discount
+## 투자 성과
 
-정책효과 가정:
-- export-tax reduction → +$50m FCF
-- 20% peso devaluation → +$40~60m FCF
-- Brazil normalized FCF → ~$63m
+기존 가격 자료의 진입 후 누적 성과는 1개월 -7.1%, 6개월 +13.6%, 1년 +15.0%, 3년 -17.9%다. 5년 값은 같은 자료에서 확인하지 못했다.
 
-합계 2017 pro forma FCF 약 **$163m**.
+## 실제로 벌어진 일
 
----
+2015년 4분기 설탕 가격은 직전 분기보다 30% 높았다. 아르헨티나 정책과 별도로, 브라질 부문도 설탕·에탄올 가격의 영향을 받았다. [1]
 
-## 2. 실제 정책 변화
+2016년 회사의 실제 판매 가격은 설탕이 29.6%, 에탄올이 25.5% 올랐다. [2]
 
-Macri 정부 취임 후:
-- corn/wheat export taxes/quotas 제거
-- soybean tax 35%→30%
-- FX restrictions 대폭 완화
-- peso nominal devaluation >50%
+## 왜 성공하거나 실패했나
 
-Adecoagro는 이 조치로 Argentine farmland profitability가 크게 개선됐다고 직접 밝혔다.
+환전·수출 규제 완화와 영업이익 개선 논지: 맞음. 이익의 현금 전환과 목표 가치 논지: 틀림.
 
----
+## 비슷한 아이디어를 다시 본다면
 
-## 3. Claim Map
+정책 덕분에 더 버는 돈이 설비투자와 운전자본을 지나 얼마 남는지 따로 계산해야 한다.
 
-### C1. political regime reform — **강한 성공**
+## 비슷한 사례
 
-### C2. 2016 EBITDA ~$300m+ — **강한 성공**
-actual **$298m**.
+기존 분석에 적힌 사례 없음.
 
-### C3. farmland economics improve — **성공**
-2015 farm sales도 independent appraisal 대비 48~57% premium을 기록했다.
+## 근거 자료
 
-### C4. 2017 FCF ~$163m — **강한 실패**
-AFCF before expansion capex $78m, after expansion capex adjusted FCF $7.2m.
-
-### C5. $27 target — **실패**
-SQL 1Y +15%, 2Y +11%, 3Y -18%.
-
----
-
-## 4. Source SQL Performance
-
-| Horizon | Return |
-|---|---:|
-| 1W | +1.3% |
-| 1M | -7.1% |
-| 3M | -19.5% |
-| 6M | +13.6% |
-| 1Y | **+15.0%** |
-| 2Y | **+11.1%** |
-| 3Y | **-17.9%** |
-
----
-
-## 5. 핵심 오류
-
-원문은 policy change를 EBITDA뿐 아니라 **FCF에 거의 1:1로 연결**했다.
-
-하지만 실제:
-- maintenance capex
-- expansion capex
-- working capital
-- weather
-- commodity mix
-
-가 cash conversion을 크게 낮췄다.
-
----
-
-## 6. 재사용 가능한 교훈
-
-1. policy reform과 FCF conversion을 별도 hypothesis로 둔다.
-2. EBITDA forecast가 맞아도 FCF target은 틀릴 수 있다.
-3. agricultural capex는 maintenance와 expansion을 분리한다.
-4. land appraisal premium을 recurring operating FCF로 합산하지 않는다.
-5. macro catalyst가 맞아도 starting valuation target이 자동 실현되지는 않는다.
-
----
-
-## 7. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Political thesis | 매우 강한 성공 |
-| EBITDA forecast | 성공 |
-| FCF forecast | 강한 실패 |
-| Price target | 실패 |
-| Thesis score | 6.5/10 |
-| Process score | 9.9/10 |
-| 종합 | **정책은 맞고 cash-flow bridge는 틀린 사례** |
-
-### 한 문장 교훈
-
-> **정책이 맞았다는 것과 그 정책효과가 주주 FCF로 그대로 떨어진다는 것은 전혀 다른 주장**이다.
-
----
-
-## 8. Sources / Validation Notes
-
-1. VIC original: https://www.valueinvestorsclub.com/idea/ADECOAGRO_SA/9203855446
-2. Source SQL performance row.
-3. 2016 EBITDA $298m: https://www.sec.gov/Archives/edgar/data/1499505/000167276417000012/t1700674_x1-6k.htm
-4. Macri reforms / farm economics: https://www.sec.gov/Archives/edgar/data/1499505/000114036116058290/form6k.htm
-5. 2017 adjusted FCF $7.2m: https://ir.adecoagro.com/wp-content/uploads/2024/12/4Q17-Earnings-Release.pdf
-
-### 데이터 품질
-- T0 thesis: **A**
-- policy/EBITDA/FCF actuals: **A**
-- source returns: **A within DB**
+1. <https://www.sec.gov/Archives/edgar/data/1499505/000114036116058290/form6k.htm>
+2. <https://www.sec.gov/Archives/edgar/data/1499505/000167276417000012/t1700674_x1-6k.htm>

@@ -1,132 +1,44 @@
-# Agent Information Software (AIFS) — 2021-10-28 VIC Long
+# Agent Information Software (AIFS) — 2021-10-28 매수 아이디어
 
-> **Idea unit:** 2021-10-28 Agent Information Software common equity Long.
-> **Research as-of:** 2026-09-20. 원 SQL Long과 실제 방향이 일치한다.
+**판정:** 전략적 매각 논지는 강한 성공. 정확한 매수 수익은 미확인. 작성자 grizzlybear.
 
----
+**아이디어 유형:** 저평가된 도서관 소프트웨어와 전략적 매각.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Agent Information Software / AIFS |
-| operating subsidiary | Auto-Graphics |
-| VIC 게시일 / 작성자 | 2021-10-28 / grizzlybear |
-| 실제 방향 | Common equity Long |
-| business | library automation SaaS / ILL software |
-| retention | **97%+ gross** |
-| valuation | about **5x EV/EBITDA**, mid-teens FCF yield, just over 1x recurring revenue |
-| balance sheet | **>$2m cash / no debt** |
-| founder-family ownership | **50%+** |
-| author sale thesis | **3~4x EV/revenue / ~3x upside** |
-| terminal event | **Soutron Global acquisition, 2025-03-31** |
-| deal value | **$12.0m** |
-| per-share value | **$2.34**, of which up to $0.35 delayed/contingent |
-| premium vs 2025-03-27 | **111%** |
-| 최종 판정 | **strategic thesis strongly validated; exact 2021 IRR not reconstructed** |
+2025년 Soutron Global이 약 $1,200만, 주당 $2.34에 인수했다. 2021년 OTC 진입 호가를 신뢰할 수준으로 복원하지 못해 3배 수익 여부는 확인하지 못했다.
 
-> **결론:** 원문은 6,000-library installed base, 97%+ retention, dominant SHAREit position과 clean balance sheet를 가진 microcap SaaS가 1x recurring revenue 수준에 방치돼 있다고 봤다. 핵심 catalyst는 capital return 또는 3~4x revenue sale이었다. 실제 2025 Soutron Global이 Auto-Graphics/AIFS를 **$12m, $2.34/share**에 인수했다. 따라서 “strategic buyer가 library-software franchise를 더 높은 value로 살 것”이라는 핵심 논지는 현실화됐다. 다만 2021 exact OTC entry quote를 신뢰성 있게 복원하지 못해 3x return 여부는 단정하지 않는다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문 투자논지
+Agent Information Software는 Auto-Graphics를 통해 도서관용 소프트웨어를 공급했다. 기존 설치 기반 약 6,000개 도서관, 고객 유지율 97% 이상과 SHAREit의 입지를 근거로, 반복 매출의 약 1배에 거래되는 가격이 낮다고 봤다.
 
-- SHAREit: 6,000 libraries
-- ~33% ILL software share / non-open-source에서 매우 강한 position
-- 97%+ gross retention
-- all-cloud subscriptions
-- recurring revenue 3~4% growth
-- >$2m excess cash
-- no debt
-- recently initiated $0.035 dividend
-- founder family >50%
-- PE/strategic consolidation in library software
+남는 현금의 환원이나 매출 3~4배 수준의 전략적 매각을 기대했다. 거래가 드문 소형주여서 게시일 가격과 실제 체결 가능 가격도 중요했다.
 
----
+## 투자 성과
 
-## 2. Claim Map
+게시일로부터 1개월·6개월·1년·3년·5년의 일관된 가격 시계열은 확보하지 못했다. 위 성과는 확인 가능한 시점과 지급 조건을 기준으로 했다.
 
-### C1. recurring SaaS franchise is sticky — **강한 성공**
-2025 buyer가 library management/resource-sharing platform strategic value를 인정했다.
+## 실제로 벌어진 일
 
-### C2. sale catalyst — **강한 성공**
-Soutron take-private completed 2025-03-31.
+회사 자료에서 2022년 반복 매출은 약 $516만으로 전년 약 $515만에서 소폭 늘었다. [1]
 
-### C3. 3~4x revenue strategic valuation — **방향 성공**
-deal total value $12m; strategic consolidation thesis 현실화.
+2023년에는 전체 매출 약 $541만 가운데 약 $525만이 반복 매출이었다. [2]
 
-### C4. capital allocation improves — **성공**
-dividends followed by eventual sale.
+## 왜 성공하거나 실패했나
 
-### C5. exact 3x shareholder return — **미확정**
-2021 reliable date-specific OTC price/adjusted cash flows를 완전 복원하지 않는다.
+반복 매출 기반과 전략적 매각 논지: 맞음. 정확한 2021년 매수 수익률: 확인 불가.
 
----
+## 비슷한 아이디어를 다시 본다면
 
-## 3. 실제 경로
+소형주에서 인수가로 가치가 확인돼도 실제 초기 거래 가격과 거래량이 있어야 투자 수익을 검증할 수 있다.
 
-| 시점 | 결과 |
-|---|---|
-| 2021-10 | VIC Long |
-| 2021~24 | recurring-revenue business continues; dividends |
-| 2025-03-31 | Soutron acquisition closes |
-| consideration | **$12m / $2.34 per share** |
-| cash at close | $10.4m total transaction proceeds |
-| escrow/reserve | $1.6m; up to $0.35/share after 18 months |
+## 비슷한 사례
 
----
+기존 분석에 적힌 사례 없음.
 
-## 4. 왜 이 Microcap은 Strategic Buyer에게 매력적이었나
+## 근거 자료
 
-buyer가 얻은 것은:
-- statewide library relationships
-- installed workflow
-- data/catalog integrations
-- high switching cost
-- cross-sell base
-
-였다.
-
-즉 public market liquidity discount와 strategic value 사이의 gap이 있었다.
-
----
-
-## 5. 재사용 가능한 교훈
-
-1. microcap SaaS는 revenue growth보다 retention/installed-base control을 본다.
-2. founder control은 catalyst delay risk와 sale alignment를 동시에 만든다.
-3. M&A comps를 쓸 때 gross revenue multiple보다 recurring mix를 확인한다.
-4. illiquid OTC security는 exact historical quote 없이 IRR을 만들지 않는다.
-5. contingent escrow는 upfront cash와 분리한다.
-
----
-
-## 6. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| SaaS quality | 성공 |
-| Strategic-value thesis | 강한 성공 |
-| Sale catalyst | 강한 성공 |
-| Exact return | 미확정 |
-| Thesis score | 9.0/10 |
-| Process score | 9.9/10 |
-| 종합 | **strong strategic success — 2025 $2.34/share take-private** |
-
-### 한 문장 교훈
-
-> **시장이 보지 않는 microcap SaaS에서는 높은 retention과 installed-base control이 결국 strategic buyer에게 가장 잘 monetized될 수 있다.**
-
----
-
-## 7. Sources / Validation Notes
-
-1. VIC original / uploaded SQL, 2021-10-28.
-2. AIFS investor reports: https://www.agentinformationsoftware.com/investors/
-3. Auto-Graphics/Soutron acquisition — $12m, $2.34/share, up to $0.35 deferred: https://www.auto-graphics.com/press-releases/library-management-and-resource-sharing-software-leader-auto-graphics-inc-has-been-acquired-by-soutron-global/
-4. LA Times transaction summary: https://www.latimes.com/b2b/ai-technology/story/2025-04-08/ontario-based-software-provider-auto-graphics-inc-acquired
-
-### 데이터 품질
-- T0 thesis: **A**
-- deal consideration: **A**
-- exact 2021-entry IRR: **not reconstructed**
+1. <https://www.auto-graphics.com/press-releases/agent-information-software-aifs-publishes-2022-audited-financials/>
+2. <https://www.auto-graphics.com/press-releases/agent-information-software-aifs-publishes-2023-audited-financials>

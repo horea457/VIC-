@@ -1,126 +1,44 @@
-# Argan Inc. (AGX) — 2015-05-10 VIC Long
+# Argan Inc. (AGX) — 2015-05-10 매수 아이디어
 
-> **Idea unit:** 2015-05-10 Argan common equity Long.
-> **Research as-of:** 2026-09-18. 원 SQL Long과 실제 방향이 일치한다.
+**판정:** 운영은 강한 성공. 6개월 목표는 실패. 작성자 Woolly18.
 
----
+**아이디어 유형:** 발전소 건설 수주잔고와 이익 회복.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Argan Inc. / AGX |
-| VIC 게시일 / 작성자 | 2015-05-10 / Woolly18 |
-| 실제 방향 | Common equity Long |
-| 당시 가격 | low-$30s |
-| 원문 target | **$50 / +50% in ~6 months** |
-| new project bookings | 약 **$1.4bn** |
-| expected cumulative EBITDA | 약 **$210m over 3+ years** |
-| normalized EPS thesis | 약 **$3 through FY2018** |
-| cash/share thesis | **$12→$15** |
-| FY2016 revenue / EBITDA | **$413.3m / $62.9m** |
-| FY2017 revenue / diluted EPS | **$675.0m / $4.50** |
-| 2015 YE stock | 약 **$32.40** |
-| 2016 YE stock | 약 **$70.55** |
-| 최종 판정 | **운영 thesis 강한 성공 / 6개월 target 실패 / 18개월 대성공** |
+2015년 말 약 $32.40으로 초기 목표는 미달했다. 이후 FY2017 매출 $6억7,500만과 희석 주당이익 $4.50을 기록했다. 2016년 말 주가는 약 $70.55였다.
 
-> **결론:** 원문은 새로 쌓인 약 $1.4bn backlog가 3년간 약 $210m EBITDA를 만들고, 높은 cash balance와 함께 $50 주가를 6개월 안에 가능하게 할 것으로 봤다. 6개월 timing은 틀렸다. 2015년 말 주가는 약 $32.40으로 거의 제자리였다. 하지만 운영 thesis는 오히려 더 강하게 실현됐다. FY2017 revenue는 $675m, diluted EPS는 $4.50까지 올라 원문의 약 $3 normalized EPS를 초과했고, 2016년 말 주가는 약 $70.55였다. **좋은 forecast를 너무 짧은 catalyst clock에 묶은 사례**다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문 투자논지
+Argan이 쌓은 약 $14억의 수주잔고가 앞으로 3년에 걸쳐 약 $2억1,000만의 EBITDA를 만들 수 있다고 봤다. 건설 공사가 진행돼 매출과 이익이 인식되고, 쌓인 현금이 가치를 받으면 주가가 오르는 제안이었다.
 
-원문은:
-- new bookings 약 $1.4bn
-- project execution 기간 3년+
-- cumulative EBITDA 약 $210m
-- net cash 성장
-- backlog visibility
-- gas-fired power generation secular buildout
+작성자는 정상 주당이익 약 $3을 보고 6개월 안에 $50까지 갈 것으로 기대했다. 공사 착수와 진행 속도가 예상 이익뿐 아니라 재평가 시기를 결정했다.
 
-을 근거로 $50 target을 제시했다.
+## 투자 성과
 
-핵심은 **cash + backlog economics가 market cap 대비 과도하게 컸다**는 것이었다.
+게시일로부터 1개월·6개월·1년·3년·5년의 일관된 가격 시계열은 확보하지 못했다. 위 성과는 확인 가능한 시점과 지급 조건을 기준으로 했다.
 
----
+## 실제로 벌어진 일
 
-## 2. Claim Map
+다음 회계연도인 FY2018에도 매출 $8억9,282만과 희석 주당이익 $4.56을 기록했으나 수주잔고는 약 $3억8,000만으로 줄었다. [1]
 
-### C1. backlog가 revenue로 전환 — **강한 성공**
-FY2016 revenue $413.3m → FY2017 $675.0m.
+FY2020의 매출은 전년보다 50.4% 줄었고 대형 TeesREP 공사에서 $3,360만 손실이 반영됐다. 수주가 다시 쌓여도 프로젝트별 손익은 달라질 수 있었다. [2]
 
-### C2. normalized EPS ~$3 — **초과 달성**
-FY2017 diluted EPS **$4.50**.
+## 왜 성공하거나 실패했나
 
-### C3. cash accumulation — **성공**
-FY2016 cash/investments는 약 $275m.
+수주잔고의 이익 전환 논지: 맞음. 6개월 안에 $50이라는 가격 시점 논지: 틀림.
 
-### C4. $50 within 6 months — **실패**
-2015 YE 약 $32.40.
+## 비슷한 아이디어를 다시 본다면
 
-### C5. medium-term rerating — **매우 강한 성공**
-2016 YE 약 $70.55.
+여러 해 공사로 나올 이익을 바탕으로 투자할 때 시장이 6개월 안에 나머지를 모두 반영한다는 가정은 별도로 검증해야 한다.
 
----
+## 비슷한 사례
 
-## 3. 실제 경로
+기존 분석에 적힌 사례 없음.
 
-| 시점 | 결과 |
-|---|---|
-| 2015-05 | VIC Long |
-| FY2016 | revenue $413.3m / EBITDA $62.9m |
-| 2015-12 | stock ~$32.40 |
-| FY2017 | revenue $675.0m / diluted EPS $4.50 |
-| 2016-12 | stock ~$70.55 |
+## 근거 자료
 
----
-
-## 4. Forecast vs Actual
-
-| 항목 | 원문 | 실제 |
-|---|---:|---:|
-| normalized EPS | ~$3 | FY2017 **$4.50** |
-| cash/share | ~$15 goal | cash/investments ~$275m total |
-| price target | $50 | ultimately exceeded |
-| timing | ~6 months | closer to ~18 months |
-
----
-
-## 5. 재사용 가능한 교훈
-
-1. operating forecast와 market rerating timing을 분리한다.
-2. backlog-to-revenue conversion은 quarter-by-quarter NTP와 percent-complete로 추적한다.
-3. contractor cash balance는 project working capital 필요액을 차감한다.
-4. EPS가 target을 초과해도 주가는 먼저 안 움직일 수 있다.
-5. event clock을 너무 짧게 잡으면 좋은 thesis를 실패로 조기 청산할 수 있다.
-
----
-
-## 6. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Backlog thesis | 강한 성공 |
-| EPS forecast | 매우 강한 성공 |
-| 6M target | 실패 |
-| 18M security outcome | 매우 강한 성공 |
-| Thesis score | 9.0/10 |
-| Process score | 9.8/10 |
-| 종합 | **운영 강한 성공 / timing만 과도하게 공격적** |
-
-### 한 문장 교훈
-
-> **기업이 맞는 속도와 시장이 인정하는 속도는 다르다.**
-
----
-
-## 7. Sources / Validation Notes
-
-1. VIC original: https://www.valueinvestorsclub.com/idea/Argan/6070126072
-2. Argan FY2016/FY2017 filings — revenue, EBITDA, EPS, cash/investments.
-3. Historical AGX price series.
-
-### 데이터 품질
-- T0 thesis: **A**
-- operating actuals: **A**
-- historical price: **B**
+1. <https://www.sec.gov/Archives/edgar/data/100591/000110465919020681/a19-30120_110k.htm>
+2. <https://www.sec.gov/Archives/edgar/data/100591/000110465920046386/tm2031096d1_10k.htm>

@@ -1,114 +1,45 @@
-# Aspen Insurance Holdings (AHL) — 2011-05-11 VIC Long
+# Aspen Insurance Holdings (AHL) — 2011-05-11 매수 아이디어
 
-> **Idea unit:** Aspen Insurance Holdings common equity Long.  
-> **Research as-of:** 2026-09-20. Source SQL `is_short=true`, while the original thesis is a book-value rerating Long; corrected.
+**판정:** 성공. 2~3년 재평가가 원래 기대에 근접. 작성자 jgalt.
 
----
+**아이디어 유형:** 보험주 장부가 성장과 저평가 해소.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Aspen Insurance Holdings / AHL |
-| VIC 게시일 / 작성자 | 2011-05-11 / jgalt |
-| 실제 방향 | **Long** |
-| valuation | **0.77x Q1'11 diluted book value** |
-| historical BV/share CAGR | **12.5%** from 2002 through Q4'10 |
-| original return case | 10% BV growth + rerate to 1.0x → **~25% 2Y IRR** |
-| target book value | **$44.35/share** after two years |
-| actual 2013 close | about **$41.31** |
-| 2014 close | about **$43.77** |
-| terminal corporate action | Apollo acquisition **$42.75 cash/share**, closed 2019-02-15 |
-| 최종 판정 | **성공 — 2~3Y rerating nearly matched the thesis; later takeout validated private-market value** |
+2013년 주가는 약 $41, 2014년에는 $43대였다. 2019년 Apollo는 주당 $42.75에 현금 인수했다.
 
-> **결론:** 이 글은 보험 soft market이 영원하지 않다는 macro call보다 **좋은 insurer의 book value compounding을 0.77x book에 사는 것**이 핵심이었다. 2013년 주가는 약 $41까지 올라 원문의 $44.35 two-year book-value case에 근접했고, 2014에는 $43대에 도달했다. 이후 cycle은 다시 흔들렸지만 2019 Apollo가 $42.75 cash에 인수했다. “book compounder + depressed P/B” 프레임은 잘 작동했다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문 투자논지
+Aspen Insurance를 장부가의 0.77배에 사면 기존 손해보험 사업의 이익이 주당 장부가를 키우고, 시장의 할인도 좁아질 것으로 봤다.
 
-원문은 Aspen이 2002~2010 soft market과 catastrophe를 거치면서도 total BV/share를 연 **12.5%** compounded했다고 봤다.
+2년 뒤 주당 장부가 약 $44.35를 가정했다. 낮은 보험료 환경에서 계약의 수익성을 지키고 대형 손실에 대비하면서 장부가가 성장해야 했다.
 
-그럼에도 valuation은:
+## 투자 성과
 
-**0.77x Q1'11 diluted BVPS**
+게시일로부터 1개월·6개월·1년·3년·5년의 일관된 가격 시계열은 확보하지 못했다. 위 성과는 확인 가능한 시점과 지급 조건을 기준으로 했다.
 
-로 과거 8년 low-end multiple 수준이었다.
+## 실제로 벌어진 일
 
-Base case:
-- book value가 향후 2년 연 10% 성장
-- 2년 뒤 BVPS **$44.35**
-- market이 1.0x book으로만 돌아옴
-- 약 **25% IRR**
+2011년 재해 손실은 $5억3,430만이었다. 2012년 가이던스에서 가정한 재해 손실은 $1억9,000만으로 훨씬 작았다. [1]
 
-이었다.
+이후 2017년에는 허리케인과 캘리포니아 산불로 순손실 $2억6,640만을 냈다. 재해 경험에 따라 장부가 성장률이 달라질 수 있었다. [2][3]
 
----
+## 왜 성공하거나 실패했나
 
-## 2. Claim Map
+주당 장부가 성장과 2~3년 재평가 논지: 대체로 맞음. 이후의 인수는 민간 거래 가치를 추가로 확인해 줬다.
 
-### C1. Book value compounding continues — **대체로 성공**
-catastrophe volatility는 있었지만 medium-term capital accumulation과 buybacks가 book-value case를 지지했다.
+## 비슷한 아이디어를 다시 본다면
 
-### C2. P/B rerates from 0.77x — **성공**
-2012~14 stock price는 $30대 초반에서 $40대 초중반으로 올라갔다.
+보험료가 낮을 때 더 많은 계약을 쓰기보다 좋은 가격을 기다리는 경영진인지 확인하면 장부가 성장의 지속성을 판단할 수 있다.
 
-### C3. 25% 2Y IRR — **대체로 성공 / timing 약간 지연**
-2013 year-end 약 $41.31, 2014 year-end 약 $43.77로 목표 price zone에 접근했다. 배당을 포함하면 total return은 더 높다.
+## 비슷한 사례
 
-### C4. Strategic acquisition optionality — **성공, 장기적으로**
-Apollo는 2018 agreement를 발표하고 2019-02-15 **$42.75/share cash**, equity value 약 $2.6bn에 Aspen을 인수했다.
+기존 분석에 적힌 사례 없음.
 
----
+## 근거 자료
 
-## 3. 보험주에 재사용 가능한 식
-
-**Expected shareholder return ≈ BVPS growth + Δ(P/B) + dividend yield**
-
-여기서 BVPS growth는:
-
-**underwriting profit + investment income - catastrophe losses - adverse reserve development ± buyback accretion**
-
-으로 분해한다.
-
-P/B가 낮다고 충분한 게 아니라 **book이 실제로 복리 성장하는가**가 먼저다.
-
----
-
-## 4. 이 아이디어의 가장 중요한 포인트
-
-원문은 “hard market이 온다”를 catalyst로 썼지만, 그것이 없어도 0.77x book에서 downside가 제한되고 book 자체가 성장하면 시간이 우군이 될 수 있었다.
-
-즉 catalyst보다 **carrying value의 compounding**이 더 본질적이었다.
-
----
-
-## 5. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Direction metadata | raw Short → **Long correction** |
-| BV compounding | 성공 |
-| P/B rerating | 성공 |
-| 2Y target | 대체로 성공 |
-| Acquisition optionality | 장기 성공 |
-| Thesis score | **9.0/10** |
-| Process score | **9.9/10** |
-
-### 한 문장 교훈
-
-> **보험주는 싼 P/B 자체보다 ‘싼 가격에 산 book이 계속 복리 성장하는가’를 먼저 봐야 한다.**
-
----
-
-## 6. Sources / Validation Notes
-
-1. VIC original / uploaded SQL, 2011-05-11.
-2. Aspen 2013 Form 10-K total-return table: https://www.sec.gov/Archives/edgar/data/1267395/000126739514000011/ahl10-k2013doc.htm
-3. Apollo acquisition completion: https://investor.aspen.co/news/news-details/2019/Investment-Funds-Affiliated-with-Apollo-Global-Management-Complete-Acquisition-of-Aspen-2019-2-15/default.aspx
-4. SEC transaction release: https://www.sec.gov/Archives/edgar/data/1267395/000126739519000013/exhibit991-aspenxapolloclo.htm
-
-### 데이터 품질
-- T0 thesis: **A**
-- takeout: **A**
-- historical prices: **B+**
+1. <https://sec.gov/Archives/edgar/data/1267395/000095012312002100/u11694exv99w1.htm>
+2. <https://www.sec.gov/Archives/edgar/data/0001267395/000126739518000016/a991-ahlq417.htm와>
+3. <https://royalgazette.com/?p=82601>

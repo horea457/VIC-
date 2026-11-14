@@ -1,139 +1,46 @@
-# Allergan plc (AGN) — 2018-01-17 VIC Long
+# Allergan plc (AGN) — 2018-01-17 매수 아이디어
 
-> **Idea unit:** 2018-01-17 Allergan plc common equity Long.
-> **Research as-of:** 2026-09-18. 원 SQL Long과 실제 방향이 일치한다.
+**판정:** 부분 성공. 인수 프리미엄은 받았으나 목표 미달. 작성자 valuefinder0525.
 
----
+**아이디어 유형:** 제약사 저평가 해소와 독립 이익 회복.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Allergan plc / AGN |
-| VIC 게시일 / 작성자 | 2018-01-17 / valuefinder0525 |
-| 실제 방향 | Common equity Long |
-| 핵심 논지 | Botox franchise + growth pharma pipeline + Restasis fears overdone |
-| 2017 adjusted EPS | **>$16** |
-| 2018 downside EPS view | **≥$15** |
-| 2022 adj. EPS forecast | **$22~25** |
-| valuation targets | **$240 @16x / $270 @18x** |
-| terminal event | AbbVie acquisition |
-| deal announcement | 2019-06-25 |
-| announcement implied value | 약 **$188.24/share** |
-| final consideration | **$120.30 cash + 0.8660 ABBV share** |
-| completion | **2020-05-08** |
-| 최종 판정 | **부분 성공 / target 실패 — strategic takeout above depressed market, below thesis value** |
+독립기업의 2022년 이익을 검증하기 전에 AbbVie가 2019년 인수를 발표했다. 발표 시점의 환산 대가는 약 $188.24로 당시 주가보다 높았지만 $240~270 목표에 미달했다.
 
-> **결론:** 원문은 Restasis patent cliff, Botox 경쟁 우려, pipeline skepticism으로 Allergan이 과도하게 할인됐다고 봤다. 2022 adjusted EPS $22~25와 16~18x multiple을 적용해 $240~270을 기대했다. 그러나 독립기업으로 이 earnings path를 검증하기 전에 AbbVie가 2019년 인수를 발표했고, 발표 당시 implied value는 약 $188.24였다. 이는 당시 depressed price 대비 큰 premium이었지만 원문 $240~270에는 미달했다. 따라서 **downside/value-franchise thesis는 일부 인정받았지만 original earnings/multiple thesis는 성공으로 보기 어렵다.**
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문 투자논지
+Restasis의 특허 만료, Botox 경쟁과 신약 후보에 대한 의구심 때문에 Allergan이 할인됐다고 봤다. 기존 사업이 잃는 이익보다 남아 있는 제품과 신제품에서 얻는 이익이 커질 수 있다는 매수였다.
 
-핵심은:
-- Botox durability,
-- aesthetics / CNS / GI franchises,
-- pipeline contribution,
-- Restasis decline의 제한적 영향,
-- 2018 trough EPS가 $15 아래로 크게 무너지지 않음,
-- share repurchases / balance-sheet flexibility.
+2022년 조정 주당이익 $22~25와 주가수익비율 16~18배를 가정했고, 기존 분석에 기록된 목표가는 $240~270이다. 두 범위를 그대로 곱한 값과 목표가는 일치하지 않아 같은 산식으로 제시하지 않는다.
 
-원문은 Allergan을 “growth pharma”로 다시 rerate될 수 있다고 봤다.
+## 투자 성과
 
----
+게시일로부터 1개월·6개월·1년·3년·5년의 일관된 가격 시계열은 확보하지 못했다. 위 성과는 확인 가능한 시점과 지급 조건을 기준으로 했다.
 
-## 2. Claim Map
+## 실제로 벌어진 일
 
-### C1. Botox franchise value — **성공**
-AbbVie가 Allergan을 사는 핵심 strategic rationale 중 하나였다.
+VIC 페이지 표시 가격은 $176.72다. $188.24의 발표 시점 인수 대가는 게시가 대비 약 6.5% 높았다. 같은 값의 발표 당일 프리미엄은 다른 기준가와 비교한 것이다. [1]
 
-### C2. Restasis cliff가 manageable — **부분 성공**
-franchise pressure는 실제 컸고 broader pipeline execution이 이를 완전히 상쇄하지 못했다.
+2018년 2월 회사가 제시한 연간 조정 주당이익은 $15.25~16이었다. 원문이 본 2022년 $22~25에는 이후 상당한 이익 증가가 필요했다. [2]
 
-### C3. 2022 EPS $22~25 — **검증 중단 / likely over-optimistic**
-2020 acquisition으로 standalone endpoint가 사라졌다.
+## 왜 성공하거나 실패했나
 
-### C4. $240~270 fair value — **실패**
-takeout announcement implied value 약 $188.24.
+제약 사업 가치의 일부 재평가 논지: 맞음. 독립기업 이익과 배수로 목표가를 달성한다는 논지: 검증 중단 및 목표 미달.
 
-### C5. strategic value / downside protection — **부분 성공**
-takeout premium으로 depressed market price는 방어됐지만 original target에는 크게 못 미쳤다.
+## 비슷한 아이디어를 다시 본다면
 
----
+전략적 인수 가능성과 독립기업으로 도달할 목표가는 각각의 경로와 평가 시점으로 따로 기록해야 한다.
 
-## 3. 실제 경로
+## 비슷한 사례
 
-| 시점 | 사건 |
-|---|---|
-| 2018-01 | VIC Long |
-| 2018~19 | Restasis/pipeline uncertainty 지속 |
-| 2019-06-25 | AbbVie acquisition announced |
-| implied announcement value | ~$188.24/share |
-| 2020-05-08 | acquisition completed |
-| final consideration | $120.30 cash + 0.8660 ABBV share |
+기존 분석에 적힌 사례 없음.
 
----
+## 근거 자료
 
-## 4. 왜 Takeout이 곧 Thesis 성공은 아닌가
+1. <https://valueinvestorsclub.com/idea/ALLERGAN_PLC/6097335440>
+2. <https://thehimalayantimes.com/ampArticle/220448>
 
-M&A가 발생해도:
-- original fair value,
-- timing,
-- standalone earnings path
-
-와 비교해야 한다.
-
-이번 deal은 market보다 premium이었지만 **$240~270 intrinsic-value thesis를 확인한 가격은 아니었다.**
-
----
-
-## 5. Claim별 판정
-
-| Claim | Weight | 판정 |
-|---|---:|---|
-| Botox strategic value | 25% | 성공 |
-| Restasis/pipeline resilience | 20% | 혼합 |
-| 2022 EPS path | 20% | 미검증/과대 가능 |
-| $240~270 target | 20% | 실패 |
-| strategic exit | 15% | 부분 성공 |
-
----
-
-## 6. 재사용 가능한 교훈
-
-1. pharma pipeline optionality를 base EPS와 분리한다.
-2. patent cliff는 product-by-product cash-flow decay로 모델링한다.
-3. takeout premium이 있어도 original fair-value thesis를 자동 성공 처리하지 않는다.
-4. M&A가 standalone forecast horizon을 중단시키면 별도 판정한다.
-5. strategic franchise value와 public-market multiple을 분리한다.
-
----
-
-## 7. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Franchise-quality thesis | 성공 |
-| Earnings forecast | 미검증/혼합 |
-| Valuation target | 실패 |
-| Strategic exit | 부분 성공 |
-| Thesis score | 6.2/10 |
-| Process score | 9.7/10 |
-| 종합 | **부분 성공 — takeout은 발생했지만 $240~270 thesis는 미달** |
-
-### 한 문장 교훈
-
-> 인수된 회사도 **어떤 가격에 인수됐는지**를 봐야 하며, M&A 자체가 고평가 thesis의 정답은 아니다.
-
----
-
-## 8. Sources / Validation Notes
-
-1. VIC original: https://www.valueinvestorsclub.com/idea/ALLERGAN_PLC/6097335440
-2. AbbVie acquisition announcement, 2019-06-25.
-3. Final closing consideration, 2020-05-08: $120.30 cash + 0.8660 ABBV share.
-
-### 데이터 품질
-- T0 thesis: **A**
-- transaction: **A**
-- exact entry-to-close return: **not reconstructed**
+검토 필요: 주당이익·배수 범위와 목표가가 같은 계산에서 나온 것인지 원문을 다시 대조해야 한다.

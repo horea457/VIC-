@@ -1,99 +1,44 @@
-# Alliance Holdings GP (AHGP) — 2016-04-06 VIC Long
+# Alliance Holdings GP (AHGP) — 2016-04-06 매수 아이디어
 
-> **Idea unit:** Alliance Holdings GP Long in the **low teens**.  
-> **Research as-of:** 2026-09-20. Source SQL `is_short=true`, but original text explicitly says **“a second look at Alliance as a long idea”**; corrected to Long.
+**판정:** 매우 강한 성공. 분배 삭감 뒤에도 가격이 회복. 작성자 thistle933.
 
----
+**아이디어 유형:** 연료 가격 반등과 고배당 석탄 지분.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Alliance Holdings GP, L.P. / AHGP |
-| VIC 게시일 / 작성자 | 2016-04-06 / thistle933 |
-| 실제 방향 | **Long** |
-| entry | **low teens**, 글에서 $14 예시 사용 |
-| stated distribution yield | 약 **27%** |
-| bull case | $3 gas normalization + ILB competitiveness → equity double+ 가능 |
-| explicitly modeled downside | distribution cut, even to ~$1.50/unit; low gas could persist |
-| actual near-term event | 2016 distribution was cut sharply |
-| later recovery | 2017 distributions/coal fundamentals recovered |
-| terminal AHGP price | 2018-05-31 close 약 **$28.37** |
-| simplification | ~1.4782 ARLP units per AHGP unit |
-| 최종 판정 | **매우 강한 성공 — cut risk가 먼저 현실화됐지만 low-teens entry에서 결국 2x+ 수준 회복** |
+분배금은 실제로 삭감됐다. 2018년 지배구조 단순화 직전 주가는 약 $28에 올라 10달러대 초반 진입가의 두 배 이상이었다. 중간 분배금은 이 가격 비교에 포함하지 않았다.
 
-> **결론:** 이 아이디어는 “27% yield니까 안전하다”는 글이 아니다. 작성자는 오히려 distribution cut과 gas $1 이하 가능성을 정면으로 적었다. 핵심은 **$2대 gas가 영원히 지속되기 위한 supply response가 비현실적일 수 있고, $3 gas만 돌아와도 ILB low-cost coal의 economics가 크게 회복된다**는 optionality였다. 실제 distribution cut은 발생했지만 AHGP는 회복해 2018 simplification 직전 약 $28까지 올라, low-teens entry 대비 2배 이상이 됐다. 중간 distributions를 포함하면 결과는 더 좋다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문 투자논지
+2016년 Alliance Holdings GP 매수는 낮은 천연가스 가격이 오래갈수록 경쟁 석탄의 경제성이 약해지는 상황에서, 공급 반응으로 가스 가격이 회복되는 쪽을 봤다. $3 수준으로 돌아오면 원가가 낮은 일리노이 분지 석탄이 다시 경쟁력을 얻는다는 논리였다.
 
-글의 핵심은 세 가지였다.
+당시 약 27%로 보이는 분배수익률은 삭감될 수 있었다. 글은 가스 $1 아래와 현금 분배 축소 가능성을 인정했다.
 
-1. **Natural gas supply response:** $2대 gas에서 producers가 rig/budget을 줄이면 장기 equilibrium은 더 높아질 가능성이 있다.
-2. **ILB break-even:** gas가 $3대로만 복귀해도 low-cost Illinois Basin coal은 dispatch stack에서 자리를 유지할 수 있다.
-3. **Valuation convexity:** low-teens AHGP에 27% indicated yield가 붙어 있어, distribution이 크게 잘려도 valuation support가 남을 수 있다.
+## 투자 성과
 
----
+게시일로부터 1개월·6개월·1년·3년·5년의 일관된 가격 시계열은 확보하지 못했다. 위 성과는 확인 가능한 시점과 지급 조건을 기준으로 했다.
 
-## 2. 실제로 가장 먼저 일어난 것은 bear case였다
+## 실제로 벌어진 일
 
-2016년 Alliance는 distribution을 줄였다. 즉 headline yield는 그대로 지급되는 bond coupon이 아니었다.
+일리노이 분지 부문의 조정 EBITDA는 2016년 $5억5,230만에서 2017년 $3억9,140만으로 29.1% 감소했다. 주가 회복을 같은 시기의 부문 이익 회복으로 해석하기는 어렵다. [1]
 
-그러나 원문은 이미 이 risk를 핵심 downside로 적었고, **cut 후에도 $14에서 $1.50 distribution이면 10%+ yield**라는 stress test를 했다.
+2018년 5월 지배구조 단순화 때 AHGP 한 단위당 ARLP 약 1.478단위를 받고 AHGP 거래는 종료됐다. [2]
 
-이 부분이 좋은 process다. 높은 yield를 base case가 아니라 **손익분기점 변수**로 다뤘다.
+## 왜 성공하거나 실패했나
 
----
+낮은 연료 가격이 장기화하기 어렵고 석탄 경제성이 회복된다는 논지: 맞음. 분배 축소 위험: 현실화.
 
-## 3. Recovery와 simplification
+## 비슷한 아이디어를 다시 본다면
 
-2017 업황과 distributions가 회복했고, 2018 AHGP/ARLP simplification에서 AHGP unitholder는 약 **1.4782 ARLP units**를 받았다.
+처음 보이는 배당수익률을 그대로 유지한다고 가정하기보다 삭감 후에도 회복 시나리오에서 얼마를 받는지 계산해야 한다.
 
-AHGP는 2018-05-31 약 **$28.37**에 거래됐다. low-teens entry 대비 price alone으로 약 2배 수준이며, 보유기간 distributions까지 추가된다.
+## 비슷한 사례
 
----
+기존 분석에 적힌 사례 없음.
 
-## 4. 재사용 가능한 High-Yield Trap 필터
+## 근거 자료
 
-높은 yield를 볼 때:
-
-**Sustainable distribution = cycle-low FCF - maintenance capex - debt service - covenant buffer**
-
-그리고:
-
-**Expected return = distribution actually paid + terminal value change**
-
-표시 yield가 27%여도 지속가능 배당이 절반이면 진짜 yield는 다르다. 이 아이디어는 그 점을 원문 단계에서 stress test했다.
-
----
-
-## 5. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Direction metadata | raw Short → **Long correction** |
-| Gas mean-reversion thesis | 대체로 성공 |
-| Distribution durability | 단기 실패, 예상 risk 범위 내 |
-| Low-cost ILB thesis | 성공 |
-| Security outcome | 매우 강한 성공 |
-| Thesis score | **9.0/10** |
-| Process score | **9.9/10** |
-
-### 한 문장 교훈
-
-> **27% yield를 사는 게 아니라, 배당이 잘려도 살아남는 자산가치와 commodity optionality를 사야 한다.**
-
----
-
-## 6. Sources / Validation Notes
-
-1. VIC original / uploaded SQL, 2016-04-06.
-2. AHGP/ARLP 2018 simplification: https://www.sec.gov/Archives/edgar/data/1086600/000155837018000996/ex-99d1.htm
-3. Simplification completion: https://www.sec.gov/Archives/edgar/data/1086600/000110465918038594/a18-14924_1ex99d1.htm
-4. Historical AHGP price cross-check: https://www.historicalstockprice.com/ahgp-historical-stock-prices/
-
-### 데이터 품질
-- T0 thesis: **A**
-- corporate action: **A**
-- historical terminal price: **B+**
+1. <https://www.sec.gov/Archives/edgar/data/0001086600/000155837018000985/arlp-20171231x10k.htm>
+2. <https://www.sec.gov/Archives/edgar/data/1086600/000110465918038594/a18-14924_1ex99d1.htm>

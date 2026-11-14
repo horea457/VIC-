@@ -1,132 +1,47 @@
-# Adecoagro (AGRO) — 2019-06-27 VIC Long
+# Adecoagro (AGRO) — 2019-06-27 매수 아이디어
 
-> **Idea unit:** 2019-06-27 Adecoagro common equity Long.
-> **Research as-of:** 2026-09-18. 원 SQL Long과 실제 방향이 일치한다.
+**판정:** 사업 실적은 강한 성공. 목표가에는 미달. 작성자 aquicap.
 
----
+**아이디어 유형:** 설비투자 완료와 주주 환원.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Adecoagro / AGRO |
-| VIC 게시일 / 작성자 | 2019-06-27 / aquicap |
-| 실제 방향 | Common equity Long |
-| 당시 가격 | **$6.90** |
-| 2019 EV/EBITDA | 약 **5x** |
-| 2021 EV/EBITDA | 원문 기준 **<4x** |
-| 2021 EBITDA plan | **$454m** |
-| valuation target | **$12.66 (+83%)** |
-| actual 2021 adj. EBITDA | **$437.1m** |
-| actual 2021 adjusted FCF from ops | **$152.1m** |
-| distribution policy | **2022부터 최소 40% AFCF** |
-| SQL 1Y | **-39.5%** |
-| SQL 2Y | **+41.2%** |
-| SQL 3Y | **+24.0%** |
-| 최종 판정 | **운영 thesis 강한 성공 / target-multiple은 미달** |
+2021년 EBITDA는 $4억3,710만이었다. 2022년부터 전년도 조정 잉여현금흐름의 최소 40%를 환원하는 정책을 도입했다. 기존 가격 기록은 1년 -39.5%, 2년 +41.2%, 3년 +24.0%이고 $12.66에는 못 미쳤다.
 
-> **결론:** 2019 thesis는 2015와 달리 정치변화보다 이미 집행 중인 5개년 capex plan의 completion과 capital return을 샀다. 원문은 2021 EBITDA $454m을 예상했는데 실제는 **$437.1m**으로 매우 근접했다. 회사는 2022부터 전년도 adjusted FCF의 최소 40%를 배당·buyback으로 환원하는 정책도 도입했다. 다만 COVID 때문에 1년 return은 -39.5%였고, 2년 +41.2%, 3년 +24.0%로 회복했지만 원문 $12.66 target에는 충분히 도달하지 못했다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문 투자논지
+2019년 Adecoagro 제안의 중심은 이미 진행하던 5개년 설비투자의 완료였다. 확장한 사업이 매출과 이익을 내면서 신규 투자 부담이 줄어들면, 더 많은 현금이 배당이나 자사주 매입으로 돌아올 수 있다고 봤다.
 
-2017~21 five-year plan:
-- expansion capex **$355m**
-- EBITDA **$288m→$454m**
-- unlevered IRR **20~25%**
-- 2019 말까지 대부분 capex 투입
-- 2020~21 earnings acceleration
-- share repurchase / dividend formalization
+2021년 EBITDA $4억5,400만과 주가 $12.66을 기대했다. 영업실적 달성과 그 이익에 시장이 지불하는 배수 두 가지가 목표가를 결정했다.
 
-이었다.
+## 투자 성과
 
----
+기존 가격 자료의 진입 후 누적 성과는 1개월 -3.8%, 6개월 +19.5%, 1년 -39.5%, 3년 +24.0%다. 5년 값은 같은 자료에서 확인하지 못했다.
 
-## 2. Claim Map
+## 실제로 벌어진 일
 
-### C1. EBITDA ~$454m by 2021 — **매우 근접**
-actual $437.1m.
+2019년 말 회사는 계획의 최종 단계에 들어가 전체 투자액의 약 15%인 $6,000만이 남았다고 밝혔다. [1][2]
 
-### C2. expansion-capex payoff — **성공**
-Sugar/Ethanol/Energy와 Farming 모두 EBITDA growth.
+2025년 별도 거래에서 Tether는 주당 $12.41에 지분 약 49.6%를 사는 공개매수를 진행했다. 신청이 매입 한도를 넘어 약 73.9%씩 배정됐다. [3][4][5]
 
-### C3. capital return policy — **강한 성공**
-2022부터 최소 40% adjusted FCF distribution policy.
+## 왜 성공하거나 실패했나
 
-### C4. buybacks — **성공**
-2019 이후 매년 buyback 지속, 2021에는 약 6.3% shares repurchased.
+확장투자와 주주 환원 논지: 맞음. 목표 주가 논지: 틀림.
 
-### C5. $12.66 target — **미달**
-3Y source return +24%.
+## 비슷한 아이디어를 다시 본다면
 
----
+동일한 농업 기업에서도 정책 변화가 만든 이익과 이미 집행한 설비가 만든 현금은 증거와 일정이 다르다.
 
-## 3. Source SQL Performance
+## 비슷한 사례
 
-| Horizon | Return |
-|---|---:|
-| 1W | -1.8% |
-| 1M | -3.8% |
-| 3M | -17.4% |
-| 6M | +19.5% |
-| 1Y | **-39.5%** |
-| 2Y | **+41.2%** |
-| 3Y | **+24.0%** |
+기존 분석은 2015년 Adecoagro 글과 비교했다. 당시 제안은 아르헨티나의 규제 변화에, 2019년 제안은 이미 시작한 설비투자의 완료와 환원에 의존했다.
 
----
+## 근거 자료
 
-## 4. 2015 vs 2019
-
-| 항목 | 2015 | 2019 |
-|---|---|---|
-| 핵심 catalyst | Argentina policy | committed capex plan |
-| EBITDA forecast | 맞음 | 맞음 |
-| FCF forecast | 크게 틀림 | 개선 |
-| capital return | 기대 | 실제 정책화 |
-| security result | 약함 | 2~3Y positive |
-
-> 같은 회사라도 **정책 옵션보다 이미 집행된 project economics가 더 검증 가능**했다.
-
----
-
-## 5. 재사용 가능한 교훈
-
-1. capex plan은 deployed capital과 EBITDA ramp를 연도별 추적한다.
-2. operational target이 가까울수록 forecast error가 줄어든다.
-3. capital-return policy는 cash generation을 equity value로 연결하는 bridge다.
-4. COVID 같은 macro shock은 1Y result와 thesis quality를 분리해서 본다.
-5. multiple target은 operating delivery와 별도 hypothesis다.
-
----
-
-## 6. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| 5Y plan execution | 강한 성공 |
-| EBITDA forecast | 매우 강한 성공 |
-| Capital return | 강한 성공 |
-| Price target | 미달 |
-| Thesis score | 8.8/10 |
-| Process score | 9.9/10 |
-| 종합 | **운영 강한 성공 / valuation upside 부분 성공** |
-
-### 한 문장 교훈
-
-> 같은 macro-exposed 회사라도 **정치변화보다 이미 투입된 capex의 수익률을 사는 thesis가 더 반복 가능**하다.
-
----
-
-## 7. Sources / Validation Notes
-
-1. VIC original: https://www.valueinvestorsclub.com/idea/ADECOAGRO_SA/5021005401
-2. Source SQL performance row.
-3. 2021 results: https://sustainability.adecoagro.com/wp-content/uploads/2023/02/2021-Integrated-Report-Adecoagro.pdf
-4. Distribution policy: https://www.sec.gov/Archives/edgar/data/1499505/000162828021022796/a6ker09302021.htm
-5. Current distribution history: https://ir.adecoagro.com/shareholder-distribution/
-
-### 데이터 품질
-- T0 thesis: **A**
-- operating/capital-return actuals: **A**
-- source return: **A within DB**
+1. <https://www.sec.gov/Archives/edgar/data/1499505/000162828020003468/a6ker12312019.htm>
+2. <https://ir.adecoagro.com/wp-content/uploads/2024/12/4Q19-Earnings-Release.pdf>
+3. <https://www.sec.gov/Archives/edgar/data/1499505/000149950525000012/fs03312025.htm>
+4. <https://www.sec.gov/Archives/edgar/data/1499505/000110465925029471/tm2510470d1_ex99-a1a.htm>
+5. <https://itiger.com/news/2530136299>

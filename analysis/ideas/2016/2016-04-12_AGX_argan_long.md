@@ -1,124 +1,44 @@
-# Argan Inc. (AGX) — 2016-04-12 VIC Long
+# Argan Inc. (AGX) — 2016-04-12 매수 아이디어
 
-> **Idea unit:** 2016-04-12 Argan common equity Long.
-> **Research as-of:** 2026-09-18. 원 SQL Long과 실제 방향이 일치한다.
+**판정:** 매우 강한 성공. 1년 안에 목표가 초과. 작성자 jet551.
 
----
+**아이디어 유형:** 확보한 공사 일감의 현금 전환.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Argan Inc. / AGX |
-| VIC 게시일 / 작성자 | 2016-04-12 / jet551 |
-| 실제 방향 | Common equity Long |
-| 당시 가격 | low-$30s |
-| backlog | 약 **$1.5bn** |
-| 신규 projects | **5개** |
-| projected FCF | 약 **$120m / ~$8 per share over 9 quarters** |
-| expected EBITDA growth | **60%+** |
-| target | **$59** |
-| stated expected IRR | **38% over 2 years** |
-| FY2017 diluted EPS | **$4.50** |
-| 2016 YE stock | **$70.55** |
-| 2016 high | 약 **$75.35** |
-| 최종 판정 | **매우 강한 성공 — target를 1년 안에 초과** |
+FY2017 매출 $6억7,500만, 희석 주당이익 $4.50을 기록했다. 2016년 말 주가 $70.55로 게시 후 1년 안에 목표를 넘었다.
 
-> **결론:** 2016 글은 Roberts acquisition 우려와 프로젝트 timing 변동으로 주가가 눌렸지만, backlog 약 $1.5bn과 5개 주요 project가 향후 9분기 동안 약 $120m FCF를 만들 수 있다고 봤다. 실제 Argan은 FY2017 revenue $675m, diluted EPS $4.50을 기록했고 2016년 말 주가는 $70.55로 원문 $59 target을 1년 안에 넘어섰다. **backlog quality와 execution cycle을 가장 잘 잡은 Argan vintage 중 하나**다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문 투자논지
+Argan 주가는 Roberts 인수와 프로젝트 일정 우려에 눌려 있었지만 작성자는 약 $15억 수주잔고 가운데 주요 5개 공사가 앞으로 9분기에 약 $1억2,000만의 잉여현금을 만들 수 있다고 봤다.
 
-핵심:
-- backlog ~$1.5bn
-- 5 major projects
-- project margins 개선
-- ~$120m cumulative FCF
-- Roberts의 단기 실적 부진은 turnaround 가능
-- large net cash
-- secular gas-power construction demand
+수익의 핵심은 이미 들어온 주문이 실제 공사로 시작되고, 원가를 지키며 대금을 받는 데 있었다. 작성자는 30달러대 초반에 매수해 $59에 도달하는 것을 기대했다.
 
-였다.
+## 투자 성과
 
----
+게시일로부터 1개월·6개월·1년·3년·5년의 일관된 가격 시계열은 확보하지 못했다. 위 성과는 확인 가능한 시점과 지급 조건을 기준으로 했다.
 
-## 2. Claim Map
+## 실제로 벌어진 일
 
-### C1. backlog conversion — **강한 성공**
-FY2017 revenue $675m까지 상승.
+공시에 따르면 Argan은 APC를 2015년 5월 $1,110만에, Roberts를 같은 해 12월 인수했다. [1]
 
-### C2. EBITDA / EPS growth — **강한 성공**
-diluted EPS $4.50.
+FY2017 전력 산업 서비스 부문은 연결 매출의 87%를 차지했다. 전년에는 94%였다. [2]
 
-### C3. $120m FCF bridge — **방향 성공**
-강한 earnings와 cash accumulation으로 thesis 방향이 확인됐다.
+## 왜 성공하거나 실패했나
 
-### C4. Roberts overreaction — **부분 성공**
-전체 group earnings에는 큰 훼손 없이 넘어갔지만 Roberts 자체는 핵심 가치 driver가 아니었다.
+주요 프로젝트 이익과 목표가 논지: 맞음. 9분기 잉여현금 추정의 정확한 대응값은 별도 현금 자료가 필요하다.
 
-### C5. $59 target — **초과 달성**
-2016 YE $70.55.
+## 비슷한 아이디어를 다시 본다면
 
----
+전체 수주잔고의 크기보다 실제 착공 시점이 가까운 주요 프로젝트의 대금과 원가를 봐야 한다.
 
-## 3. 실제 경로
+## 비슷한 사례
 
-| 시점 | 결과 |
-|---|---|
-| 2016-04 | VIC Long, low-$30s |
-| 2016 | project execution acceleration |
-| FY2017 | revenue $675.0m / EPS $4.50 |
-| 2016 high | ~$75.35 |
-| 2016 YE | $70.55 |
+기존 분석에 적힌 사례 없음.
 
----
+## 근거 자료
 
-## 4. Payoff
-
-entry를 약 $33로 잡으면 2016 YE:
-
-**$70.55 / $33 - 1 ≈ +114%**
-
-정확 original fill이 없으므로 approximate다.
-
----
-
-## 5. 재사용 가능한 교훈
-
-1. backlog는 프로젝트별 revenue/FCF bridge로 만든다.
-2. acquisition noise가 core backlog economics를 가리는지 확인한다.
-3. cash-rich contractor는 execution failure probability가 낮을 수 있다.
-4. multiple보다 backlog cash conversion이 더 강한 catalyst가 될 수 있다.
-5. target가 빨리 초과되면 thesis denominator를 다시 업데이트한다.
-
----
-
-## 6. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Backlog thesis | 매우 강한 성공 |
-| Earnings growth | 강한 성공 |
-| Cash-flow thesis | 성공 |
-| Price target | 초과 달성 |
-| Thesis score | 9.8/10 |
-| Process score | 9.8/10 |
-| 종합 | **매우 강한 성공 — $59 target를 1년 안에 초과** |
-
-### 한 문장 교훈
-
-> EPC에서는 **backlog 규모보다 그 backlog가 앞으로 몇 분기 동안 얼마의 cash로 바뀌는지**를 보는 것이 핵심이다.
-
----
-
-## 7. Sources / Validation Notes
-
-1. VIC original: https://www.valueinvestorsclub.com/idea/ARGAN_INC/2797119983
-2. Argan FY2017 filing — revenue $675m, diluted EPS $4.50.
-3. Historical AGX price series.
-
-### 데이터 품질
-- T0 thesis: **A**
-- operating outcome: **A**
-- exact entry-price return: **B**
+1. <https://www.sec.gov/Archives/edgar/data/0000100591/000110465916111935/a16-8595_1ex99d1.htm>
+2. <https://www.sec.gov/Archives/edgar/data/0000100591/000110465917022713/a17-6908_110k.htm>

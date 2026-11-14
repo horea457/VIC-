@@ -1,132 +1,49 @@
-# Armada Hoffler Properties (AHH) — 2015-01-03 VIC Long
+# Armada Hoffler Properties (AHH) — 2015-01-03 매수 아이디어
 
-> **Idea unit:** Armada Hoffler Properties common equity Long.  
-> **Research as-of:** 2026-09-20. Source SQL Long and actual direction agree.
+**판정:** 매우 강한 성공이라는 기존 판정 유지. 진입가와 기간 수익률에는 검토가 필요. 작성자 jhu2000.
 
----
+**아이디어 유형:** 저평가 부동산과 자체 개발 이익.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Armada Hoffler Properties / AHH |
-| VIC 게시일 / 작성자 | 2015-01-03 / jhu2000 |
-| actual direction | Long |
-| next-day close in source DB | **$6.37054** |
-| original dividend yield | **6.75%** |
-| original implied cap rate | **8.8%** |
-| estimated discount to fair value | **>20%** |
-| portfolio mix | 약 40% office / 40% retail / 20% multifamily |
-| key edge | internal construction + development platform |
-| source DB 1Y / 2Y / 3Y / 5Y price factor | **+14.75% / +71.63% / +91.45% / +146.04%** |
-| 2024 normalized FFO | **$1.29/share** |
-| 2024 stabilized occupancy | **96.0%** |
-| 최종 판정 | **매우 강한 성공 — cheap REIT + internal development economics가 장기간 실현** |
+기존 자료의 5년 가격 수익률은 약 +146%였다. 다만 적용된 진입가와 VIC 페이지 표시 가격이 달라, 배당 조정 여부와 기간 수익률을 확인해야 한다.
 
-> **결론:** 원문은 단순히 high-yield REIT를 산 것이 아니라, **stabilized portfolio를 8.8% cap rate로 싸게 사고 자체 construction/development 조직이 개발이익을 내부화한다**는 구조를 샀다. source DB 기준 5년 price return만 약 +146%로, 배당을 제외해도 매우 강한 성공이다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문 투자논지
+Armada Hoffler는 임대 부동산에 더해 시공과 개발 조직을 갖춘 리츠였다. 작성자는 안정된 임대 부동산을 순영업이익 대비 약 8.8% 수익률로 사면서, 직접 개발한 자산의 이익도 회사 안에 남길 수 있다고 봤다.
 
-AHH는 2013년 $11.50에 IPO한 뒤 큰 폭으로 할인되어 있었다. 글은 다음을 봤다.
+임대 수익이 보유 비용과 차입을 감당하고 새 개발에서도 외부 매입보다 높은 수익을 내면 분배와 자산 가치가 함께 늘어날 수 있었다.
 
-- stabilized portfolio occupancy 95%+
-- office / retail / multifamily의 diversification
-- Mid-Atlantic 지역 exposure
-- third-party construction business
-- 자체 개발을 통해 **development cost와 stabilized market value의 spread**를 주주가 가져가는 구조
-- 6.75% dividend yield
-- 8.8% implied cap rate
+## 투자 성과
 
-즉 REIT NAV discount와 development platform value를 동시에 산 아이디어다.
+검증이 필요한 기존 가격 자료의 진입 후 누적 성과는 1개월 +10.54%, 6개월 +7.06%, 1년 +14.75%, 3년 +91.45%, 5년 +146.04%다.
 
----
+## 실제로 벌어진 일
 
-## 2. Source DB Performance
+2014년 말 안정화 자산 점유율은 사무실 95.2%, 소매 96.4%, 공동주택 95.7%였다. [1]
 
-Source SQL performance row는 이번 Batch 77에서 유일하게 존재한다.
+VIC 페이지의 진입가 표시는 $9.50이다. 기존 가격 이력이 적용한 약 $6.37과 차이가 나며, 동일 기준으로 보정할 자료가 없어 5년 +146%를 독립 검증하지 못했다. [2][1]
 
-| Horizon | factor | price return |
-|---|---:|---:|
-| 1W | 1.0444 | +4.44% |
-| 1M | 1.1054 | +10.54% |
-| 3M | 1.1138 | +11.38% |
-| 6M | 1.0706 | +7.06% |
-| 1Y | 1.1475 | **+14.75%** |
-| 2Y | 1.7163 | **+71.63%** |
-| 3Y | 1.9145 | **+91.45%** |
-| 5Y | 2.4604 | **+146.04%** |
+평가 기간 이후 회사의 전략도 바뀌었다. 2026년 3분기 경영진은 종합건설업과 기존 부동산 금융 포지션에서 철수했다고 밝혔다. [3]
 
-배당을 포함하지 않은 price factor라면 total return은 더 높다.
+## 왜 성공하거나 실패했나
 
----
+싸게 산 임대 자산과 자체 개발 역량 논지: 맞음. 개발 부문이 별도 성장 경로를 제공한다는 점이 장기 성과에 부합했다.
 
-## 3. 장기 사업 검증
+## 비슷한 아이디어를 다시 본다면
 
-2024년 AHH는:
-- normalized FFO **$118.9m / $1.29 per diluted share**
-- stabilized portfolio occupancy **96.0%**
-- property NOI **$171.0m**, +6.8%
-- annual dividends declared **$0.82/share**, +5.8%
+이미 임대가 안정된 자산과 아직 입주·공사 위험이 남은 개발 자산에 같은 수익률을 적용하지 않아야 한다.
 
-를 기록했다.
+## 비슷한 사례
 
-2025에는 higher-rate/deleveraging pressure로 normalized FFO가 $1.08/share로 낮아졌지만 stabilized occupancy는 95.3%로 유지됐다. 즉 original asset-quality thesis는 장기간 유효했고, 이후 금리와 capital structure가 새 변수로 들어왔다.
+기존 분석에 적힌 사례 없음.
 
----
+## 근거 자료
 
-## 4. 왜 성공했나
+1. <https://www.sec.gov/Archives/edgar/data/1569187/000155837016003756/ahh-20151231x10k.htm>
+2. <https://valueinvestorsclub.com/idea/ARMADA_HOFFLER_PROPERTIES/5695001856>
+3. <https://www.fool.com/earnings/call-transcripts/2026/11/03/ah-realty-trust-ahrt-q3-2026-earnings-call-transcript/>
 
-### ① Entry cap rate가 margin of safety였다
-8.8% implied cap rate는 좋은 occupancy를 가진 diversified portfolio 대비 높았다.
-
-### ② Internal development가 hidden operating asset이었다
-REIT를 단순 asset owner가 아니라 **land/development/construction → stabilized NOI** conversion machine으로 봤다.
-
-### ③ 배당이 기다리는 비용을 낮췄다
-rerating timing이 불확실해도 6%대 cash yield가 carry를 제공했다.
-
----
-
-## 5. 재사용 가능한 REIT 식
-
-**NAV return = starting NOI yield + same-store NOI growth + development value creation - financing cost change ± cap-rate rerating**
-
-개발형 REIT는 추가로:
-
-**Development spread = stabilized NOI / total development cost - market cap rate**
-
-를 봐야 한다.
-
----
-
-## 6. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| NAV discount thesis | 성공 |
-| Development platform | 성공 |
-| Dividend carry | 성공 |
-| 1Y outcome | 성공 |
-| 2~5Y outcome | 매우 강한 성공 |
-| Thesis score | **9.5/10** |
-| Process score | **9.9/10** |
-
-### 한 문장 교훈
-
-> **개발형 REIT는 cap rate만 보지 말고, 내부 조직이 개발원가를 stabilized NAV로 바꾸며 만드는 spread를 별도 사업으로 평가해야 한다.**
-
----
-
-## 7. Sources / Validation Notes
-
-1. VIC original / uploaded SQL, 2015-01-03.
-2. Source SQL performance row, idea_id `ac82ff51-c8fb-4c3e-b57e-e38d5bd9feaa`.
-3. Armada Hoffler 2024 Annual Report: https://ir.armadahoffler.com/static-files/4205e942-fb15-4f46-bd7d-21c41426a882
-4. 2025 Form 10-K / SEC: https://www.sec.gov/Archives/edgar/data/1569187/000156918726000021/ahh-20251231.htm
-
-### 데이터 품질
-- T0 thesis: **A**
-- source performance: **A (database row)**
-- company results: **A**
+검토 필요: 가격의 배당 조정 여부와 게시일 진입가를 맞춰 5년 수익률을 다시 계산해야 한다.

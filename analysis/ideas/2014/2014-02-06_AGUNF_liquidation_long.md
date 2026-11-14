@@ -1,132 +1,44 @@
-# Arctic Glacier Income Fund (AGUNF) — 2014-02-06 VIC Liquidation Long
+# Arctic Glacier Income Fund (AGUNF) — 2014-02-06 청산 지분 매수 아이디어
 
-> **Idea unit:** 2014-02-06 Arctic Glacier Income Fund liquidating trust-unit Long.
-> **Research as-of:** 2026-09-18. 원 SQL은 Short지만 실제는 **liquidation Long**이다.
+**판정:** 원금 회수 방향은 부분 성공. 보유 기간과 연환산 수익은 실패. 작성자 JetsFan.
 
----
+**아이디어 유형:** 영업 자산 매각 후 청산 회수.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| Issuer / Ticker | Arctic Glacier Income Fund / AGUNF |
-| VIC 게시일 / 작성자 | 2014-02-06 / JetsFan |
-| 실제 방향 | Liquidating trust-unit Long |
-| 원 SQL 방향 | **Short — 오류** |
-| entry | 약 **US$0.1945** |
-| expected total distributions | **US$0.23~0.25** |
-| expected nominal upside | **20~30%** |
-| expected timing | 약 **1년** |
-| expected IRR | **35%+** |
-| initial actual distribution | **US$0.155570**, 2015-01-22 |
-| later distribution | **C$0.042818335**, 2019 |
-| later distribution | **C$0.01427278**, 2020 |
-| final distribution | **C$0.00549502**, 2022 |
-| 최종 판정 | **recovery direction은 맞았지만 timing/IRR thesis 실패** |
+2015년 첫 분배는 US$0.15557였다. 뒷부분의 지급은 2019년, 2020년, 2022년까지 나뉘었다. 통화도 섞여 있어 단순히 더해 달러 기준 실현 수익률을 만들 수 없다.
 
-> **결론:** 2014 아이디어는 이미 operating assets를 매각한 Arctic Glacier의 남은 cash와 claims를 사는 liquidation trade였다. 첫 distribution은 2015년 **US$0.15557**로 예상 방향에 부합했다. 문제는 잔여 cash였다. 후속 distributions는 2019·2020·2022까지 늘어졌고, USD/CAD가 섞여 있어 exact realized IRR을 단순 합산할 수 없다. entry $0.1945 대비 원금은 대체로 회수 가능한 방향이었지만 **20~30%를 1년 내 얻고 35%+ IRR이라는 thesis는 명백히 실패**했다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문 투자논지
+Arctic Glacier가 이미 영업 자산을 팔고 남은 현금과 청구권을 매입하는 거래였다. 사려는 가격은 US$0.1945였고, 청산 합의와 현금 분배가 빨리 끝나면 매입가 이상의 금액을 회수할 것으로 봤다.
 
-원문은:
-- cash roughly US$118m,
-- claims roughly $32~38m,
-- no operating business risk,
-- Plan/claims resolution,
-- expected distribution $0.23~0.25/unit
+약 1년 내 20~30% 수익과 35% 이상 연환산 내부수익률을 기대했다. 충당금 해제나 법원의 분배 허가가 밀리면 명목 회수액이 비슷해도 연환산 성과는 떨어진다.
 
-을 바탕으로 purely event-driven recovery를 봤다.
+## 투자 성과
 
-핵심 risk는 asset value가 아니라 **claims amount와 time-to-distribution**이었다.
+게시일로부터 1개월·6개월·1년·3년·5년의 일관된 가격 시계열은 확보하지 못했다. 위 성과는 확인 가능한 시점과 지급 조건을 기준으로 했다.
 
----
+## 실제로 벌어진 일
 
-## 2. Claim Map
+법원은 2012년 6월 회사 사업과 대부분의 자산 매각을 승인했고, 7월 27일 H.I.G. 계열 인수자에게 넘겼다. [1]
 
-### C1. large initial distribution — **성공**
-2015-01-22 US$0.155570 지급.
+2021년 청산 자료에는 미수령 분배금의 청구 기간이 끝난 뒤 펀드를 해산한다는 계획이 적혀 있다. [2]
 
-### C2. total recovery > entry — **방향상 대체로 성공 가능**
-후속 CAD distributions가 추가됐다.
+## 왜 성공하거나 실패했나
 
-### C3. one-year completion — **강한 실패**
-final distribution은 2022년.
+첫 현금 분배와 원금 회수 방향 논지: 일부 맞음. 1년 내 수익과 35% 이상 내부수익률 논지: 틀림.
 
-### C4. 35%+ IRR — **강한 실패**
-잔여 cash가 5~8년 지연됐다.
+## 비슷한 아이디어를 다시 본다면
 
-### C5. cash/no operating risk means low risk — **부분 실패**
-administrative, tax, claims, legal, currency and timing risks가 남았다.
+청산 투자에서는 시간이 남아 있는 현금의 가치를 결정한다. 각 회차의 날짜와 통화로 계산해야 한다.
 
----
+## 비슷한 사례
 
-## 3. Distribution Timeline
+기존 분석에 적힌 사례 없음.
 
-| 시점 | Distribution |
-|---|---:|
-| 2015-01-22 | **US$0.155570** |
-| 2019-12 | **C$0.042818335** |
-| 2020-09 | **C$0.01427278** |
-| 2022-11 | **C$0.00549502 final** |
+## 근거 자료
 
-통화와 지급시점이 달라 exact IRR은 FX date를 복원하지 않고 산출하지 않는다.
-
----
-
-## 4. 핵심 오류
-
-Liquidation에서 residual cash는 안전해 보여도:
-- tax clearance,
-- litigation,
-- claim reserves,
-- monitor/administrative fees,
-- court approvals,
-- currency
-
-때문에 지급이 오래 지연될 수 있다.
-
-IRR은 **최종 회수액보다 시간에 훨씬 민감**하다.
-
----
-
-## 5. 재사용 가능한 교훈
-
-1. liquidation은 recovery amount와 payment date를 동시에 underwrite한다.
-2. cash shell에도 administrative burn이 있다.
-3. multiple currencies는 지급일 FX로 환산한다.
-4. 1년 예상 liquidation이 8년 걸리면 nominal gain이 있어도 IRR은 실패다.
-5. claims reserve의 release schedule을 catalyst map에 넣는다.
-
----
-
-## 6. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Initial recovery | 성공 |
-| Principal protection | 대체로 성공 방향 |
-| Timing | 강한 실패 |
-| IRR | 실패 |
-| Thesis score | 5.0/10 |
-| Process score | 9.8/10 |
-| 종합 | **recovery thesis 부분 성공 / IRR thesis 실패** |
-
-### 한 문장 교훈
-
-> liquidation에서는 **1달러를 받는가보다 그 1달러를 언제 받는가가 수익률을 결정한다.**
-
----
-
-## 7. Sources / Validation Notes
-
-1. VIC original: https://www.valueinvestorsclub.com/idea/ARCTIC_GLACIER_INCOME_FUND/3321607643
-2. Initial US$0.155570 distribution / Monitor report: https://www.alvarezandmarsal.com/sites/default/files/canada/twenty-second_report_of_the_monitor_may_27_2015.pdf
-3. 2020 C$0.01427278 distribution: https://webfiles.thecse.com/PressRelease_-_Third_Interim_Distribution.pdf
-4. 2022 final C$0.00549502 distribution: https://www.globenewswire.com/news-release/2022/11/07/2550327/0/en/arctic-glacier-income-fund-announces-final-distribution-and-delisting-from-the-cse.html
-
-### 데이터 품질
-- T0 thesis: **A**
-- distribution history: **A/B**
-- exact FX-adjusted IRR: **not reconstructed**
+1. <https://www.alvarezandmarsal.com/sites/default/files/canada/twenty-second_report_of_the_monitor_may_27_2015.pdf>
+2. <https://www.alvarezandmarsal.com/sites/default/files/canada/AG-%20Notice%20of%20Motion%20%28Arctic%29%20%20-%20Discharge%20-%20Nov3-21-FINAL.pdf>

@@ -1,135 +1,44 @@
-# A.H. Belo (AHC) — 2012-02-08 VIC Long
+# A.H. Belo (AHC) — 2012-02-08 매수 아이디어
 
-> **Idea unit:** 2012-02-08 A.H. Belo common equity Long.
-> **Research as-of:** 2026-09-21. 원 SQL은 Short지만 원문은 명백한 **Long**이다.
+**판정:** 2~3년 기준 강한 성공. 첫해는 부진. 작성자 jdr907.
 
----
+**아이디어 유형:** 매각 가능한 비핵심 자산과 주주 환원.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | A.H. Belo / AHC |
-| VIC 게시일 / 작성자 | 2012-02-08 / jdr907 |
-| 실제 방향 | Common equity Long |
-| 원 SQL 방향 | **Short — 오류** |
-| 원문 가격 | **$5.82** |
-| cash | 약 **$3/share** |
-| conservative real estate | 약 **$1/share** |
-| Classified Ventures value | 약 **$1/share** |
-| pension NPV | 약 **$2/share** |
-| valuation | **1.3x EBITDA / ~42% post-pension FCF yield** |
-| expected upside | **50~100%** |
-| 2012 YE close | **$4.65** |
-| 2013 YE close | **$7.47** |
-| 2014 capital return | special dividends **$3.75/share** |
-| 최종 판정 | **강한 2~3Y 성공 — asset monetization + cash return, 1Y timing은 부진** |
+2012년 말 가격은 $4.65였다. 2013년 Press-Enterprise, 2014년 Providence Journal과 Classified Ventures 관련 현금화가 이어졌고 특별배당 합계는 주당 $3.75였다. 2~3년 경로로 기대 상승 여력이 상당 부분 실현됐다.
 
-> **결론:** 2012 vintage는 2010보다 가격이 낮아지고 pension 부담이 더 명확해진 상태에서 cash·real estate·Classified Ventures를 보수적으로 합산했다. 첫 1년은 부진해 2012년 말 $4.65였지만 2013년 Press-Enterprise sale, 2014 Providence Journal·Classified Ventures monetization, 그리고 $3.75의 특별배당이 이어졌다. **50~100% upside thesis는 2~3년의 asset-sale/capital-return 경로로 상당 부분 실현**됐다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문 투자논지
+2012년의 A. H. Belo 제안은 낮아진 주가와 더 분명해진 연금 부담을 출발점으로 삼았다. 현금, 부동산, Classified Ventures 지분을 보수적으로 합하면 본업의 장기 축소를 가정해도 매수가를 웃돈다고 봤다.
 
-원문은 AHC를:
-- price $5.82
-- zero debt
-- cash ~$3/share
-- real estate ~$1/share
-- Classified Ventures ~$1/share
-- pension liability NPV ~$2/share
-- post-pension FCF yield 42%
+50~100% 상승을 기대했다. 말로 평가한 자산이 아니라 매각으로 회수한 돈과 실제 주주에게 준 현금이 투자 성과를 결정했다.
 
-로 봤다.
+## 투자 성과
 
-신문 본업 자체의 성장보다 **시장가격이 already liquidation-like**라는 점이 핵심이었다.
+게시일로부터 1개월·6개월·1년·3년·5년의 일관된 가격 시계열은 확보하지 못했다. 위 성과는 확인 가능한 시점과 지급 조건을 기준으로 했다.
 
----
+## 실제로 벌어진 일
 
-## 2. Claim Map
+연차 공시는 Press-Enterprise와 Providence Journal을 각각 2013년과 2014년 매각한 뒤 중단영업으로 분류했다. [1]
 
-### C1. company is not going out of business — **강한 성공**
-Dallas franchise는 계속 현금흐름을 냈다.
+2013년 11월의 별도 VIC 글은 당시 주가를 $7.02로 적고 자산 매각을 상승 요인으로 해석했다. [2]
 
-### C2. real estate / non-core assets monetize — **강한 성공**
-2013~14 대규모 자산매각이 실제 발생했다.
+## 왜 성공하거나 실패했나
 
-### C3. pension burden declines — **성공 방향**
-mandatory funding schedule이 시간이 지나며 완화됐다.
+자산 현금화와 주주 환원 논지: 맞음. 첫해의 빠른 재평가 논지: 틀림.
 
-### C4. 50~100% upside — **2~3Y 기준 성공**
-2013 price recovery와 2014 special dividends가 큰 가치를 반환했다.
+## 비슷한 아이디어를 다시 본다면
 
-### C5. 1Y quick rerating — **실패**
-2012 YE stock은 $4.65.
+팔 수 있는 자산만 골라도 매각, 연금 충당, 배당 사이에 얼마나 시간이 드는지 확인해야 한다.
 
----
+## 비슷한 사례
 
-## 3. 실제 경로
+기존 분석은 2010년 A. H. Belo 제안과 비교했다. 2012년에는 진입 가격이 낮아졌고 연금 의무를 더 명확히 반영할 수 있었다.
 
-| 시점 | 결과 |
-|---|---|
-| 2012-02 | VIC Long @ $5.82 |
-| 2012 YE | $4.65 |
-| 2013-11 | Press-Enterprise $27.25m sale |
-| 2013 YE | $7.47 |
-| 2014 | $1.50 special dividend |
-| 2014-09 | Providence Journal $46m sale |
-| 2014 | Classified Ventures monetization |
-| 2015-01 | $2.25 special dividend |
+## 근거 자료
 
----
-
-## 4. 왜 2012 Vintage가 더 좋았나
-
-2010 대비:
-- lower entry price
-- pension schedule better quantified
-- asset-sale pipeline clearer
-- dividend reinstated
-- balance sheet remained debt-free
-
-여서 **margin of safety가 더 컸다.**
-
----
-
-## 5. 재사용 가능한 교훈
-
-1. 동일 asset play도 entry price와 liability visibility에 따라 quality가 크게 달라진다.
-2. newspaper FCF보다 realizable non-core assets를 별도로 본다.
-3. special dividends는 asset thesis의 가장 직접적 payoff다.
-4. 1Y 부진과 3Y 성공을 구분한다.
-5. reverse split 이전 share basis와 이후 share basis를 섞지 않는다.
-
----
-
-## 6. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Asset valuation | 강한 성공 |
-| Pension underwriting | 성공 |
-| Capital return | 매우 강한 성공 |
-| Near-term timing | 실패 |
-| Thesis score | 9.0/10 |
-| Process score | 9.9/10 |
-| 종합 | **강한 성공 — 저가 진입 후 자산매각·특별배당으로 가치 실현** |
-
-### 한 문장 교훈
-
-> 쇠퇴기업도 **가격이 충분히 낮고 비핵심 자산이 실제 현금으로 바뀐다면 좋은 event-driven Long이 될 수 있다.**
-
----
-
-## 7. Sources / Validation Notes
-
-1. VIC original / uploaded SQL, 2012-02-08.
-2. A.H. Belo 2012 annual report — 2012 YE $4.65, dividends.
-3. 2013 annual report — 2013 YE $7.47.
-4. Press-Enterprise / Providence / Classified Ventures transaction filings.
-5. 2014 special-dividend filings.
-
-### 데이터 품질
-- T0 thesis: **A**
-- asset sales/dividends: **A**
-- exact reinvested total return: **not reconstructed**
+1. <https://www.sec.gov/Archives/edgar/data/0001413898/000141389815000007/a2014q410-k.htm>
+2. <https://valueinvestorsclub.com/idea/A._H._BELO_CORP/9097920168>

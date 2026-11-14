@@ -1,150 +1,45 @@
-# Amerigroup (AGP) — 2008-12-29 VIC Long
+# Amerigroup (AGP) — 2008-12-29 매수 아이디어
 
-> **Idea unit:** 2008-12-29 Amerigroup common equity Long.
-> **Research as-of:** 2026-09-18. 원 SQL Long과 실제 방향이 일치한다.
+**판정:** 매우 강한 성공. Medicaid 가입자 성장과 현금 인수. 작성자 elke528.
 
----
+**아이디어 유형:** 불황기 Medicaid 가입 확대와 장기 성장.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Amerigroup / AGP |
-| VIC 게시일 / 작성자 | 2008-12-29 / elke528 |
-| 실제 방향 | Common equity Long |
-| 당시 가격 | 약 **$29~30** |
-| 12/31/08 close | **$29.52** |
-| 핵심 논지 | recession/state-budget pressure → Medicaid managed-care outsourcing 확대 |
-| 2009 initial guidance | EPS **$2.50~2.65**, revenue **$4.8~4.9bn** |
-| 2009 raised guidance | EPS **$2.90~3.05**, revenue ~**$5.15bn** |
-| actual 2009 EPS | 약 **$2.85** |
-| 2009 membership | 약 **1.8m, +13.2%** |
-| terminal event | 2012 WellPoint acquisition |
-| takeout price | **$92 cash/share** |
-| 단순 price multiple | 약 **3.1x** |
-| 최종 판정 | **매우 강한 성공 — countercyclical Medicaid growth + strategic takeout** |
+2009년 가입자는 약 180만 명으로 13.2% 증가했다. 2012년 WellPoint가 주당 $92를 지급해 기존 분석의 2008년 말 $29대 진입가 대비 약 3.1배였다.
 
-> **결론:** 원문은 2008 recession이 Medicaid managed-care company에 오히려 구조적 tailwind가 될 수 있다고 봤다. 주정부의 세수 압박은 비용통제를 위해 fee-for-service Medicaid를 managed care로 넘길 유인을 키우고, 경기침체 자체는 Medicaid enrollment를 늘린다. 실제 2009 membership은 약 1.8m으로 13.2% 증가했고 revenue도 성장했다. 2012 WellPoint가 AGP를 **$92 cash/share**에 인수했다. 2008년 말 $29대 entry 대비 약 3.1배다.
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 1. 원문이 본 구조적 기회
+Amerigroup은 Medicaid 가입자를 대신 관리하는 보험사였다. 불황이 가입자를 늘리는 동시에 주 정부가 의료비를 통제하기 위해 직접 지급 방식에서 관리형 계약으로 옮길 유인을 키운다고 봤다.
 
-당시 미국 Medicaid:
-- eligibles 중 managed care penetration은 높았지만,
-- 비용기준으로는 aged/blind/disabled 등 high-cost populations가 fee-for-service에 많이 남아 있었다.
+자격이 늘어 실제 회원수가 증가하고, 정해진 보험료로 의료비를 감당하면 영업 이익이 커지는 구조였다. 예산 압박이 지급 단가를 낮출 수 있어 가입자 증가만으로 수익성을 보장할 수는 없었다.
 
-원문은 주정부 budget stress가:
-1. Medicaid enrollment를 늘리고,
-2. 동시에 cost management를 위해 private MCO outsourcing을 늘리는
+## 투자 성과
 
-이중 tailwind가 될 수 있다고 봤다.
+게시일로부터 1개월·6개월·1년·3년·5년의 일관된 가격 시계열은 확보하지 못했다. 위 성과는 확인 가능한 시점과 지급 조건을 기준으로 했다.
 
----
+## 실제로 벌어진 일
 
-## 2. 원문 투자논지
+WellPoint가 2012년 7월 발표한 $92 인수가는 직전 종가 $64.34보다 43% 높았다. 총 거래가치는 약 $49억이었다. [1][2]
 
-- state budget deficits
-- Obama fiscal stimulus / enhanced federal Medicaid match
-- SCHIP expansion
-- low penetration among high-cost populations
-- strong balance sheet
-- scalable provider/network infrastructure
+거래는 당초 예상한 2013년 1분기보다 빨리 2012년 12월 24일 완료됐다. [3]
 
-가 핵심이었다.
+## 왜 성공하거나 실패했나
 
----
+불황기 가입자 확대와 사업 성장 논지: 맞음. 인수로 확인된 장기 지분 가치 논지: 맞음.
 
-## 3. Claim Map
+## 비슷한 아이디어를 다시 본다면
 
-### C1. recession이 membership을 늘린다 — **강한 성공**
-2009 membership 약 1.8m, +13.2%.
+경기 침체가 보험 가입자 수와 계약 보험료, 의료비 비율에 주는 영향을 따로 봐야 한다.
 
-### C2. state outsourcing 확대 — **성공**
-Medicaid managed-care penetration은 장기적으로 계속 확대됐다.
+## 비슷한 사례
 
-### C3. 2009 earnings가 견조 — **성공**
-actual EPS 약 $2.85, 회사도 year 중 guidance를 올렸다.
+기존 분석에 적힌 사례 없음.
 
-### C4. balance sheet가 downside를 보호 — **성공**
-crisis를 큰 capital stress 없이 통과했다.
+## 근거 자료
 
-### C5. strategic value — **강한 성공**
-WellPoint가 $92/share all-cash acquisition.
-
----
-
-## 4. 실제 경로
-
-| 시점 | 결과 |
-|---|---|
-| 2008-12-29 | VIC Long around $29 |
-| 2009 | membership +13.2%, revenue/earnings growth |
-| 2009-07 | guidance raised to EPS $2.90~3.05 / revenue ~$5.15bn |
-| 2012-07-09 | WellPoint announces $92 cash acquisition |
-| 2012-12-24 | acquisition completed |
-
----
-
-## 5. Payoff
-
-12/31/08 close $29.52를 reference로:
-
-**$92 / $29.52 ≈ 3.12x**
-
-약 **+212%** price gain.
-
-회사 역사상 cash dividends는 없었으므로 takeout까지 price return이 핵심이다.
-
----
-
-## 6. 왜 좋은 Countercyclical Long이었나
-
-일반 recession beneficiary가 아니라:
-- unemployment ↑ → Medicaid eligible ↑
-- state tax revenue ↓ → outsourcing incentive ↑
-- federal match ↑ → enrollment financing support
-
-라는 정책·경제 feedback loop가 존재했다.
-
----
-
-## 7. 재사용 가능한 교훈
-
-1. 경기침체가 모든 healthcare payer에 같은 영향을 주지 않는다.
-2. government outsourcing은 budget pressure가 catalyst가 될 수 있다.
-3. beneficiary count보다 high-cost lives의 managed-care penetration을 본다.
-4. policy funding source와 state incentives를 함께 모델링한다.
-5. strategic buyer가 cost/network scale을 인정하면 public-market discount가 현금화될 수 있다.
-
----
-
-## 8. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Countercyclical thesis | 강한 성공 |
-| Membership growth | 강한 성공 |
-| Earnings thesis | 성공 |
-| Strategic exit | 강한 성공 |
-| Thesis score | 9.8/10 |
-| Process score | 9.8/10 |
-| 종합 | **매우 강한 성공 — ~$29.5→$92 cash, 약 3.1x** |
-
-### 한 문장 교훈
-
-> 불황기 healthcare에서 강한 Long은 **수요가 방어적인 기업이 아니라 불황 자체가 enrollment와 outsourcing을 동시에 늘리는 기업**일 수 있다.
-
----
-
-## 9. Sources / Validation Notes
-
-1. VIC original / uploaded SQL, 2008-12-29.
-2. Amerigroup 2008 Form 10-K — 12/31/08 close $29.52.
-3. Amerigroup 2009 results / guidance updates — membership ~1.8m, +13.2%, EPS ~$2.85.
-4. WellPoint acquisition announcement and completion — $92 cash/share.
-
-### 데이터 품질
-- T0 thesis: **A**
-- operating outcome: **A/B**
-- takeout price/date: **A**
+1. <https://www.sec.gov/Archives/edgar/data/0001064863/000119312512296756/d379084dex991.htm>
+2. <https://www.sec.gov/Archives/edgar/data/0001064863/000119312512338614/d390909dprem14a.htm>
+3. <https://www.sec.gov/Archives/edgar/data/0001156039/000119312512514010/d457011dex991.htm>
