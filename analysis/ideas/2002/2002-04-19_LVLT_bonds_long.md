@@ -1,438 +1,141 @@
-# Level 3 Communications (LVLT) — 2002-04-19 VIC Long
+# Level 3 Communications (LVLT) — 2002-04-19 채권 매수 아이디어
 
-> **Idea unit:** 이 게시일·증권 한 건만 분석한다. 같은 ticker의 다른 게시물은 별도 canonical 파일이다.
-> **Research as-of:** 2026-09-09. 원 SQL 방향은 Short로 보존하고 실제 원문 방향·증권은 research layer에서 교정했다.
+**판정:** 성공 — 회사는 파산을 피하고 여러 2008·2010년 만기 채무를 상환하거나 매입했다. 개별 채권의 정확한 수익률은 미검증. 작성자 nish697. 원 SQL은 Short이나 실제 원문은 채권 매수다.
 
----
+**아이디어 유형:** 파산 가능성을 높게 반영한 할인채권을 매수하는 부실채권 특수상황 투자. 유동성 유지와 채무 감축이 핵심이었다.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Level 3 Communications / LVLT |
-| VIC 게시일 / 작성자 | 2002-04-19 / nish697 |
-| 분석 증권 / 실제 방향 | Level 3 bonds / Long — 원문이 여러 issue를 열거해 단일 CUSIP 미확정 |
-| 원 SQL 방향 | Short — raw 값 보존, 실제 원문은 매수 논지 |
-| 기준 진입가격 | 원문 YTM 약 25~35% |
-| 기대기간 | 6~8년 |
-| raw horizon audit | 25%+ annual return for 6~8 years 주장 |
-| 최종 판정 | **성공 — bankruptcy 회피·여러 2008/2010 채무 상환, exact issue IRR은 미검증** |
+작성자는 Level 3 보통주가 과거 고점에서 약 97% 하락했으나 그보다 위험이 낮은 채권에서 25~35%의 만기수익률을 얻을 수 있다고 봤다. 통신망 구축이 끝났고 약 $2.1bn의 유동성이 2004년 현금흐름 흑자 전환까지 버틸 수 있는 금액이라고 판단했다. 6~8년간 연 25% 이상의 수익을 기대했다.
 
-> **결론:** Level 3가 파산하지 않고 2008·2010 만기채무를 실제 상환·상환전 매입했으므로 broad bond Long과 seniority 선택은 성공했다. 다만 원문이 하나의 CUSIP·매입가·coupon path를 고정하지 않아 모든 채권이 25~35% YTM으로 par 상환됐다고 일반화하거나 exact IRR을 만들 수 없다.
+실제 회사는 2002년 7월 $500m의 신규 후순위 전환사채를 조달하고 기존 채권을 할인 매입하거나 주식으로 교환하면서 생존했다.[1] 보통주의 희석은 채권자의 상환 가능성에는 도움이 될 수 있었다. 그러나 원문은 여러 채권을 함께 추천했으며 정확한 종목코드(CUSIP), 매입가격과 이자 지급 및 상환경로가 확정되지 않았다. 모든 채권이 예상한 만기수익률을 실현했다고 볼 수는 없다.
 
----
+## 회사와 당시 상황
 
-## 1. 회사는 정확히 무엇을 하는가
+### 회사 소개
 
-Level 3 Communications는 북미·유럽·중남미의 장거리·도시 광섬유망, IP backbone, enterprise buildings와 data center를 연결해 기업·통신사·콘텐츠 사업자에게 wavelength, transport, IP transit, VPN, voice, colocation을 팔았다. 선행 network cost는 크고 incremental on-net traffic의 비용은 낮다. 따라서 traffic 증가만으로는 충분하지 않고, 단위가격 하락보다 volume·on-net 전환이 빨라야 하며 gross margin과 EBITDA가 cash interest·capex를 넘은 뒤에야 common equity 가치가 생긴다.
+Level 3는 광섬유를 이용한 장거리 및 도시 통신망과 인터넷 접속시설을 구축해 통신사와 인터넷 기업, 일반 기업에 대역폭을 공급했다. 기존 통신망을 구축하는 데 큰 자본이 필요했지만 이미 구축한 망을 사용하는 추가 고객의 원가는 낮을 수 있었다.
 
-Common의 현금엔진은 `Core Network Services 매출 - access/network cost - SG&A - cash interest - capex - tax = equity FCF`다. Bank debt·채권은 enterprise value에서 senior claim, 담보, coupon, 만기, exchange/tender 조건을 적용한 회수액이 payoff다. 같은 회사라도 common, secured bank debt, subordinated convert의 손익은 서로 반대일 수 있다.
+채권 투자자는 보통주 투자자와 달리 계약된 이자 및 원금을 받을 권리가 있다. 회사의 모든 이익이 증가할 필요는 없으며 만기까지 생존하면서 해당 채권을 상환할 수 있는 현금 또는 차환 능력이 중요하다. 담보 유무 및 다른 채권 대비 변제 순위가 실제 손실에 영향을 준다.
 
-### 가치사슬과 security payoff
+### 당시 상황
 
-고객 traffic와 계약매출이 access/network cost, SG&A, cash interest, capex, tax를 통과한 뒤 common에 남는다. Debt 아이디어는 enterprise value보다 담보·선순위·만기·refinancing source가 먼저다. Pair는 long bond와 short common, option hedge의 각 cash flow를 별도로 기록해야 한다.
+원문은 2000년 초 약 $130까지 오른 보통주가 당시 약 $4.50에 거래됐다고 설명했다. 인터넷 기업이 파산하면서 매출채권 및 향후 반복매출이 감소했다. 반면 광섬유망의 상당 부분이 완공돼 신규 투자비를 줄일 수 있었다.
 
-### 매 분기 볼 핵심 KPI
+작성자는 2001년 말 채무를 담보부 $1.357bn(은행대출 $1.125bn 및 모기지 $232m), 선순위 무담보 $3.370bn, 후순위 무담보 전환사채 $1.340bn으로 나눴다. 합계 약 $6.067bn이다. 이는 원문의 채무별 금액이며 FY2001 공시의 전체 장기부채 $6.216bn과 차이가 있다. 회계 및 채무 범위 차이는 확인하지 못했다.
 
-CNS organic·constant-currency revenue, enterprise buildings·on-net connects, churn, price decline 대비 traffic volume, incremental gross/EBITDA margin, capex/revenue, FCF, cash interest, liquidity, 순레버리지, maturity wall, debt-for-equity dilution
+선순위 채권으로 2008년 만기 9.125%·11%·10.5% 달러채와 10.75% 유로채, 2010년 만기 12.875%·11.25% 달러채 및 11.25% 유로채를 열거했다. 후순위 전환사채는 2009년 및 2010년 만기 6% 채권이었다. 각각의 위험과 회수율은 동일하지 않다.
 
----
+## 투자 아이디어
 
-## 2. 당시 상황과 시장이 가격에 넣은 것
+### 어떤 유형의 아이디어인가
 
-주가는 고점 대비 97% 하락한 약 $4.50, 채권은 25~35% YTM이었다. 논지는 IP dominance, optics-to-optics, dark fiber lighting에 향후 10년 $500bn 필요, outsourcing, data traffic 고성장의 다섯 전제를 바탕으로 모든 Level 3 bonds가 지급될 것이라 봤다. 2001말 debt는 secured $1.357bn, senior unsecured $3.370bn, subordinated $1.340bn, 합계 $6.067bn. cash $1.5bn+unused revolver $650m으로 $2.1bn liquidity가 있었고 2004 FCF+를 기대했다.
+재무적인 어려움으로 파산 위험이 가격에 반영된 채권을 매수한 뒤 회사가 생존하고 계약된 이자 및 원금을 지급하면 높은 수익을 얻는 부실채권 투자다. 보통주의 성장이나 시장의 높은 평가 배수가 핵심이 아니었다.
 
-### Reverse expectations
+회사의 이익이 낮더라도 만기까지 현금을 확보하고 담보 또는 선순위 청구권으로 충분히 회수하면 투자가 성공할 수 있다. 반대로 기업이 생존하더라도 개별 채권이 할인 교환이나 불리한 조건 변경을 겪으면 처음 예상한 수익률은 달성하지 못할 수 있다.
 
-25~35% YTM은 시장이 default, coercive exchange, subordination, duration을 크게 가격에 넣었다는 뜻이다. network cost $10bn은 recovery value가 아니며 dark-fiber replacement spending이 실제 수요로 전환되지 않을 수 있다. bond별 담보·만기·exchange 조건을 구분해야 한다.
+### 왜 기회로 봤나
 
----
+작성자는 통신망 구축에 이미 $10bn 이상을 지출했고 앞으로 신규 설비투자의 80% 이상이 실제 매출과 연결된 지출이 될 것으로 봤다. 인터넷 기업의 파산은 일시적인 수요 충격이며 장기 데이터 수요는 증가할 것이라고 판단했다. 경쟁사들은 자금 부족으로 사업을 계속하기 어려워 공급과잉도 완화될 것으로 예상했다.
 
-## 3. 원문 투자논지 지도
+원문에 따르면 1999~2001년 매출은 각각 $515m, $1.2bn, $1.5bn이었고 연간 FCF는 -$2.9bn, -$4.4bn, -$2.1bn이었다. FCF는 설비투자까지 반영한 잉여현금흐름이다. 망 완공 이후 현금소진이 감소할 가능성을 중요한 근거로 삼았다.
 
-### C1. $2.1bn liquidity가 FCF+까지 연결 — 부분 성공
+작성자는 CEO James Crowe 및 이사회 의장 Walter Scott Jr.와 Berkshire Hathaway의 관계를 신뢰했다. 당시 Berkshire가 약 $350m의 Level 3 채권을 매수했다는 소문을 언급했으나 해당 소문은 확인되지 않았다. 2002년 7월 실제 투자와 같은 거래라고 볼 수 없다.
 
-**원문 주장**
+### 돈을 벌 논리
 
-cash $1.5bn과 revolver $650m이면 2004까지 버틴다.
+이미 완공한 망의 고객 매출이 늘고 신규 건설투자가 감소하면 FCF 적자가 축소된다. 보유 현금과 약정 신용한도로 그 기간을 버티고 비핵심 자산을 매각해 추가 현금을 확보할 수 있었다.
 
-**경제적 메커니즘**
+시장에서 채권이 액면보다 크게 할인돼 있으면 회사가 현금을 이용해 싼 가격으로 기존 채무를 제거할 수 있다. 채권을 주식으로 교환하는 방법도 있다. 이는 기존 보통주의 지분을 희석하더라도 남은 채무의 상환능력을 개선한다. 새로운 후순위 자금의 유입도 기존 선순위 채권자의 위험을 낮출 수 있다.
 
-liquidity가 burn·interest·maturity를 흡수한다.
+### 작성자의 계산
 
-**T0 근거**
+2001년 말 현금 및 시장성증권 약 $1.5bn, 미사용 회전신용한도 $650m을 합해 약 $2.1bn의 가용 유동성을 제시했다. 원문은 2002년 FCF 적자가 $1bn보다 작고 2003년 $500m보다 작으며 2004년 흑자 전환할 것으로 예상했다. 이를 합하면 2002~2003년 예상 적자는 $1.5bn 미만으로 약 $600m 이상의 여유자금이 존재한다는 계산이었다. 신용한도를 언제든지 사용할 수 있는지와 만기, 필수 원금상환 및 담보 제약도 검토해야 한다.
 
-2001말 liquidity와 burn forecast.
+2002년 2월 25일 회사 발표를 인용해 아시아 사업 매각으로 현금흐름 손익분기까지 약 $300m 절감, 1분기에 액면 약 $195m의 채무를 매입 또는 주식교환으로 감축했고 6개월 동안 액면 $2.1bn을 감축했다고 설명했다. 회사의 예상과 달리 분석가들은 미래 현금 부족 약 $500m을 전망했다.
 
-**숨은 가정**
+채권 만기수익률(YTM) 25~35%는 약정된 이자와 만기 원금이 예정대로 지급되는 경우의 연환산 수익률이다. 개별 채권의 매입가, 이자율, 만기와 상환조건을 고정하지 않았으므로 원문의 수익률을 하나의 투자성과로 계산할 수 없다.
 
-revolver 가용성과 burn forecast가 유지된다.
+### 촉매
 
-**사전 반증조건**
+게시 직후인 2002년 4월 1분기 실적 및 수정 전망, 할인채무 감축, 경쟁사의 공급 축소 및 2004년 현금흐름 흑자 전환이었다. 기대기간은 각 채권의 만기까지 약 6~8년이었다.
 
-liquidity runway가 2004 이전 소진되면 반증.
+### 작성자가 인정한 위험
 
-**실제 결과**
+인터넷 수요 둔화, 대역폭의 가격 하락, 분석가들의 현금 부족 추정치를 인정했다. 그러나 경영진의 정직성과 사업 역량을 근거로 상환 위험을 낮게 판단했다. 신뢰할 만한 경영진이라는 사실이 개별 채권의 계약조건이나 회수율을 대신하지 않는다.
 
-신규자본·discount repurchase를 병행해 bankruptcy를 피했다.
+### 글이 전제한 것
 
-**정량 gap**
+미사용 신용한도와 현금이 실제로 가용해야 하고 자본비용 및 지출이 예상 범위에 머물러야 했다. 만기 이전에 충분한 현금창출이나 차환 및 신규 자금조달이 가능해야 했다. 특정 후순위 채권이 불리한 교환조건을 적용받지 않아야 했다.
 
-단독 liquidity보다 liability management 기여 큼.
+## 투자 성과
 
-**분석 오류 또는 제한**
+원문은 6~8년간 연 25% 이상을 기대했다. 개별 채권의 실제 거래가격과 이자 지급시점, 현금 상환 및 주식교환 내역을 완전히 확인하지 못해 1개월·6개월·1년·3년·5년 수익률 및 만기 IRR을 계산하지 않는다. 채권의 수익률을 보통주 주가로 대체하지 않는다.
 
-static cash bridge로 봤다.
+회사의 실제 채무 감축과 일부 상환은 장기 생존의 방향을 입증한다. 다만 회사가 주식 또는 할인된 현금을 지급해 채무를 제거했다는 사실만으로 해당 채권이 액면 전액을 지급받았다고 볼 수 없다.
 
-**재사용 교훈**
+## 실제로 벌어진 일
 
-credit runway는 신규자본과 교환확률을 포함한다.
+2002년 1분기 순이자비용은 $129m으로 전년보다 $9m 감소했다. 기존 채권의 매입 및 선순위 차입금리가 낮아진 영향이었다. 영업현금흐름은 전년 동기 +$260m에서 -$65m으로 악화했다.[2] 부채감축은 진행됐으나 영업에서 곧바로 현금이 남지는 않았다.
 
-### C2. FCF burn이 -$2.1bn→0으로 축소 — 부분 실패
+2002년 4월 23일 실적 발표에서 연결 EBITDA $51m, 조정 EBITDA $124m으로 1월 전망 $90m을 웃돌았다. 통신 매출총이익률 76%, GAAP 통신매출 $278m으로 직전 분기 $269m보다 약 3% 늘었다.[3] 채권의 긍정적인 촉매였으나 개별 채권 가격의 반응은 확인하지 못했다.
 
-**원문 주장**
+2002년 7월 8일 9%의 2012년 만기 후순위 전환사채 $500m을 발행하기로 했다. Longleaf Partners $300m, Berkshire Hathaway $100m, Legg Mason $100m이 참여했고 전환가는 $3.41이었다. 직전 거래일 보통주 종가 $2.89에서 발표 당일 $4.36까지 올라 약 50% 이상 상승했다. 2분기 공시에 따르면 조달 이후 현금 및 시장성증권은 약 $1.55bn이었다.[1][4] 보통주의 주가반응과 달리 채권의 실현수익률은 확인하지 못했다.
 
-2002 <-$1bn, 2003 <-$500m, 2004 positive다.
+2002년 상반기 자회사 Level 3 Finance는 액면 $89m의 부채를 현금 $31m에 매입했다. 액면의 약 35%에 해당한다.[5] 2003년 약 2억 1,600만 주, 가치 약 $953m을 부채와 교환했다. 2004년에는 약 2억 1,400만 주, 가치 $879m의 채무 교환이 있었다.[6] 새로운 주식의 발행은 채권자의 상환 가능성을 개선하는 한편 기존 보통주를 희석했다.
 
-**경제적 메커니즘**
+2004년 말까지 2008년 만기 10.75% 선순위 유로채 원금 €500m 중 €450m이 매입됐다.[7] 기존 분석의 2004년 2008년 만기채 매입가격 액면의 83~89%, 2006·2008년 상환액 $398m·$62m·$20m, 2010년 6% 전환사채 $111m 상환은 이번 조사에서 재확인하지 못했다. $1.125bn의 담보대출 상환도 기존 분석에 기록돼 있으나 이번 메모에서는 직접 확인되지 않았다.
 
-망 완공과 매출성장이 자금수요를 줄인다.
+2008년 12월에는 2009년 만기 후순위채 액면 $124m을 현금 $114m(약 92%)에 매입하고 다른 액면 $173m을 $121m(약 70%)에 매입했다.[8] 회사가 부채를 줄였지만 매입에 응한 채권자에게는 각기 다른 회수율이 적용됐다. 매수 가격에 따라 실제 투자수익은 달라진다.
 
-**T0 근거**
+2007년 Broadwing 인수에는 현금 약 $753m과 신주 약 1억 2,300만 주(가치 $688m)가 사용됐다. 2011년 만기 10% 전환 선순위채 약 $605m을 보통주 약 1억 9,680만 주로 교환했다.[9] 적극적인 채무 및 자본구조 관리를 통해 기업이 생존한 경로다. 2011년 Global Crossing 인수를 마쳤고 기존 분석에 따르면 2017년 11월 CenturyLink에 인수됐다.[10] 원래 만기기간 이후의 회사 가치 상승은 개별 채권의 만기수익을 증명하지 않는다.
 
-1999~01 burn history와 원문 forecast.
+## 왜 성공 또는 실패했나
 
-**숨은 가정**
+**$2.1bn의 유동성이 생존을 가능하게 한다는 논지: 부분 성공.** 회사는 생존했지만 신규 후순위 자본과 채무교환도 필요했다.
 
-가격·고객신용·통합비가 안정된다.
+**현금소진 감소 및 2004년 FCF 흑자 논지: 부분 실패.** 장기 현금흐름 전환은 지연됐다는 기존 판정을 유지한다. 정확한 2004년 FCF는 미확인이다.
 
-**사전 반증조건**
+**통신망 가치가 채무를 뒷받침한다는 논지: 부분 성공.** 사업이 생존하고 장기간 활용됐으나 당시 청산가치는 미검증이다.
 
-2004에도 큰 burn이면 timing 반증.
+**할인채무 매입의 가치 창출 논지: 맞음.** 실제 큰 폭으로 할인된 채권 매입 및 채무 교환이 이루어졌다.
 
-**실제 결과**
+**모든 채권 전액 지급 논지: 부분 성공.** 여러 채무의 매입 및 상환이 있었지만 할인매입과 주식교환도 있었으며 개별 채권별 결과는 미확인이다.
 
-단순 forecast보다 전환이 늦었고 debt actions가 생존을 보완했다.
+**6~8년 연 25% 이상 수익 논지: 방향 성공·수치 미검증.** 회사 생존으로 상환 가능성이 높아졌으나 실제 만기수익률을 계산하지 못했다.
 
-**정량 gap**
+## 성공·실패 요인 분류
 
-timing miss, terminal survival hit.
+부채와 유동성을 검토해 보통주 대신 채권을 선택한 점이 성공 요인이었다. 반면 경영진에 대한 신뢰와 회사의 생존을 모든 채권의 높은 수익률로 일반화했다. 기존 논지 점수 8.0/10, 분석 과정 7.5/10을 유지한다.
 
-**분석 오류 또는 제한**
+## 다음에 비슷한 아이디어를 본다면
 
-operating path를 낙관했다.
+개별 채권의 종목코드, 매입가격, 이자, 만기, 담보와 변제순위를 고정한다. 신용약정 및 제한자금과 분기별 현금소진을 검토한다. 할인매입·교환·정상상환을 구분하고 실제 지급일마다 현금흐름을 기록한다. 기업의 생존과 개별 채권의 수익률을 따로 검증한다.
 
-**재사용 교훈**
+## 비슷한 사례
 
-credit는 peak funding need를 stress한다.
+기존 분석에 적힌 사례 없음.
 
-### C3. network value가 debt를 덮음 — 부분 성공
+## 근거 자료
 
-**원문 주장**
+[1] https://www.sec.gov/Archives/edgar/data/0000794323/000095013002004923/d424b5.txt
 
->$10bn 구축비가 $6.1bn debt에 recovery cushion을 준다.
+[2] https://www.sec.gov/Archives/edgar/data/0000794323/000079432302000025/f10q_03312002.txt
 
-**경제적 메커니즘**
+[3] https://www.sec.gov/Archives/edgar/data/0000794323/000079432302000020/f8k991_04242002.txt
 
-strategic/reproduction value가 creditor recovery를 지지한다.
+[4] https://money.cnn.com/2002/07/08/news/companies/level3/index.htm ; https://www.sec.gov/Archives/edgar/data/0000794323/000079432302000035/f10q_06302002.txt
 
-**T0 근거**
+[5] https://www.sec.gov/Archives/edgar/data/0000794323/000079432302000053/f10q_09302002.txt
 
-network cost와 debt stack.
+[6] https://www.sec.gov/Archives/edgar/data/0000794323/000110465907015635/a07-5428_110k.htm
 
-**숨은 가정**
+[7] https://www.sec.gov/Archives/edgar/data/0000794323/000104746905006668/a2153221z10-k.htm
 
-distress sale haircut 뒤에도 EV가 debt 이상이다.
+[8] https://www.sec.gov/Archives/edgar/data/0000794323/000104746909002002/a2190910z10-k.htm
 
-**사전 반증조건**
+[9] https://www.sec.gov/Archives/edgar/data/0000794323/000104746908002075/a2182924z10-k.htm
 
-asset sale bid가 senior claims 아래면 반증.
+[10] https://www.sec.gov/Archives/edgar/data/0001061322/000104746911005940/a2204503zdefm14a.htm ; https://www.sec.gov/Archives/edgar/data/794323/000119312517329395/d459582d8k.htm
 
-**실제 결과**
-
-파산 없이 debt를 관리했고 장기 strategic sale이 성사됐다.
-
-**정량 gap**
-
-기업수준 방향 확인·당시 liquidation value 미확인.
-
-**분석 오류 또는 제한**
-
-cost와 sale value를 동일시했다.
-
-**재사용 교훈**
-
-recovery는 cash EBITDA와 comparable sale value를 함께 쓴다.
-
-### C4. debt retirement가 accretive — 성공
-
-**원문 주장**
-
-회사가 할인채를 사면 face debt와 interest가 줄어든다.
-
-**경제적 메커니즘**
-
-cash 1달러로 1달러 이상 claim을 제거한다.
-
-**T0 근거**
-
-6개월간 face $2.1bn retirement 주장.
-
-**숨은 가정**
-
-현금소진보다 discount capture가 크다.
-
-**사전 반증조건**
-
-repurchase 뒤 liquidity가 위험수준이면 반증.
-
-**실제 결과**
-
-2004 83~89 매입, 이후 상환·교환이 이어졌다.
-
-**정량 gap**
-
-실제 liability management 확인.
-
-**분석 오류 또는 제한**
-
-issue별 우선순위 차이를 덜 봤다.
-
-**재사용 교훈**
-
-discount repurchase는 runway와 함께 평가한다.
-
-### C5. 모든 bonds가 전액지급 — 부분 성공
-
-**원문 주장**
-
-25~35% YTM 채권은 모두 par로 갚힌다.
-
-**경제적 메커니즘**
-
-기업생존과 maturity extension이 principal을 보존한다.
-
-**T0 근거**
-
-원문 debt list와 liquidity.
-
-**숨은 가정**
-
-모든 issue가 coercive exchange 없이 동일 회수한다.
-
-**사전 반증조건**
-
-어느 issue라도 haircut이면 표현 반증.
-
-**실제 결과**
-
-여러 2008/2010 채무는 상환됐지만 일부는 교환·할인매입됐다.
-
-**정량 gap**
-
-broad survival 성공, all-issue literal claim 미확인.
-
-**분석 오류 또는 제한**
-
-security specificity 부족.
-
-**재사용 교훈**
-
-채권 thesis는 issue matrix가 필수다.
-
-### C6. 25%+ annual return 6~8년 — 성과 방향 성공·수치 미검증
-
-**원문 주장**
-
-매입 YTM이 realized return으로 이어진다.
-
-**경제적 메커니즘**
-
-coupon 재투자와 par repayment가 복리수익을 만든다.
-
-**T0 근거**
-
-원문 quoted YTM.
-
-**숨은 가정**
-
-매입가·coupon·exit와 tender가 명확하다.
-
-**사전 반증조건**
-
-교환·조기상환·가격차이로 realized cash flow가 바뀌면 재계산.
-
-**실제 결과**
-
-principal survival은 확인됐으나 거래 cash-flow가 없다.
-
-**정량 gap**
-
-exact IRR 계산불가.
-
-**분석 오류 또는 제한**
-
-quoted YTM을 realized IRR로 취급할 위험.
-
-**재사용 교훈**
-
-수익률에는 cash-flow 날짜와 security ID를 남긴다.
-
----
-
-## 4. 당시 Valuation과 Payoff Structure
-
-1998~2001 revenue는 $392m→$515m→$1.2bn→$1.5bn으로 늘었지만 FCF는 1999 -$2.9bn, 2000 -$4.4bn, 2001 -$2.1bn이었다. 원문은 2002 burn <$1bn, 2003 <$500m, 2004 positive를 예상했다. 핵심 coverage는 $2.1bn liquidity가 inflection까지 burn·interest·maturity를 덮는지였다.
-
-### 시나리오 분석
-
-| 시나리오 | 핵심 가정 | 기대 payoff | 실제 대조 |
-|---|---|---|---|
-| Bear | FCF 지연·exchange haircut | sub debt 손실 | issue별 일부 교환 |
-| Base | liquidity bridge·할인매입 | 높은 carry+par 회수 | 여러 2008/2010 채무 상환 |
-| Bull | 2004 FCF+·rerating | 25~35% YTM 온전 실현 | exact issue 미확인 |
-
-### 핵심 수치
-
-| 지표 | T0 | 기대 | 실제 | 판정 |
-|---|---|---|---|---|
-| Debt stack | $6.067bn | 전액 service | bank debt·2008/2010 notes 상환/관리 | 성공 |
-| Liquidity | $2.1bn | 2004까지 bridge | 신규자본·교환 병행 | 부분 |
-| FCF | 2001 -$2.1bn | 2004 positive | 전환 지연 | 미달 |
-| Quoted YTM | 25~35% | realized | exact issue IRR 없음 | 미검증 |
-| 2008/2010 maturities | distressed | par recovery | 여러 issue 실제 지급 | 성공 |
-
-### 촉매와 시간
-
-판정 horizon은 **6~8년**다. 이후 사건은 장기 가설 검증에는 쓰되 원 horizon의 실현수익률을 대체하지 않는다.
-
----
-
-## 5. 실제로 무슨 일이 일어났는가 — 사후 타임라인
-
-| 날짜 | 사건 | 논지에 미친 의미 |
-|---|---|---|
-| 2002-04-19 | VIC bond Long | 25~35% YTM |
-| 2002 | junior convert financing·discount retirements | liquidity 연장 |
-| 2003 | $1.125bn secured facility 상환 | senior credit 개선 |
-| 2004 | 2008 notes 83~89에 매입 | liability management |
-| 2006 | 2008 notes 약 $460m 상환 | principal recovery |
-| 2008 | 잔여 2008 notes 지급 | maturity 통과 |
-| 2009 | 6% converts 일부 교환 | 경로 분기 |
-| 2010 | 잔여 6% converts 약 $111m 만기상환 | 생존 확인 |
-
-### 실제 사업·자본구조 추이
-
-회사는 2002~04 할인매입과 신규자본으로 maturity를 관리했다. 2004년에는 일부 2008 notes를 83~89에 매입했고, 2006년 남은 9.125% 2008 notes 약 $398m과 10.5% 2008 notes 약 $62m을 상환했다. 2008년 남은 11% 2008 notes 약 $20m과 euro notes를 지급했다. 6% converts는 2008~09 매입·교환 후 2010년 잔액 약 $111m을 만기에 상환했다.
-
----
-
-## 6. 실제 투자결과 — 가격 경로와 실현 가능성
-
-원문이 특정 CUSIP, clean price, accrued interest, trade/exit date를 고정하지 않았다. 따라서 observed outcome은 'broad bond basket의 principal survival 성공'으로 판정하되 25~35% realized YTM, MFE·MAE는 계산하지 않는다.
-
-가격 series가 없으면 수익률·MFE·MAE를 추정하지 않는다. Bond·pair는 exact issue, coupon, exchange, short borrow와 cash-flow date가 있어야 IRR을 계산한다.
-
----
-
-## 7. Claim별 사후 판정
-
-| Claim | 내용 | Weight | 판정 | 핵심 gap |
-|---|---|---:|---|---|
-| C1 | $2.1bn liquidity가 FCF+까지 연결 | 20% | 부분 성공 | 단독 liquidity보다 liability management 기여 큼. |
-| C2 | FCF burn이 -$2.1bn→0으로 축소 | 18% | 부분 실패 | timing miss, terminal survival hit. |
-| C3 | network value가 debt를 덮음 | 18% | 부분 성공 | 기업수준 방향 확인·당시 liquidation value 미확인. |
-| C4 | debt retirement가 accretive | 16% | 성공 | 실제 liability management 확인. |
-| C5 | 모든 bonds가 전액지급 | 16% | 부분 성공 | broad survival 성공, all-issue literal claim 미확인. |
-| C6 | 25%+ annual return 6~8년 | 12% | 성과 방향 성공·수치 미검증 | exact IRR 계산불가. |
-
----
-
-## 8. 무엇이 실제 수익 또는 손실을 만들었는가
-
-성공은 network TAM보다 liquidity 확보, 할인 debt retirement, maturity extension, 신규 junior capital과 점진적 operating improvement가 만들었다. common dilution은 bondholder survival에 오히려 긍정적일 수 있었다.
-
-### Counterfactual
-
-같은 enterprise가 생존해도 특정 subordinated issue가 강제교환·할인 tender를 겪었다면 '모든 채권 25~35% 수익' 주장은 유지되는가?
-
----
-
-## 9. 분석 오류 유형과 최초 경고
-
-회사 생존 분석은 강했지만 여러 채권을 하나의 수익률로 묶고 Buffett association과 management ethics를 credit protection처럼 사용했다.
-
-### 최초로 관찰 가능했던 경고신호
-
-2004 FCF 전환이 지연되거나 $2.1bn liquidity가 예상 burn보다 빨리 줄면 핵심 반증이었다. 실제로 회사는 단순 cash burn 종료 대신 적극적 liability management를 택했다.
-
----
-
-## 10. 재사용 가능한 교훈과 다음 분석 체크리스트
-
-### Lesson 1
-
-distressed debt는 회사가 아니라 CUSIP·seniority·문서 단위로 분석한다.
-
-### Lesson 2
-
-equity dilution은 채권 회수율을 높일 수 있다.
-
-### Lesson 3
-
-replacement cost는 recovery waterfall에서 담보가능성과 매각비용을 반영한다.
-
-### 지금 같은 아이디어를 다시 본다면
-
-- CUSIP·매입 clean price
-- seniority·guarantee
-- restricted cash·revolver
-- 분기 burn
-- mandatory maturities
-- exchange/tender terms
-- coupon·exit cash-flow dates
-
----
-
-## 11. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Business thesis | 장기 생존 성공 |
-| Valuation thesis | 높은 YTM 보상 적중 |
-| Catalyst thesis | liability management로 변경 |
-| Timing / path | 대체로 성공 |
-| Security selection | 채권 Long 우수·issue 모호 |
-| Thesis score | 8.0/10 |
-| Process score | 7.5/10 |
-| 종합 | **성공 — bankruptcy 회피·여러 2008/2010 채무 상환, exact issue IRR은 미검증** |
-
-### 한 문장 교훈
-
-> distressed debt는 회사가 아니라 CUSIP·seniority·문서 단위로 분석한다.
-
----
-
-## 12. Sources / Validation Notes
-
-1. VIC source-DB preserved original — Value Investors Club / source SQL, 2002-04-19. T0 원문, 작성자, raw 방향, valuation·catalyst 수치의 기준.
-2. [Level 3 2002 Form 10-K/A](https://www.sec.gov/Archives/edgar/data/794323/000104746903013081/a2108070z10-ka.htm) — SEC / Level 3, 2003-04. 2001~02 liquidity, debt repurchase와 junior convert financing 검증.
-3. [Level 3 2004 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000104746905006668/a2153221z10-k.htm) — SEC / Level 3, 2005-03. $1.125bn secured facility 전액상환과 2008 notes 할인매입 검증.
-4. [Level 3 2007 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000104746908002075/a2182924z10-k.htm) — SEC / Level 3, 2008-02. 인수통합, debt/equity financing, 2008 cash consumption 전망 검증.
-5. [Level 3 2011 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000079432312000003/lvlt-123111_10k.htm) — SEC / Level 3, 2012-02. Global Crossing 종결, $958m adjusted EBITDA, $716m interest, 1-for-15 reverse split 검증.
-6. [Global Crossing acquisition announcement](https://www.sec.gov/Archives/edgar/data/794323/000119312511093638/dex991.htm) — SEC / Level 3, 2011-04-11. pro-forma revenue·EBITDA와 synergy 기대 검증.
-7. [Level 3 2014 proxy](https://www.sec.gov/Archives/edgar/data/794323/000104746915003240/a2223988zdef14a.htm) — SEC / Level 3, 2015-04. 2014 sustainable FCF $325m과 2013 대비 $372m 개선 검증.
-8. [Level 3 2015 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000079432316000025/lvlt-123115_10k.htm) — SEC / Level 3, 2016-02. 2015 FCF $626m과 성숙기 cash conversion 검증.
-9. [Level 3 2016 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000079432317000002/lvlt-123116_10k.htm) — SEC / Level 3, 2017-02. 2016 FCF $1.009bn과 merger 전 재무상태 검증.
-10. [CenturyLink / Level 3 merger proxy](https://www.sec.gov/Archives/edgar/data/794323/000119312517040682/d282157ddefm14a.htm) — SEC, 2017-02. $26.50 cash + 1.4286 CTL shares의 계약조건 검증.
-11. [Level 3 merger completion 8-K](https://www.sec.gov/Archives/edgar/data/794323/000119312517329395/d459582d8k.htm) — SEC / Level 3, 2017-11-01. 거래 종결과 실제 consideration 검증.
-12. [CenturyLink 2017 Form 10-K](https://www.sec.gov/Archives/edgar/data/18926/000001892618000012/ctl2017123110k.htm) — SEC / CenturyLink, 2018-02. former LVLT ownership 약 49%와 acquisition accounting 검증.
-13. [CenturyLink FY2018 results and 2019 outlook](https://www.sec.gov/Archives/edgar/data/18926/000001892619000003/ctl4q20188-kexhibit991.htm) — SEC / CenturyLink, 2019-02. 2019 FCF guidance와 dividend reset 검증.
-14. [Lumen Q3 2022 results](https://ir.lumen.com/news/news-details/2022/Lumen-Technologies-reports-third-quarter-2022-results/default.aspx) — Lumen Technologies, 2022-11-02. common dividend elimination과 capital-allocation 전환 검증.
-
-### 데이터 품질
-
-- T0 원문·metadata: **A/B** — source SQL과 공개 VIC URL을 기준으로 했다. 공개 URL이 없는 글도 source DB 본문은 보존돼 있다.
-- 사업·거래·자본구조: **A** — SEC·회사 1차자료를 우선했다.
-- 가격·수익률: **C 또는 미검증** — 원 DB에 performance row가 없어 원문 회고·공시가격만 제한적으로 썼다.
-- raw SQL direction은 **Short**, 실제 research direction은 위 snapshot의 매수·pair 방향이다. raw 값을 덮어쓰지 않았다.
+**자료 한계:** 인계 원문과 기존 분석, 검색요약 중심 조사 메모에 근거했다. 외부 공시를 독립 재열람하지 않았다. 특정 채권의 매입가격, 상환 내역 및 이자 지급일, 실제 IRR은 미확인이다. 2008·2010년 채권별 상환 관련 기존 분석의 일부 수치도 재검증되지 않았다.
