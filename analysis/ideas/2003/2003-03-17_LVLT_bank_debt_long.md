@@ -1,436 +1,135 @@
-# Level 3 Communications (LVLT) — 2003-03-17 VIC Long
+# Level 3 Communications (LVLT) — 2003-03-17 선순위 담보대출 매수 아이디어
 
-> **Idea unit:** 이 게시일·증권 한 건만 분석한다. 같은 ticker의 다른 게시물은 별도 canonical 파일이다.
-> **Research as-of:** 2026-09-09. 원 SQL 방향은 Short로 보존하고 실제 원문 방향·증권은 research layer에서 교정했다.
+**판정:** 강한 성공 — 2003년 10월 1일 대출 전액 상환. 작성자 jon64. 원 SQL은 Short이나 실제 원문은 은행대출 매수다.
 
----
+**아이디어 유형:** 재무적으로 어려운 회사의 선순위 담보부 채무를 할인된 가격에 매수해 원금 상환과 이자를 얻는 특수상황 투자.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Level 3 Communications / LVLT |
-| VIC 게시일 / 작성자 | 2003-03-17 / jon64 |
-| 분석 증권 / 실제 방향 | $1.125bn senior secured purchase-money bank debt / Long |
-| 원 SQL 방향 | Short — raw 값 보존, 실제 원문은 매수 논지 |
-| 기준 진입가격 | 약 83; L+325~450 |
-| 기대기간 | 3.5~4.5년 maturity |
-| raw horizon audit | 원문 12% unlevered·20%+ 2:1 levered |
-| 최종 판정 | **강한 성공 — 2003년 facility 전액상환** |
+작성자는 Level 3의 전체 약 $6bn 채무를 상환할 수 있다고 확신하지는 않았다. 그러나 그중 $1.125bn 규모의 선순위 담보부 은행대출은 충분한 자산으로 뒷받침되므로 액면 100당 약 83에 매수할 수 있다면 유리하다고 판단했다. 예상 만기는 3.5~4.5년, 차입 없이 연 약 12%, 2대1 레버리지 사용 시 20% 이상의 수익을 기대했다.
 
-> **결론:** 83에 매입한 $1.125bn senior secured facility는 회사가 2003년에 현금·restricted cash와 신규 10.75% notes proceeds로 전액상환했다. 원문의 3.5~4.5년보다 빨리 credit event가 해소돼 security selection은 강하게 성공했다. 정확한 settlement date·coupon carry가 없어 12%/levered IRR은 재계산하지 않는다.
+2003년 10월 1일 회사는 해당 신용시설을 전액 상환하고 종료했다. 신규 10.75% 선순위채 $500m과 보유 현금·제한자산을 사용했다.[1] 게시 후 약 6.5개월 만에 상환돼 예상보다 빨리 원금 회수가 이루어졌다. 83의 가격에서 액면 전액을 받으면 이자 및 비용 전 약 20.5%의 가격수익을 얻는다. 정확한 매매 결제일과 변동금리 이자 및 차입조건은 미확인이다.
 
----
+## 회사와 당시 상황
 
-## 1. 회사는 정확히 무엇을 하는가
+### 회사 소개
 
-Level 3 Communications는 북미·유럽·중남미의 장거리·도시 광섬유망, IP backbone, enterprise buildings와 data center를 연결해 기업·통신사·콘텐츠 사업자에게 wavelength, transport, IP transit, VPN, voice, colocation을 팔았다. 선행 network cost는 크고 incremental on-net traffic의 비용은 낮다. 따라서 traffic 증가만으로는 충분하지 않고, 단위가격 하락보다 volume·on-net 전환이 빨라야 하며 gross margin과 EBITDA가 cash interest·capex를 넘은 뒤에야 common equity 가치가 생긴다.
+Level 3는 대규모 광섬유망을 구축해 통신사 및 기업에 인터넷 접속, 데이터 전송 및 관련 서비스를 공급했다. 이미 구축한 망에 고객의 트래픽을 연결하면 기존 외부망 이용료를 줄이고 단위 전송비를 낮출 수 있었다. 그러나 당시 높은 부채와 지속적인 적자로 보통주의 가치는 매우 불확실했다.
 
-Common의 현금엔진은 `Core Network Services 매출 - access/network cost - SG&A - cash interest - capex - tax = equity FCF`다. Bank debt·채권은 enterprise value에서 senior claim, 담보, coupon, 만기, exchange/tender 조건을 적용한 회수액이 payoff다. 같은 회사라도 common, secured bank debt, subordinated convert의 손익은 서로 반대일 수 있다.
+비핵심 사업으로 소프트웨어 재판매 사업도 보유했다. 소프트웨어를 사서 고객에게 재판매하는 사업은 매출액이 크더라도 이익률이 낮을 수 있다. 전체 회사의 매출을 통신망의 수익성으로 해석하면 안 된다.
 
-### 가치사슬과 security payoff
+### 당시 상황
 
-고객 traffic와 계약매출이 access/network cost, SG&A, cash interest, capex, tax를 통과한 뒤 common에 남는다. Debt 아이디어는 enterprise value보다 담보·선순위·만기·refinancing source가 먼저다. Pair는 long bond와 short common, option hedge의 각 cash flow를 별도로 기록해야 한다.
+2003년 2월 4일 파산절차에 있던 Genuity의 자산과 사업 인수를 완료했다. 당초 발표한 $242m에서 $105m 낮은 대가였다는 보도가 있다. 원문의 인수가 약 $130m과 비슷하지만 정확한 조정 내역은 확인하지 못했다.[2]
 
-### 매 분기 볼 핵심 KPI
+2002년 매출 $3.15bn은 105% 증가했으나 주로 Corporate Software와 Software Spectrum 인수 덕분이었다. 4분기 순손실 $313m, 주당 $0.73의 손실을 기록했다. 2003년 1분기는 Genuity 통합비용 등으로 주당손실 $0.65 및 영업현금흐름 약 -$20m을 전망했다.[3]
 
-CNS organic·constant-currency revenue, enterprise buildings·on-net connects, churn, price decline 대비 traffic volume, incremental gross/EBITDA margin, capex/revenue, FCF, cash interest, liquidity, 순레버리지, maturity wall, debt-for-equity dilution
+업계 전반의 상황도 어려웠다. 2002년 하이일드 채권 부도금액 중 약 57%가 통신 업종이었다는 연구가 있다. 2003년에는 통신·케이블 고수익채가 강하게 반등했다는 자료가 있다.[4] 같은 회사의 자본구조 안에서도 선순위 대출과 후순위채 및 보통주의 경제적 결과가 달라질 수 있었다.
 
----
+## 투자 아이디어
 
-## 2. 당시 상황과 시장이 가격에 넣은 것
+### 어떤 유형의 아이디어인가
 
-원문은 $1.125bn outstanding, 최대 $1.275bn의 purchase-money senior secured bank debt를 83에 매수해 L+325~450, 약 12% unlevered yield를 제시했다. minimum cash covenant $400~500m이 약 31c coverage, noncore software resale 사업 $60m EBITDA를 $350~450m으로 평가해 약 30c, core post-Genuity EBITDA $550~650m을 더해 3~4x coverage를 주장했다. Genuity는 $130m+약 $50m burn으로 샀고 $660m run-rate revenue의 margin을 30%→64%→80%로 높일 것으로 봤다.
+부실 우려로 할인된 선순위 담보채권을 매수하고 이자수입 및 액면가 상환을 통해 수익을 얻는 투자다. 보통주처럼 회사 전체 순이익이 성장할 필요는 없다. 기존 회사의 현금 및 담보와 추가 금융조달로 특정 채무를 정상 상환할 수 있으면 투자논지가 성립한다.
 
-### Reverse expectations
+작성자는 앞선 Level 3 투자 제안들을 긍정적으로 평가하지 않았지만 Genuity 인수 이후 은행대출의 회수 가능성이 개선됐다고 판단했다. 전체 자본구조를 감당할 수 있는지는 유보한 채 특정한 선순위 증권에 집중했다.
 
-가격 83은 secured claim인데도 refinancing·cash-burn·담보가치 불확실성을 반영했다. 3~4x coverage는 software resale valuation과 예상 EBITDA를 합친 going-concern 수치라 liquidation coverage가 아니다. leverage를 얹으면 recovery는 같아도 margin-call과 funding risk가 추가된다.
+### 왜 기회로 봤나
 
----
+은행대출은 담보가 있고 다른 무담보 및 후순위 채무보다 먼저 지급받을 수 있었다. 원문은 $1.125bn의 잔액이 추가 인출로 최대 $1.275bn이 될 수 있다고 설명했다. 최소 현금 유지약정 및 비핵심 소프트웨어 사업, 핵심 통신사업의 가치가 이를 충분히 뒷받침한다고 판단했다.
 
-## 3. 원문 투자논지 지도
+Genuity는 빠른 현금소진으로 채권자들이 매각가격보다 거래의 빠른 종결을 중요하게 여겼다고 원문은 설명했다. 다른 대형 경쟁사들도 파산이나 종결 지연 위험이 있었으므로 Level 3가 유리한 조건으로 자산을 매수할 수 있었다는 분석이다.
 
-### C1. secured debt가 3~4x covered — 성공
+### 돈을 벌 논리
 
-**원문 주장**
+Genuity의 기존 고객을 Level 3 자체망으로 이전해 외부망 접속비를 절감한다. 기존 데이터센터와 접속거점을 통합하고 중복 인력을 줄이면 낮은 가격으로 인수한 사업이 추가 EBITDA와 현금을 창출할 수 있었다. EBITDA는 이자·세금·감가상각을 차감하기 전 이익이다.
 
-cash·resale·core value가 claim을 여러 번 덮는다.
+최소 현금 유지약정이 있고 비핵심 사업을 처분할 수 있다면 대규모 영업현금이 생기기 전에도 선순위 대출을 상환할 수 있었다. 새로운 무담보채를 발행해 기존 은행대출을 상환하는 차환도 가능했다. 실제로는 이러한 차환 및 보유현금이 원금 회수의 직접적인 원천이 됐다.
 
-**경제적 메커니즘**
+### 작성자의 계산
 
-담보와 seniority가 downside recovery를 높인다.
+대출금리는 트랜치별 LIBOR(당시 변동금리의 기준이 되는 금리)에 3.25~4.50%포인트를 더하는 구조였다. 액면 100당 83에 매수해 100을 상환받으면 차익은 17, 투자금 대비 약 20.48%다. 약 4년 뒤 상환된다고 가정한 가격 상승분의 연복리수익률은 약 4.77%이며 변동금리 이자수입을 더하면 원문의 연 12% 예상에 접근할 수 있었다.
 
-**T0 근거**
+작성자는 최소 현금 유지약정 $400~500m을 최대 인출 대출 $1.275bn과 비교했다. 하단 $400m은 액면의 약 31.4%다. 소프트웨어 재판매 사업은 EBITDA 약 $60m, 기업가치 $350~450m으로 평가해 추가 약 30%의 가치가 있다고 봤다. 이 두 자산만으로 약 60%의 회수 가능성이 있다는 판단이었다. 실제 담보권 범위 및 다른 청구권을 반영하지 않고 이 가치를 확정된 하한으로 볼 수는 없다.
 
-$400~500m cash covenant, resale $350~450m, core EBITDA.
+핵심 통신사업의 인수 통합 후 EBITDA $550~650m과 필요 투자비 $250~350m을 예상했다. Genuity만의 연환산 매출 약 $660m을 기존망에 옮기면 매출총이익률이 약 30%에서 64%, 장기적으로 약 80%까지 높아질 수 있다고 계산했다. 분기 판매관리비가 $120m에서 $35~45m으로 감소한다고 가정해 연간 추가 EBITDA $200~300m, 추가 투자비 $25~75m을 기대했다. 약 $130m 인수대금과 통합기간 현금소진 $50m을 감안해 인수 IRR 100% 이상도 가능하다고 봤다. 이 수익률은 실제 실현액이 아니다.
 
-**숨은 가정**
+### 촉매
 
-going-concern values가 stress에서도 유지된다.
+Genuity 인수 이후 실적 개선, 2004년 2분기 FCF 흑자 전환 및 은행대출 원금 상환이었다. 목표기간은 3.5~4.5년이었다. 조기 차환도 채권 회수의 가능한 경로였지만 정확한 종결일을 예상한 것은 아니었다.
 
-**사전 반증조건**
+### 작성자가 인정한 위험
 
-coverage가 1x 아래면 반증.
+망 구축 과정에서 쌓인 매입채무 등 운전자본 부담, 가입자가 정체하거나 감소하는 전화접속 인터넷 시장의 가격경쟁, 2003년 약 $120m으로 추정한 통신사 간 정산수입의 폐지를 언급했다. 회사 전체 채무를 감당할 수 있다고 보장하지 않았다.
 
-**실제 결과**
+파산 신청 시 담보권자가 원금과 신청 이후 이자를 받을 것으로 예상했지만 변제기간이 약 2년 늘면 무차입 수익률이 연 10% 수준으로 낮아진다고 봤다. 실제 법적 변제 결과는 담보가치와 계약 및 절차에 따라 달라질 수 있었다.
 
-facility는 2003년 par 전액상환됐다.
+### 글이 전제한 것
 
-**정량 gap**
+최소 현금 유지약정이 실제로 유효하고 선순위 담보대출의 회수재원이 다른 청구권에 의해 훼손되지 않아야 했다. 통신사업의 가치와 유동성이 상환 시점까지 유지돼야 했다. 레버리지 전략은 금융기관의 대출 연장, 담보요구 및 조달금리에도 영향을 받았다.
 
-recovery 100% 직접 확인.
+## 투자 성과
 
-**분석 오류 또는 제한**
+2003년 3월 17일 게시 후 10월 1일까지 약 6.5개월이었다. 액면 83에 매수해 100을 받았다면 이자를 제외한 약 +20.48%의 가격수익이다. 이는 원문의 가격과 확인된 전액상환 사실을 이용한 계산이지 실제 투자자의 결제 내역은 아니다.
 
-coverage 구성요소 중복 가능성.
+1개월 및 6개월 채권 시세는 확인하지 못했다. 채권이 조기에 상환됐으므로 이후 1년·3년·5년의 가격수익률도 동일 증권에 대해 계산할 수 없다. 실제 변동금리 이자와 매매 수수료 및 차입 비용이 없어 정확한 무차입 IRR 및 레버리지 수익률은 미검증이다. 보통주 수익률로 대신하지 않는다.
 
-**재사용 교훈**
+## 실제로 벌어진 일
 
-recovery bridge는 중복 없는 자산·현금으로 만든다.
+2003년 4월 발표한 1분기 통신매출은 $708m으로 전분기 $273m에서 증가했다. 통신 EBITDA $398m이라는 검색 요약도 있다.[5] Genuity 편입이 크게 기여한 것으로 보이나 개별 사업의 직접적인 이익 기여 및 조정 항목을 확인하지 못했다. 이를 원문의 연간 통합 이후 EBITDA와 동일하게 비교하지 않는다.
 
-### C2. Genuity 인수가 EBITDA를 만든다 — 미검증/비핵심
+2003년 9월 29일 회사는 2011년 만기 10.75% 선순위채 $500m의 발행조건을 확정했다. 10월 1일 $1.125bn의 담보부 신용시설을 전액 상환하고 종료했다. 회사의 연결 장기부채는 $625m 감소했다.[1] 신규 채권은 상환액의 약 44.4%였고 나머지는 보유 현금 및 제한자산으로 충당했다.
 
-**원문 주장**
+후속 공시에는 $625m을 제한현금과 보유현금으로 상환했다는 설명과 $400m의 제한증권을 사용했다는 설명이 있다.[6] 세부 자금구성을 정확히 대조하지 못했다. 상환 시 약 $24m의 미상각 발행비용을 이자비용으로 처리하고 $4m의 사전상환 수수료를 지급했다. 담보시설 종료로 기존 약정이 사라졌고 첫 대규모 만기는 2008년으로 연장됐다.
 
-$180m 이하 투입으로 $200~300m EBITDA를 얻는다.
+은행대출이 이미 상환된 이후인 2003년 4분기 FCF는 -$15m, 연간 -$139m, 4분기 조정 OIBDA(감가상각 전 영업이익)는 $129m이었다.[7] 2004년에는 대형 고객의 물량 감소가 우려됐으며 5월 -$180~200m의 연간 FCF 전망이 10월 -$280~310m으로 낮아졌다.[8] 이는 핵심 사업의 흑자 전환이 예상대로 이루어지지 않았음을 보여준다. 그러나 이미 상환된 은행대출의 원금 회수에는 영향을 주지 않았다.
 
-**경제적 메커니즘**
+기존 분석에 따르면 회사는 이후에도 채무교환과 사업통합을 진행했고 2011년 Global Crossing 인수, 2017년 CenturyLink 인수를 거쳤다. 이러한 장기 기업 생존보다 2003년 특정 대출의 정상상환이 원래 투자에서 중요한 결과였다.
 
-망 통합과 access-cost 절감이 margin을 30→64→80%로 높인다.
+## 왜 성공 또는 실패했나
 
-**T0 근거**
+**선순위 담보대출의 충분한 회수 가능성 논지: 맞음.** 2003년 10월 실제 전액상환을 확인했다. 다만 자산가치가 채무의 3~4배였다는 배수는 미검증이다.
 
-$660m run-rate revenue와 synergy estimate.
+**Genuity의 추가 EBITDA $200~300m 논지: 미검증.** 거래와 매출 확대는 확인했으나 개별 사업의 실현 이익은 미확인이다. 해당 논지가 실현되기 전에도 채무가 상환됐다.
 
-**숨은 가정**
+**최소 현금 유지약정의 31% 회수 논지: 기존 성공 판정 유지.** 현금 및 제한자산이 상환에 사용됐다. 정확한 약정 금액과 변제순위는 미확인이다.
 
-customer churn과 integration cost가 낮다.
+**소프트웨어 재판매 사업의 약 30% 회수 기여 논지: 미검증.** 해당 사업의 실제 처분가치와 상환 기여액을 확인하지 못했다.
 
-**사전 반증조건**
+**83의 가격에서 원금 상환 및 연 12% 수익 논지: 성공·수치 제한.** 조기 상환에 따른 약 20.5% 가격 차익의 계산은 가능하지만 이자를 포함한 정확한 연환산 수익은 미확인이다.
 
-margin·revenue가 계획보다 크게 낮으면 반증.
+**2대1 레버리지의 20% 이상 수익 논지: 미검증.** 조달금리와 담보요구 및 실제 보유 내역이 없다.
 
-**실제 결과**
+## 성공·실패 요인 분류
 
-상환은 Genuity 완전 정상화 전에 refinancing으로 이뤄졌다.
+같은 기업의 보통주보다 선순위 담보채무를 선택하고 최소 현금 유지약정과 상환재원을 분리해 분석한 점이 성공 요인이었다. 실제 결과는 사업의 큰 흑자 전환을 기다릴 필요 없이 차환 및 현금 상환을 통해 발생했다. 기존 논지 점수 9.0/10 및 분석 과정 8.5/10을 유지한다.
 
-**정량 gap**
+## 다음에 비슷한 아이디어를 본다면
 
-credit 성공의 필요조건이 아니었음.
+담보와 채무별 순위, 제한현금 및 최소 현금 약정을 직접 검토한다. 개별 트랜치의 이자율 및 만기, 조기상환 조건을 확인한다. 상환 재원이 사업에서 얻은 현금인지 신규 차입인지 구분한다. 차입을 활용한 수익률은 담보가격 변동과 추가 증거금 및 실제 조달비용을 차감한다.
 
-**분석 오류 또는 제한**
+## 비슷한 사례
 
-extreme margin을 base에 넣었다.
+기존 분석에 적힌 사례 없음.
 
-**재사용 교훈**
+## 근거 자료
 
-security payoff의 필수·보조 claim을 구분한다.
+VIC 원문: https://valueinvestorsclub.com/idea/Level_3_Bank_Debt/9040413468
 
-### C3. cash covenant가 31c floor — 성공
+[1] https://www.sec.gov/Archives/edgar/data/0000794323/000079432303000043/f8k991_10012003.txt
 
-**원문 주장**
+[2] https://www.sec.gov/Archives/edgar/data/0000794323/000104746904007927/a2130516z10-k.htm ; https://techmonitor.ai/?p=60575
 
-$400~500m minimum cash가 principal 일부를 보호한다.
+[3] https://www.sec.gov/Archives/edgar/data/0000794323/000079432303000005/f8k991_020320031.txt
 
-**경제적 메커니즘**
+[4] https://archive.nyu.edu/bitstream/2451/27147/2/wpa03010.pdf ; https://www.risk.net/node/1510255
 
-covenant breach 전 lender가 통제권·remedy를 얻는다.
+[5] https://www.sec.gov/Archives/edgar/data/0000794323/000079432303000018/f8k991_04242003.txt
 
-**T0 근거**
+[6] https://www.sec.gov/Archives/edgar/data/0000794323/000104746904006762/a2130058z10-qa.htm
 
-원문 covenant와 principal.
+[7] https://www.sec.gov/Archives/edgar/data/0000794323/000079432304000017/f8k_02052004.txt
 
-**숨은 가정**
+[8] https://www.sec.gov/Archives/edgar/data/0000794323/000079432304000097/f8k_05032004.txt ; https://www.sec.gov/Archives/edgar/data/0000794323/000079432304000196/f8k991_10272004.txt
 
-cash가 unrestricted이며 lender가 선순위 접근 가능하다.
-
-**사전 반증조건**
-
-waiver·restricted cash면 haircut.
-
-**실제 결과**
-
-cash·restricted cash가 실제 takeout 재원에 포함됐다.
-
-**정량 gap**
-
-floor mechanism 확인.
-
-**분석 오류 또는 제한**
-
-covenant cash와 recovery cash를 동일시할 위험.
-
-**재사용 교훈**
-
-현금의 법적 가용성과 pledge를 확인한다.
-
-### C4. resale 사업이 약 30c coverage — 미검증
-
-**원문 주장**
-
-$60m EBITDA 사업이 $350~450m 가치다.
-
-**경제적 메커니즘**
-
-비핵심 매각이 secured debt를 줄일 수 있다.
-
-**T0 근거**
-
-원문 EBITDA·multiple.
-
-**숨은 가정**
-
-분리가능하고 buyer·tax leakage가 작다.
-
-**사전 반증조건**
-
-매각불가·multiple 압축이면 반증.
-
-**실제 결과**
-
-직접 매각회수보다 refinancing이 facility를 갚았다.
-
-**정량 gap**
-
-30c valuation은 직접 검증되지 않음.
-
-**분석 오류 또는 제한**
-
-예상 asset sale을 현금처럼 합산했다.
-
-**재사용 교훈**
-
-coverage는 realizability·tax·timing haircut을 둔다.
-
-### C5. 83 매입은 12% unlevered — 성공·수치 제한
-
-**원문 주장**
-
-coupon과 par accretion으로 연 12%를 번다.
-
-**경제적 메커니즘**
-
-floating coupon과 17-point pull-to-par가 수익을 만든다.
-
-**T0 근거**
-
-83 price, L+325~450, 3.5~4.5년.
-
-**숨은 가정**
-
-par repayment와 coupon 전액지급.
-
-**사전 반증조건**
-
-haircut·payment block이면 반증.
-
-**실제 결과**
-
-par 전액상환 확인.
-
-**정량 gap**
-
-exact carry/date 없어 IRR 미확인.
-
-**분석 오류 또는 제한**
-
-headline yield만 남길 위험.
-
-**재사용 교훈**
-
-bond return은 cash-flow 날짜로 검산한다.
-
-### C6. 2:1 leverage로 20%+ — 미검증
-
-**원문 주장**
-
-은행채권을 차입해 equity IRR을 높인다.
-
-**경제적 메커니즘**
-
-asset yield와 funding spread 차이가 equity return을 증폭한다.
-
-**T0 근거**
-
-원문 leverage illustration.
-
-**숨은 가정**
-
-financing이 maturity까지 유지되고 margin call이 없다.
-
-**사전 반증조건**
-
-haircut·repo rate 상승이면 thesis 훼손.
-
-**실제 결과**
-
-asset은 par 상환됐지만 financing record가 없다.
-
-**정량 gap**
-
-levered realized IRR 미검증.
-
-**분석 오류 또는 제한**
-
-회수성공을 레버리지 성공으로 일반화할 수 없다.
-
-**재사용 교훈**
-
-financing terms 없는 levered IRR은 확정하지 않는다.
-
----
-
-## 4. 당시 Valuation과 Payoff Structure
-
-unlevered payoff는 par accretion 17포인트+floating coupon이다. maturity까지 약 4년이면 단순 price accretion만 연 4.8% 수준이고 coupon을 더해 약 12% 주장에 접근한다. 다만 실제 조기상환일·LIBOR fixing·accrued interest가 없어 exact IRR을 만들지 않는다. 2:1 leverage의 20%+는 repo rate·haircut·margin call을 차감해야 한다.
-
-### 시나리오 분석
-
-| 시나리오 | 핵심 가정 | 기대 payoff | 실제 대조 |
-|---|---|---|---|
-| Bear | refinancing 실패·담보가치 하락 | 83 아래 recovery | 미발생 |
-| Base | new notes·cash로 takeout | coupon+17pt accretion | 2003 전액상환 |
-| Bull | 빠른 상환+2:1 leverage | 20%+ 주장 | exact IRR 미확인 |
-
-### 핵심 수치
-
-| 지표 | T0 | 기대 | 실제 | 판정 |
-|---|---|---|---|---|
-| 매입가/상환 | 약 83 | par | 2003 전액상환 | 성공 |
-| Principal | $1.125bn | covered | 전액상환 | 성공 |
-| Coupon | L+325~450 | 지급 | exact cash dates 없음 | 제한 |
-| Unlevered return | 약 12% 주장 | 실현 | 방향 성공·IRR 미확인 | 제한 |
-| Genuity EBITDA | $200~300m 예상 | margin 80% | payoff에 불필요 | 미검증 |
-
-### 촉매와 시간
-
-판정 horizon은 **3.5~4.5년 maturity**다. 이후 사건은 장기 가설 검증에는 쓰되 원 horizon의 실현수익률을 대체하지 않는다.
-
----
-
-## 5. 실제로 무슨 일이 일어났는가 — 사후 타임라인
-
-| 날짜 | 사건 | 논지에 미친 의미 |
-|---|---|---|
-| 2003-03-17 | VIC bank debt Long | 83·12% unlevered |
-| 2003 | 10.75% senior notes 조달 | secured takeout 재원 |
-| 2003 | $1.125bn facility 전액상환 | security payoff 성공 |
-| 2004 | 다른 2008 notes 할인매입 | credit 개선 지속 |
-| 2006 | 2008 notes redemption | maturity 관리 |
-| 2011 | Global Crossing 결합 | enterprise 생존 |
-
-### 실제 사업·자본구조 추이
-
-Level 3는 2003년에 cash·restricted cash와 신규 10.75% senior notes proceeds를 사용해 $1.125bn purchase-money Senior Secured Credit Facility를 전액상환했다. 이는 enterprise turnaround를 기다리지 않고 해당 senior claim이 현금으로 회수된 직접적 security outcome이다.
-
----
-
-## 6. 실제 투자결과 — 가격 경로와 실현 가능성
-
-83 매입, par repayment라는 방향은 확인된다. 그러나 exact purchase settlement, floating coupon cash dates, repayment date와 leverage financing cost가 없어 unlevered 12% 및 levered 20%+ IRR은 수치 확정하지 않는다.
-
-가격 series가 없으면 수익률·MFE·MAE를 추정하지 않는다. Bond·pair는 exact issue, coupon, exchange, short borrow와 cash-flow date가 있어야 IRR을 계산한다.
-
----
-
-## 7. Claim별 사후 판정
-
-| Claim | 내용 | Weight | 판정 | 핵심 gap |
-|---|---|---:|---|---|
-| C1 | secured debt가 3~4x covered | 20% | 성공 | recovery 100% 직접 확인. |
-| C2 | Genuity 인수가 EBITDA를 만든다 | 18% | 미검증/비핵심 | credit 성공의 필요조건이 아니었음. |
-| C3 | cash covenant가 31c floor | 18% | 성공 | floor mechanism 확인. |
-| C4 | resale 사업이 약 30c coverage | 16% | 미검증 | 30c valuation은 직접 검증되지 않음. |
-| C5 | 83 매입은 12% unlevered | 16% | 성공·수치 제한 | exact carry/date 없어 IRR 미확인. |
-| C6 | 2:1 leverage로 20%+ | 12% | 미검증 | levered realized IRR 미검증. |
-
----
-
-## 8. 무엇이 실제 수익 또는 손실을 만들었는가
-
-수익의 직접 driver는 높은 담보순위, par까지 17포인트 discount, 회사의 refinancing 능력과 신규 unsecured capital이었다. Genuity margin 80%나 2004 FCF+가 완전히 실현돼야만 회수되는 구조가 아니었다.
-
-### Counterfactual
-
-Genuity synergy가 실패해도 신규 unsecured 자본으로 secured facility를 par 상환할 수 있다면 가장 중요한 thesis는 enterprise turnaround인가 seniority/refinancing인가?
-
----
-
-## 9. 분석 오류 유형과 최초 경고
-
-원문은 좋은 security를 골랐지만 going-concern asset values를 단순 합산했고 2:1 leverage의 financing·margin-call risk를 작게 다뤘다.
-
-### 최초로 관찰 가능했던 경고신호
-
-minimum cash covenant 하회 또는 10.75% notes 발행 실패가 즉시 반증이었으나, 실제로 refinancing이 먼저 성사됐다.
-
----
-
-## 10. 재사용 가능한 교훈과 다음 분석 체크리스트
-
-### Lesson 1
-
-distress에서 좋은 회사보다 먼저 갚히는 증권을 찾는다.
-
-### Lesson 2
-
-senior claim은 equity FCF가 아니라 refinancing capacity로도 상환된다.
-
-### Lesson 3
-
-levered bond IRR은 asset yield와 funding·margin-call risk를 분리한다.
-
-### 지금 같은 아이디어를 다시 본다면
-
-- facility principal
-- collateral·guarantee
-- cash covenant
-- new-money issuance
-- restricted cash
-- coupon fixing
-- exact repayment date
-
----
-
-## 11. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Business thesis | 일부 불필요·방향 적중 |
-| Valuation thesis | 83→par 적중 |
-| Catalyst thesis | refinancing 조기 성공 |
-| Timing / path | 예상보다 빠른 성공 |
-| Security selection | 탁월 |
-| Thesis score | 9.0/10 |
-| Process score | 8.5/10 |
-| 종합 | **강한 성공 — 2003년 facility 전액상환** |
-
-### 한 문장 교훈
-
-> distress에서 좋은 회사보다 먼저 갚히는 증권을 찾는다.
-
----
-
-## 12. Sources / Validation Notes
-
-1. [VIC original idea](https://www.valueinvestorsclub.com/idea/Level_3_Bank_Debt/9040413468) — Value Investors Club / source SQL, 2003-03-17. T0 원문, 작성자, raw 방향, valuation·catalyst 수치의 기준.
-2. [Level 3 2002 Form 10-K/A](https://www.sec.gov/Archives/edgar/data/794323/000104746903013081/a2108070z10-ka.htm) — SEC / Level 3, 2003-04. 2001~02 liquidity, debt repurchase와 junior convert financing 검증.
-3. [Level 3 2004 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000104746905006668/a2153221z10-k.htm) — SEC / Level 3, 2005-03. $1.125bn secured facility 전액상환과 2008 notes 할인매입 검증.
-4. [Level 3 2007 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000104746908002075/a2182924z10-k.htm) — SEC / Level 3, 2008-02. 인수통합, debt/equity financing, 2008 cash consumption 전망 검증.
-5. [Level 3 2011 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000079432312000003/lvlt-123111_10k.htm) — SEC / Level 3, 2012-02. Global Crossing 종결, $958m adjusted EBITDA, $716m interest, 1-for-15 reverse split 검증.
-6. [Global Crossing acquisition announcement](https://www.sec.gov/Archives/edgar/data/794323/000119312511093638/dex991.htm) — SEC / Level 3, 2011-04-11. pro-forma revenue·EBITDA와 synergy 기대 검증.
-7. [Level 3 2014 proxy](https://www.sec.gov/Archives/edgar/data/794323/000104746915003240/a2223988zdef14a.htm) — SEC / Level 3, 2015-04. 2014 sustainable FCF $325m과 2013 대비 $372m 개선 검증.
-8. [Level 3 2015 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000079432316000025/lvlt-123115_10k.htm) — SEC / Level 3, 2016-02. 2015 FCF $626m과 성숙기 cash conversion 검증.
-9. [Level 3 2016 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000079432317000002/lvlt-123116_10k.htm) — SEC / Level 3, 2017-02. 2016 FCF $1.009bn과 merger 전 재무상태 검증.
-10. [CenturyLink / Level 3 merger proxy](https://www.sec.gov/Archives/edgar/data/794323/000119312517040682/d282157ddefm14a.htm) — SEC, 2017-02. $26.50 cash + 1.4286 CTL shares의 계약조건 검증.
-11. [Level 3 merger completion 8-K](https://www.sec.gov/Archives/edgar/data/794323/000119312517329395/d459582d8k.htm) — SEC / Level 3, 2017-11-01. 거래 종결과 실제 consideration 검증.
-12. [CenturyLink 2017 Form 10-K](https://www.sec.gov/Archives/edgar/data/18926/000001892618000012/ctl2017123110k.htm) — SEC / CenturyLink, 2018-02. former LVLT ownership 약 49%와 acquisition accounting 검증.
-13. [CenturyLink FY2018 results and 2019 outlook](https://www.sec.gov/Archives/edgar/data/18926/000001892619000003/ctl4q20188-kexhibit991.htm) — SEC / CenturyLink, 2019-02. 2019 FCF guidance와 dividend reset 검증.
-14. [Lumen Q3 2022 results](https://ir.lumen.com/news/news-details/2022/Lumen-Technologies-reports-third-quarter-2022-results/default.aspx) — Lumen Technologies, 2022-11-02. common dividend elimination과 capital-allocation 전환 검증.
-
-### 데이터 품질
-
-- T0 원문·metadata: **A/B** — source SQL과 공개 VIC URL을 기준으로 했다. 공개 URL이 없는 글도 source DB 본문은 보존돼 있다.
-- 사업·거래·자본구조: **A** — SEC·회사 1차자료를 우선했다.
-- 가격·수익률: **C 또는 미검증** — 원 DB에 performance row가 없어 원문 회고·공시가격만 제한적으로 썼다.
-- raw SQL direction은 **Short**, 실제 research direction은 위 snapshot의 매수·pair 방향이다. raw 값을 덮어쓰지 않았다.
+**자료 한계:** 인계 원문·기존 분석 및 검색 요약 중심 조사 메모를 사용했다. 외부 자료를 독립 재열람하지 않았다. 특정 트랜치의 매입 결제일, 이자수입, 담보평가 및 실제 IRR은 미확인이다.
