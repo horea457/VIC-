@@ -1,440 +1,141 @@
-# Sirius XM Holdings (SIRI) — 2017-04-25 VIC Short
+# Sirius XM Holdings (SIRI) — 2017-04-25 공매도 아이디어
 
-> **Idea unit:** 이 게시일의 증권 한 건만 분석한다. 같은 ticker의 다른 게시물은 별도 canonical 파일이다.
-> **Research as-of:** 2026-09-09. 사업·valuation·촉매·증권·가격경로를 분리하고 사후정보는 판정에만 사용한다.
+**판정:** 24개월 실패. 로열티 인상 촉매는 일부 적중했지만 구조적인 가입자 감소는 늦게 나타났다. 작성자 Flaum.
 
----
+**아이디어 유형:** 기술 변화로 기존 사업의 진입장벽과 이익률이 약화할 것으로 보는 구조적 쇠퇴형 공매도. 로열티 결정과 위성 투자가 구체적인 촉매였다.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Sirius XM Holdings / SIRI |
-| VIC 게시일 / 작성자 | 2017-04-25 / Flaum |
-| 분석 증권 / 실제 방향 | SIRI common equity / Short |
-| 원 SQL 방향 | Short — raw 값 보존, research direction은 별도 교정 |
-| 기준 진입가격 | 원문 context 약 $5대; exact 미확정 |
-| 기대기간 | 24개월 |
-| raw horizon audit | 원문 target $2.50 / 24개월 |
-| 최종 판정 | **24개월 실패 — catalyst 일부 적중, 구조적 약화는 늦게 발생** |
+작성자는 차량에 Apple CarPlay와 Android Auto가 보급되면 소비자가 비싼 위성라디오 대신 저렴한 인터넷 스트리밍 서비스를 선택할 것이라고 판단했다. 여기에 음악 로열티 상승과 새로운 위성 투자 및 현금세금 부담이 더해질 것으로 봤다. 정상 세금을 반영한 FCF 수익률 3.5%, 예상 EBITDA의 15배라는 높은 가격에서 24개월 목표 $2.50을 제시했다.
 
-> **결론:** CRB royalty 상승과 connected-car 경쟁이라는 방향은 맞았고 2018~2022 royalty rate는 15.5%로 결정됐다. 그러나 2017 EBITDA $2.12bn·FCF $1.56bn, 2018 net adds와 40%+ margin이 단기 earnings를 지지했고 $2.50 target의 24개월 Short는 실패한 것으로 판단한다. self-pay decline은 2024~25에야 뚜렷해졌다.
+실제 2018년부터 적용되는 로열티는 15.5%로 상승했다. 그러나 2017년 EBITDA는 $2.12bn으로 13% 증가했고 2018년 2분기에도 유료 가입자 48만 3,000명이 순증하고 FCF가 17% 증가했다.[1][2] 원래 기간에 예상한 수익성 붕괴는 발생하지 않았다. 정확한 공매도 진입 및 청산가격, 대차비용은 확인하지 못했다.
 
----
+## 회사와 당시 상황
 
-## 1. 회사는 정확히 무엇을 하는가
+### 회사 소개
 
-Sirius XM은 북미 위성라디오 구독, 차량 내 trial·conversion, 광고, streaming·Pandora를 운영한다. OEM이 신차에 수신기를 탑재하고 Sirius XM이 trial 사용자를 self-pay 구독자로 전환한다. 위성·콘텐츠 비용의 상당 부분이 고정이라 가입자와 ARPU 성장은 높은 incremental margin을 만들지만, churn·royalty·OEM subsidy·위성 capex·부채와 자사주매입이 주당 FCF를 크게 바꾼다.
+Sirius XM은 자동차에 설치된 위성라디오 수신기를 통해 음악, 스포츠, 뉴스 및 토크 프로그램을 구독형으로 제공했다. 자동차 제조사와 협력해 신차 구매자에게 무료 체험을 제공하고 일부를 유료 고객으로 전환한다. 이미 수신기가 설치된 중고차의 새로운 소유주를 가입시키거나 해지했던 고객을 다시 확보하기도 한다.
 
-현금엔진은 `self-pay subscribers × ARPU + advertising - revenue share·royalty - content/customer service - satellite capex - cash tax - interest`다. 고정비 leverage와 churn이 반대 방향으로 작동한다.
+구독료 수입에서 콘텐츠와 음악 저작권료, 제조사 수익배분, 고객관리비, 위성 운영비 및 투자를 차감한다. 위성 등 고정비의 비중이 높으므로 추가 가입자는 높은 이익을 창출할 수 있다. 반대로 고객 이탈과 구독료 인하는 이익에 큰 영향을 미친다.
 
-### 가치사슬과 security payoff
+### 당시 상황
 
-청취자·차량 OEM·광고주 또는 가입자가 만든 gross economics가 station/platform 비용, royalty·content, corporate cost, cash interest, capex, tax를 통과한 뒤 common에 귀속된다. 채권 아이디어는 여기에 담보·seniority·exchange consideration·recovery를 적용한다. 매출 성장, enterprise value 증가, 해당 security 수익을 같은 사건으로 취급하지 않는다.
+2008년 합병 이후 가입자는 약 1,400만 명에서 2016년 약 3,000만 명으로 증가했고 매출은 약 $2.2bn에서 $5bn으로 늘었다. Liberty Media는 2009년 약 $530m의 구제금융으로 전환우선주를 확보하고 이후 지배지분을 취득했다. 원문은 게시 당시 지분 약 65%, 자사주 매입이 연간 FCF의 100% 이상이라고 설명했다. 이 수치를 독립적으로 확인하지 못했다.
 
-### 매 분기 볼 핵심 KPI
+2016년 연간 조정 EBITDA는 $1.88bn, FCF $1.51bn이었다.[1] 작성자는 기존 위성라디오의 경쟁우위가 차량 내 손쉬운 사용과 독점적 콘텐츠였으나 인터넷 연결성의 개선으로 약화할 것으로 봤다. 당시 다른 분석가들은 차량 내 상업광고 없는 콘텐츠 묶음이 쉽게 대체되지 않을 것으로 예상하기도 했다.[3]
 
-self-pay net adds, trial conversion, churn, ARPU, SAC·OEM subsidy, royalty rate, adjusted EBITDA margin, satellite capex, FCF, leverage·buyback price
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 2. 당시 상황과 시장이 가격에 넣은 것
+높은 가격에 거래되는 기업의 기존 경쟁우위가 약화하고 이익 추정치가 내려가면 주가가 하락한다고 보는 공매도 투자다. 단순히 장기적으로 스트리밍이 성장한다는 예측만으로는 충분하지 않았다. 24개월 안에 가입자와 구독료, 비용이 변하고 그 결과가 실적 및 주가에 반영돼야 했다.
 
-Sirius XM은 약 $25bn market cap, 3.5% fully taxed FCF yield, 약 15배 EBITDA로 평가됐다. connected car·CarPlay·Android와 월 $10 이하 streaming이 $16~19 list price를 위협하고, royalty 10~11%에서 SoundExchange 요구 23%, trial penetration 75% 하락, 두 위성 capex와 NOL 종료가 겹친다는 Short였다.
+원문은 구조적 경쟁 외에 연말 로열티 결정과 새로운 위성 투자, 이월결손금 종료라는 구체적인 비용 촉매를 결합했다. 수익원은 정상 이익의 감소와 평가 배수 하락이었다. 반대로 강한 이익과 자사주 매입이 지속되면 공매도의 손실이 커질 수 있었다.
 
-### Reverse expectations
+### 왜 기회로 봤나
 
-높은 valuation은 전국 독점적 차량 distribution, low churn, price power와 70% contribution margin을 반영했다. Short가 맞으려면 royalty 결정이 earnings를 크게 훼손하고 trial/conversion 하락이 net adds를 꺾으며 capex·tax가 FCF를 동시에 낮춰야 했다. structural threat의 방향만으로 24개월 timing은 나오지 않는다.
+CarPlay와 Android Auto를 이용하면 차량의 화면에서 Spotify, Apple Music, Pandora 등 여러 서비스를 쉽게 사용할 수 있다. 원문은 약 200개 차종, 미국 판매 차종의 약 80%에 CarPlay가 적용될 것으로 봤다. 4G/LTE 네트워크 및 무제한 데이터 요금제 보급으로 과거 인터넷 연결의 불편함도 줄었다고 판단했다.
 
----
+위성라디오의 정가 $16~19에 비해 경쟁 서비스는 월 $10 이하인 경우가 많았다. 원문은 음악 외 독점 콘텐츠도 대체 서비스에서 이용 가능해진다고 주장했다. 다만 실제 가입자가 각각의 콘텐츠를 얼마나 대체할 수 있는지는 조사하지 못했다.
 
-## 3. 원문 투자논지 지도
+### 돈을 벌 논리
 
-### C1. connected car가 subscription을 대체 — 실패/지연
+차량 내 스트리밍이 편리해지면 무료 체험의 유료 전환율이 낮아지고 기존 고객도 해지하거나 할인을 요구할 수 있다. 원문은 신차당 체험 비율이 2015년 이전 90%에서 약 75%로 하락했다고 설명했다. 고객이 줄어드는 동안 위성 및 콘텐츠 비용이 유지되면 약 70%의 공헌이익률 때문에 EBITDA가 큰 폭으로 감소할 수 있었다.
 
-**원문 주장**
+동시에 저작권료가 높아지고 새로운 위성 투자가 늘어나면 주주에게 남는 FCF도 줄어든다. Liberty가 세금 효율적인 지분 구조를 만들기 위해 자사주 매입을 계속하고 있다는 작성자의 판단은 사업투자가 부족해질 위험을 설명하는 근거였다. 다만 실제 지배주주의 의도와 자본배분 효과는 구분해야 한다.
 
-CarPlay·Android·streaming이 $16~19 satellite plan을 압박한다.
+### 작성자의 계산
 
-**경제적 메커니즘**
+원문은 현재 음악 로열티가 매출의 10~11%이며 SoundExchange가 23%를 요구한다고 설명했다. 23%가 적용되면 이익 약 35%, 15%가 적용돼도 약 10%가 감소한다고 계산했다. 요구율과 실제 결정율의 확률을 별도로 평가할 필요가 있었다. 이번 메모에서 23% 요구안을 독립 확인하지 못했다.
 
-차량 내 선택지 증가가 conversion과 churn을 악화한다.
+2019년 가입자가 약 3,000만 명에서 정체한다고 가정하고 정상 세금을 반영한 주당 FCF $0.15에 7%의 FCF 수익률을 적용하면 $2.14가 된다. 또는 EBITDA 약 $1.5bn에 10배를 적용해 $2.50 미만의 가치를 기대했다. 원문은 컨센서스의 매출 및 EBITDA 연평균 성장률 5%, 7.5%가 유지될 경우 2019년 주당 FCF 약 $0.30, EBITDA $2.4bn 및 주가 약 $6를 상방 위험으로 제시했다.
 
-**T0 근거**
+당시 시가총액 약 $25bn, 예상 2017년 EBITDA 15배, 정상 세금을 차감한 FCF 수익률 약 3.5%였다. 원문의 약 $5대 진입가격은 정확하지 않으므로 목표가까지의 공매도 수익률을 확정하지 않는다.
 
-2017 connected-car adoption.
+### 촉매
 
-**숨은 가정**
+차량 내 연결서비스 보급, 신규 자동차 판매 감소, 2017년 12월 CRB의 로열티 결정, 가입자 이탈률 2% 초과와 구독료 하락, 방어적 인수였다. 목표 시점은 게시 후 24개월이다.
 
-embedded connectivity가 빠르게 보급되고 switching friction이 낮다.
+### 작성자가 인정한 위험
 
-**사전 반증조건**
+단기 가입자와 이익이 계속 성장하고 대규모 자사주 매입이 주가를 지지할 수 있다고 명시했다. 중고차의 재활성화 고객, 잠재적 인수, Liberty의 추가 지분 확보, 위성과 인터넷을 결합하는 신규 서비스도 공매도에 불리한 위험이었다.
 
-self-pay adds·ARPU·churn이 24개월 견조하면 timing 반증.
+### 글이 전제한 것
 
-**실제 결과**
+기술이 보급되는 속도와 실제 고객이 기존 유료 서비스를 해지하는 속도가 비슷해야 했다. 중고차와 재가입 고객이 신차 가입자 감소를 상쇄하지 못해야 했다. 로열티 상승을 가격 인상과 비용 절감으로 흡수하기 어렵고 위성 지출 및 현금세금 부담이 24개월 내 FCF에 반영돼야 했다.
 
-2018 Q2 self-pay adds 483k, revenue +6%.
+## 투자 성과
 
-**정량 gap**
+정확한 2017년 4월 25일 진입가격 및 2019년 4월 25일 청산가격을 확인하지 못했다. 공개 가격자료의 배당조정 연말 가격은 2017년 $4.70(+21.4%), 2018년 $5.04(+7.3%), 2019년 $6.36(+26.2%)이었다. 다른 조정 기준은 $48.38, $51.75, $65.08로 나타나므로 주식병합 등의 조정 차이를 확인해야 한다.[4]
 
-24개월 수요붕괴가 나타나지 않음.
+2019년 2월 1일 Pandora 인수대가에 사용한 SIRI 주당 평가액은 $5.83이었다.[5] 이는 정확한 공매도 청산가격은 아니지만 $2.50의 하락 목표와 다른 방향이었다. 1개월·6개월·1년·3년·5년 수익률 및 실제 공매도 대차료와 배당보상비를 포함한 IRR은 계산하지 않는다.
 
-**분석 오류 또는 제한**
+## 실제로 벌어진 일
 
-기술가용성과 소비자전환을 동일시했다.
+게시 이틀 뒤인 2017년 4월 27일 1분기 실적이 발표됐다. 매출 8%, EBITDA 14% 증가해 $502m, 마진 38.7%, 유료 가입자 순증 25만 9,000명이었다. 다만 FCF는 $328m에서 $249m으로 감소했다. 회사는 위성 대금, 과거 녹음물 관련 합의금 및 지급 시점의 차이를 이유로 들었다.[6] 따라서 당시 현금 지출 증가에 대한 문제 제기는 근거가 있었지만 영업 붕괴는 발생하지 않았다.
 
-**재사용 교훈**
+2017년 12월 CRB는 2018~2022년 위성라디오 로열티를 15.5%로 정했다. 기존 11%보다 약 41% 높은 요율이지만 원문의 극단적 시나리오인 23%에는 못 미쳤다. 2018년 12월 재심 후 최종 규칙에서도 15.5%가 유지됐다.[7] 비용 상승이라는 촉매 자체는 적중했다.
 
-adoption funnel을 penetration·usage·cancellation로 나눈다.
+2017년 연간 매출 약 $5.4bn(+8%), EBITDA $2.12bn(+13%, 마진 38.9%), FCF $1.56bn(+3%)이었다. 2018년 FCF 전망은 약 $1.5bn으로 2017년보다 낮았다. 4분기 순손실 $37m에는 세제개편 관련 이연법인세자산 재평가 비용 $185m이 포함됐다.[1] EBITDA 성장과 달리 FCF 성장세가 둔화했음을 구분한다.
 
-### C2. trial penetration 75% 하락이 funnel을 꺾음 — 실패
+2018년 2분기 유료 가입자 순증 48만 3,000명, 매출 $1.4bn(+6%), 순이익 $292m(+45%), EBITDA $543m(+4%), FCF $486m(+17%)이었다. 월간 유료 이탈률은 1.6%였다. 회계기준 변경으로 약 $24m의 매출이 재분류됐고 이를 제외한 매출 성장률은 8%였다.[2] 기존 분석은 3분기 EBITDA 마진이 40%를 넘었다고 기록했으나 이번 조사에서 재확인하지 못했다. 2분기 EBITDA 성장률 둔화는 사실이지만 원문이 기대한 가입자 및 이익 붕괴는 나타나지 않았다.
 
-**원문 주장**
+2019년 2월 1일 Pandora 인수를 완료했다. Pandora 1주당 Sirius XM 1.44주를 지급했으며 10-K의 총 인수대가는 $2.879bn이었다. 2019년 연결 매출 $7.8bn, EBITDA $2.4bn(+14%), 유료 가입자 순증 약 110만 명, 주주환원 약 $2.4bn, 레버리지 3.2배였다.[5][8] 원문이 예상한 방어적 인수는 발생했지만 공매도 기간의 이익 감소는 실현되지 않았다.
 
-90%대에서 75%로 떨어져 gross trials가 감소한다.
+2020년 3월에는 코로나19로 신차 판매와 광고가 타격을 입고 월간 주가가 22.1% 하락했다.[9] 이는 원래 24개월 기간 이후의 사건이다. 2024년 9월 Liberty 합병과 10대1 주식병합 이후 한 달 동안 약 28% 하락했다는 보도가 있다. 2024년 2분기 유료 가입자가 약 10만 명 감소했다.[10]
 
-**경제적 메커니즘**
+기존 분석의 2024년 유료 가입자 29만 6,000명, 2025년 30만 1,000명 순감은 메모에서 연간 수치를 재확인하지 못했다. FY2025 매출 $8.56bn, FCF $1.26bn(+24%), 구독매출 $6.49bn(-2%)이었다. 4분기 유료 가입자 11만 명 순증 중 약 8만 명은 companion 구독이었다. 2026년 2분기 순증 2만 2,000명, 이탈률 1.4%, 3분기 순증 5,000명이었다.[11] 장기 구독매출의 압박은 나타났지만 가입자 감소가 지속적으로 가속한다는 결론도 재검토할 필요가 있다.
 
-신차 trial 수가 줄면 conversion pool이 작아진다.
+## 왜 성공 또는 실패했나
 
-**T0 근거**
+**연결차량의 위성라디오 대체 논지: 실패·지연.** 기술은 보급됐지만 원래 24개월 동안 유료 가입자가 계속 증가했다.
 
-T0 OEM penetration trend.
+**신차 체험 비율 감소의 전체 가입자 영향 논지: 틀림.** 2018년 2분기에도 유료 가입자 순증이 강했다. 중고차별 기여액은 미확인이다.
 
-**숨은 가정**
+**로열티 상승 논지: 부분 성공.** 15.5%로 인상됐으나 23% 극단값은 실현되지 않았고 전체 이익이 증가했다.
 
-used-car reactivation이 gap을 메우지 못한다.
+**위성 투자 및 현금세금의 FCF 압박 논지: 실패·지연.** 2017년 1분기 FCF 감소 및 2018년 전망 둔화는 확인되지만 원래 예상한 큰 하락은 발생하지 않았다.
 
-**사전 반증조건**
+**높은 배수의 급격한 재평가 논지: 틀림.** 2017~2018년 EBITDA 및 FCF가 예상보다 견조했다.
 
-self-pay net adds가 계속 양수면 반증.
+**24개월 $2.50 목표 논지: 기존 실패 판정 유지.** 정확한 주가 수익률은 미확인이나 사업과 참고가격은 원래 하락 경로를 지지하지 않는다.
 
-**실제 결과**
+## 성공·실패 요인 분류
 
-2018 Q2 483k self-pay net adds.
+경쟁수단의 발전과 로열티 결정, 현금세금 및 위성투자 일정을 구체적으로 고려한 점은 강점이다. 그러나 기술 보급과 고객 해지 사이의 시차 및 높은 공헌이익률과 매입의 방어 효과를 과소평가했다. 기존 논지 점수 4.5/10 및 분석 과정 8.0/10을 유지한다.
 
-**정량 gap**
+## 다음에 비슷한 아이디어를 본다면
 
-funnel은 단기 유지.
+차량 연결성의 보급률과 실제 사용·해지율을 따로 추적한다. 신차 체험자뿐 아니라 중고차 및 재가입자를 합산한다. 규제상 요구율을 최종 결정율과 구분해 확률을 반영하고 분기별 지출 일정을 작성한다. 공매도에는 명확한 실적 반증 조건과 청산 기준을 정한다.
 
-**분석 오류 또는 제한**
+## 비슷한 사례
 
-trial penetration 하나로 total gross adds를 설명했다.
+기존 분석에 적힌 사례 없음.
 
-**재사용 교훈**
+## 근거 자료
 
-new·used·win-back funnel을 합산한다.
+VIC 원문: https://www.valueinvestorsclub.com/idea/SIRIUS_XM_HOLDINGS_INC/7836075076
 
-### C3. royalty가 15~23%로 상승 — 부분 성공
+[1] https://www.sec.gov/Archives/edgar/data/908937/000090893718000012/siri4q2017earningsrelease.htm
 
-**원문 주장**
+[2] https://www.sec.gov/Archives/edgar/data/0000908937/000090893718000035/siri2q2018earningsrelease.htm
 
-10~11%에서 크게 올라 earnings를 최대 두 자릿수 훼손한다.
+[3] https://benzinga.com/z/8486778 ; https://www.trefis.com/stock/siri/articles/399641/siriusxm-earnings-review-the-company-eyes-new-platforms-to-expand-its-presence/2017-02-06
 
-**경제적 메커니즘**
+[4] https://www.macrotrends.net/stocks/charts/SIRI/sirius-xm-holdings/stock-price-history
 
-revenue-based royalty가 높은 contribution margin을 직접 깎는다.
+[5] https://investor.siriusxm.com/news-events/press-releases/detail/1084/siriusxm-completes-acquisition-of-pandora ; https://www.sec.gov/Archives/edgar/data/0000908937/000090893720000011/siri-20191231x10k.htm
 
-**T0 근거**
+[6] https://investor.siriusxm.com/news-events/press-releases/detail/1285/siriusxm-reports-first-quarter-2017-results
 
-SoundExchange 23% request·CRB calendar.
+[7] https://content.govdelivery.com/accounts/USLOC/bulletins/1cc725e ; https://www.govinfo.gov/content/pkg/FR-2018-12-19/html/2018-26922.htm
 
-**숨은 가정**
+[8] https://investor.siriusxm.com/news-events/press-releases/detail/977/siriusxm-reports-fourth-quarter-and-full-year-2019-results/
 
-회사가 가격·비용으로 상쇄하지 못한다.
+[9] https://www.fool.com/investing/2020/04/08/why-siriusxm-tanked-221-in-march.aspx
 
-**사전 반증조건**
+[10] https://www.fool.com/investing/2024/10/07/why-siriusxm-radio-stock
 
-최종 rate가 낮거나 EBITDA 성장으로 흡수되면 payoff 약화.
+[11] https://www.sec.gov/Archives/edgar/data/908937/000090893726000003/siriq42025earningsrelease.htm ; https://www.sec.gov/Archives/edgar/data/0000908937/000090893726000027/siriq32026earningsrelease.htm
 
-**실제 결과**
-
-최종 15.5%; 2017 EBITDA +13%, 2018 margin 40%+.
-
-**정량 gap**
-
-방향 적중·극단치 미달·흡수 성공.
-
-**분석 오류 또는 제한**
-
-청구액을 expected value로 사용했다.
-
-**재사용 교훈**
-
-규제 outcome은 확률가중하고 mitigation을 모델링한다.
-
-### C4. satellite capex·NOL 종료가 FCF를 압박 — 실패/지연
-
-**원문 주장**
-
-두 위성 지출과 cash tax가 3.5% FCF yield를 약화한다.
-
-**경제적 메커니즘**
-
-temporary cash holiday 종료가 owner earnings를 낮춘다.
-
-**T0 근거**
-
-T0 satellite schedule·NOL estimate.
-
-**숨은 가정**
-
-EBITDA growth가 현금부담보다 작다.
-
-**사전 반증조건**
-
-FCF가 24개월 성장하면 반증.
-
-**실제 결과**
-
-2017 FCF $1.56bn, 2018 Q2 FCF +17%.
-
-**정량 gap**
-
-초기 FCF 압박 미현실화.
-
-**분석 오류 또는 제한**
-
-capex timing과 cash payment schedule을 거칠게 처리했다.
-
-**재사용 교훈**
-
-FCF catalyst는 분기별 cash schedule로 만든다.
-
-### C5. 15배 EBITDA·3.5% FCF yield는 과대 — 실패
-
-**원문 주장**
-
-5% revenue·7.5% EBITDA growth에 valuation이 높다.
-
-**경제적 메커니즘**
-
-성장 둔화와 비용상승이 multiple compression을 만든다.
-
-**T0 근거**
-
-T0 market cap 약 $25bn·consensus.
-
-**숨은 가정**
-
-earnings beat와 buyback이 valuation을 지지하지 못한다.
-
-**사전 반증조건**
-
-EBITDA·FCF가 두 자릿수 성장하면 short를 재검토.
-
-**실제 결과**
-
-2017 EBITDA +13%, 2018 Q2 FCF +17%.
-
-**정량 gap**
-
-핵심 near-term falsifier 충족.
-
-**분석 오류 또는 제한**
-
-valuation mean reversion보다 earnings momentum이 강했다.
-
-**재사용 교훈**
-
-multiple short는 estimate-revision path를 우선한다.
-
-### C6. 24개월 $2.50 target — 실패
-
-**원문 주장**
-
-royalty·competition·capex가 결합해 큰 downside를 만든다.
-
-**경제적 메커니즘**
-
-earnings miss와 multiple compression이 동시에 발생한다.
-
-**T0 근거**
-
-원문 target·event calendar.
-
-**숨은 가정**
-
-여섯 촉매가 8분기 안에 정렬된다.
-
-**사전 반증조건**
-
-영업 KPI가 개선되고 defensive M&A가 실행되면 실패.
-
-**실제 결과**
-
-2017~2018 KPI 강세, 2019-02 Pandora completion.
-
-**정량 gap**
-
-target 경로를 지지하지 않음; exact return 미복원.
-
-**분석 오류 또는 제한**
-
-지연 가능한 structural factors를 동시조건으로 묶었다.
-
-**재사용 교훈**
-
-short target은 촉매별 날짜·확률·cover rule을 둔다.
-
----
-
-## 4. 당시 Valuation과 Payoff Structure
-
-원문은 consensus revenue/EBITDA CAGR 5%/7.5% to 2020에 비해 3.5% FCF yield·15배 EBITDA가 과도하다고 봤고 24개월 $2.50 target을 제시했다. 하지만 70% contribution margin과 buyback은 소폭 revenue growth도 FCF/share growth로 만들 수 있다. Short valuation은 terminal multiple뿐 아니라 8개 분기 earnings path를 필요로 했다.
-
-### 시나리오 분석
-
-| 시나리오 | 핵심 가정 | 기대 payoff | 실제 대조 |
-|---|---|---|---|
-| Bear for short | 15.5% royalty·margin/FCF 성장 | short 손실 | 2017~2018 현실화 |
-| Base | net adds 둔화·valuation 압축 | 완만한 하락 | 24개월 미실현 |
-| Bull for short | 23% royalty·connected-car churn | $2.50 | 미실현 |
-
-### 핵심 수치
-
-| 지표 | T0 | 기대 | 실제 | 판정 |
-|---|---|---|---|---|
-| CRB royalty | 10~11%; request 23% | 15~23% | 15.5% | 방향 적중 |
-| 2017 EBITDA | 둔화 기대 | pressure | $2.12bn / +13% | 실패 |
-| 2017 FCF | 3.5% yield pressure | 감소 | $1.56bn | 실패 |
-| 2018 Q2 self-pay adds | funnel 약화 | 감소 | 483k | 실패 |
-| 2018 Q2 FCF | 압박 | 감소 | +17% YoY | 실패 |
-
-### 촉매와 시간
-
-판정 horizon은 **24개월**다. 이후 사건은 장기 사업가설 검증에는 쓰되 원 horizon의 실현수익률을 대체하지 않는다.
-
----
-
-## 5. 실제로 무슨 일이 일어났는가 — 사후 타임라인
-
-| 날짜 | 사건 | 논지에 미친 의미 |
-|---|---|---|
-| 2017-04-25 | VIC Short | $2.50/24개월 |
-| 2017-12 | CRB 15.5% 결정 | 촉매 일부 적중 |
-| 2017-12-31 | EBITDA $2.12bn·FCF $1.56bn | 영업 반증 |
-| 2018-Q2 | 483k self-pay adds·FCF +17% | short path 실패 |
-| 2018-Q3 | EBITDA margin 40%+ | operating leverage |
-| 2019-02-01 | Pandora 인수 완료 | defensive expansion |
-| 2024 | self-pay -296k | 지연된 구조약화 |
-| 2025 | self-pay -301k | 장기 방향 확인 |
-
-### 실제 사업·자본구조 추이
-
-CRB는 2018~2022 SDARS royalty를 15.5%로 정해 방향은 맞았지만 23% extreme보다 낮았다. 2017 EBITDA는 $2.12bn(+13%), FCF $1.56bn이었다. 2018 Q2 self-pay net adds 483k, revenue +6%, net income +45%, FCF +17%; Q3 EBITDA margin은 40%를 넘었다. 2019 Pandora를 인수했고 self-pay 감소는 2024 -296k, 2025 -301k로 늦게 나타났다.
-
----
-
-## 6. 실제 투자결과 — 가격 경로와 실현 가능성
-
-원 DB에 정확한 short entry·24개월 price series·borrow cost가 없어 IRR·MFE·MAE를 계산하지 않는다. 다만 24개월 안의 영업 KPI와 Pandora 인수는 $2.50 downside path보다 강했다. 구조적 경쟁이 7~8년 뒤 확인된 사실은 원래 24개월 short 성공을 소급해 만들지 않는다.
-
-가격 series는 배당·세금·거래비용을 포함한 total return과 분리한다. 데이터가 없으면 수익률·MFE·MAE를 추정하지 않는다. Short는 entry·cover·borrow, bond는 coupon·exchange·warrant 수령일이 있어야 exact IRR을 계산한다.
-
----
-
-## 7. Claim별 사후 판정
-
-| Claim | 내용 | Weight | 판정 | 핵심 gap |
-|---|---|---:|---|---|
-| C1 | connected car가 subscription을 대체 | 20% | 실패/지연 | 24개월 수요붕괴가 나타나지 않음. |
-| C2 | trial penetration 75% 하락이 funnel을 꺾음 | 18% | 실패 | funnel은 단기 유지. |
-| C3 | royalty가 15~23%로 상승 | 18% | 부분 성공 | 방향 적중·극단치 미달·흡수 성공. |
-| C4 | satellite capex·NOL 종료가 FCF를 압박 | 16% | 실패/지연 | 초기 FCF 압박 미현실화. |
-| C5 | 15배 EBITDA·3.5% FCF yield는 과대 | 16% | 실패 | 핵심 near-term falsifier 충족. |
-| C6 | 24개월 $2.50 target | 12% | 실패 | target 경로를 지지하지 않음; exact return 미복원. |
-
----
-
-## 8. 무엇이 실제 수익 또는 손실을 만들었는가
-
-Short 손실을 만든 것은 강한 installed base, contribution margin, price power와 buyback이었다. royalty 상승은 earnings를 일부 낮췄지만 극단치보다 낮았고, connected-car 경쟁은 churn을 즉시 폭발시키지 않았다. Pandora 인수는 defensive response였지만 동시에 short catalyst를 뒤로 밀었다.
-
-### What was right / What was wrong
-
-**맞았던 것:** 장기 방향 일부와 관련된 관찰은 유효했다. **틀렸던 것:** 정확한 secular direction을 short horizon과 혼동했다. 23% request를 base-case outcome처럼 사용했고 high incremental margin의 단기 earnings cushion을 과소평가했다.
-
-### Counterfactual
-
-royalty가 15.5%로 오르더라도 EBITDA가 두 자릿수 성장하고 self-pay adds가 양수라면 valuation short는 어떤 분기 KPI에서 cover했어야 하는가?
-
----
-
-## 9. 분석 오류 유형과 최초 경고
-
-정확한 secular direction을 short horizon과 혼동했다. 23% request를 base-case outcome처럼 사용했고 high incremental margin의 단기 earnings cushion을 과소평가했다.
-
-### 최초로 관찰 가능했던 경고신호
-
-2017 full-year EBITDA +13%와 2018 Q2 FCF +17%가 24개월 thesis를 재평가할 첫 직접 경고였다.
-
----
-
-## 10. 재사용 가능한 교훈과 다음 분석 체크리스트
-
-### Lesson 1
-
-secular short에는 방향뿐 아니라 8개 분기 내 earnings inflection이 필요하다.
-
-### Lesson 2
-
-규제청구액과 최종결정 확률분포를 분리한다.
-
-### Lesson 3
-
-늦게 맞은 산업통찰은 원래 short IRR을 구제하지 않는다.
-
-### 지금 같은 아이디어를 다시 본다면
-
-- self-pay adds
-- trial penetration·conversion
-- churn
-- royalty rate
-- incremental margin
-- satellite capex·cash tax
-- borrow cost·cover rule
-
----
-
-## 11. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Business thesis | 장기 방향 일부 |
-| Valuation thesis | 24개월 실패 |
-| Catalyst thesis | royalty 일부 적중 |
-| Timing / path | 실패 |
-| Security selection | Short 부적절 |
-| Thesis score | 4.5/10 |
-| Process score | 8.0/10 |
-| 종합 | **24개월 실패 — catalyst 일부 적중, 구조적 약화는 늦게 발생** |
-
-### 한 문장 교훈
-
-> secular short에는 방향뿐 아니라 8개 분기 내 earnings inflection이 필요하다.
-
----
-
-## 12. Sources / Validation Notes
-
-1. [VIC original idea](https://www.valueinvestorsclub.com/idea/SIRIUS_XM_HOLDINGS_INC/7836075076) — Value Investors Club / source SQL, 2017-04-25. T0 원문, 작성자, raw 방향, valuation·catalyst 수치의 기준. SGA 2010은 본문이 누락되어 가격 series와 2019 동일 작성자 회고만 사용.
-2. [Sirius 2007 Form 10-K](https://www.sec.gov/Archives/edgar/data/908937/000095012308002331/y50289e10vk.htm) — SEC / Sirius, 2008. 2007 subscriber·revenue 성장 검증.
-3. [XM/Sirius merger announcement](https://investor.siriusxm.com/sec-filings/sirius-xm-holdings-inc/content/0000950123-07-003042/0000950123-07-003042.pdf) — SEC / Sirius XM, 2007-02-19. 합병 선택권과 조건 검증.
-4. [Sirius XM 2016 filing/results](https://investor.siriusxm.com/sec-filings/sirius-xm-holdings-inc/content/0000908937-17-000007/0000908937-17-000007.pdf) — SEC / Sirius XM, 2017. 2016 revenue·EBITDA·FCF 검증.
-5. [Sirius XM FY2017 results](https://investor.siriusxm.com/news-events/press-releases/detail/1204/siriusxm-reports-fourth-quarter-and-full-year-2017-results) — Sirius XM, 2018. 2017 EBITDA·FCF 검증.
-6. [Q2 2018 results](https://investor.siriusxm.com/news-events/press-releases/detail/1141/siriusxm-reports-second-quarter-2018-results) — Sirius XM, 2018. net adds·revenue·FCF momentum 검증.
-7. [Q3 2018 results](https://investor.siriusxm.com/news-events/press-releases/detail/1114/siriusxm-reports-third-quarter-2018-results) — Sirius XM, 2018. 40% 초과 EBITDA margin 검증.
-8. [CRB SDARS III rates](https://www.crb.gov/rate/16-CRB-0001-SR-PSSR-SDARSIII/appendix-a-rates-and-terms.pdf) — Copyright Royalty Board, 2017. 2018~2022 15.5% royalty rate 검증.
-9. [Pandora acquisition completion](https://investor.siriusxm.com/news-events/press-releases/detail/1084/siriusxm-completes-acquisition-of-pandora) — Sirius XM, 2019-02-01. Pandora 인수와 대가 검증.
-10. [Sirius XM FY2021 results](https://www.sec.gov/Archives/edgar/data/908937/000090893722000004/siriq42021earningsrelease.htm) — SEC / Sirius XM, 2022. subscriber·buyback authorization 검증.
-11. [2024 Liberty simplification](https://investor.siriusxm.com/news-events/press-releases/detail/2105/siriusxm-kicks-off-new-phase-as-an-independent-public) — Sirius XM, 2024. 거래·reverse split·추가 debt 검증.
-12. [Sirius XM 2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/908937/000090893726000006/siri-20251231.htm) — SEC / Sirius XM, 2026. 2025 subscriber·FCF·사업구조 검증.
-
-### 데이터 품질
-
-- T0 원문·metadata: **A/B** — source SQL과 공개 VIC URL을 기준으로 했다. SGA 2010은 body가 없어 claim reconstruction을 명시적으로 낮은 신뢰도로 처리했다.
-- 사업·거래·자본구조: **A** — SEC·회사·CRB·FCC 1차자료를 우선했다.
-- 가격경로: **B/C 또는 미검증** — 원 DB가 보존한 SGA ratio만 수치화했다. 배당 포함 여부가 불명확해 현금배당을 중복 가산하지 않았다.
-- raw SQL direction은 **Short**, 본문 실제 research direction은 **Short**다. 둘을 덮어쓰지 않고 나란히 보존했다.
+**자료 한계:** 인계 원문, 기존 분석, 검색 결과 요약 중심의 리서치 메모에 근거했다. 외부 공시는 독립 재열람하지 않았다. 실제 공매도 수익률, 장기 로열티 계약의 세부 정의, 고객별 전환율 및 비용은 미확인이다.
