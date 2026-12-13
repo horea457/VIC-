@@ -1,434 +1,135 @@
-# XM Satellite Radio (XMSR) — 2002-08-30 VIC Long
+# XM Satellite Radio (XMSR) — 2002-08-30 담보채 매수 아이디어
 
-> **Idea unit:** 이 게시일의 증권 한 건만 분석한다. 같은 ticker의 다른 게시물은 별도 canonical 파일이다.
-> **Research as-of:** 2026-09-09. 사업·valuation·촉매·증권·가격경로를 분리하고 사후정보는 판정에만 사용한다.
+**판정:** 강한 성공. 증권 선택 적중, 정확한 실현 IRR은 거래 경로에 따라 다름. 작성자 quentin720.
 
----
+**아이디어 유형:** 자금난에 빠진 기업의 선순위 담보채를 할인 매수하는 특수상황형 투자. 신규 자금조달과 채권 교환이 촉매였다.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | XM Satellite Radio / XMSR |
-| VIC 게시일 / 작성자 | 2002-08-30 / quentin720 |
-| 분석 증권 / 실제 방향 | XM 14% senior secured notes / Long |
-| 원 SQL 방향 | Short — raw 값 보존, research direction은 별도 교정 |
-| 기준 진입가격 | 33 cents; escrow coupon strip 후 약 26 |
-| 기대기간 | 약 3.5년 / exchange·call path |
-| raw horizon audit | 원문 2005 call 및 3.5년 coupon 분석 |
-| 최종 판정 | **강한 성공 — security selection 적중, exact realized IRR은 경로 의존** |
+작성자는 위성라디오 초기 사업자 XM의 14% 선순위 담보채를 액면의 33%에 사자고 했다. 두 차례 이자 지급분이 별도 예치돼 있어 실질 위험 부담액을 약 26%로 봤다. 신규 자금을 기존 채권보다 후순위로 조달하면 계약상 이자와 상환금을 받을 수 있고, 채권을 주식으로 전환하더라도 새 투자자보다 낮은 가격에 지분을 확보할 수 있다는 판단이었다. 기존 SQL의 Short 표기와 달리 실제 추천은 채권 매수였다.
 
-> **결론:** 14% secured notes를 33, escrow된 두 coupon을 빼면 약 26에 매수하는 아이디어였다. 2003 exchange는 $1,000 face당 $1,459 maturity principal의 신규 14% secured discount notes, $70 cash, 85 warrants를 제공했고 $300.2m가 참여했다. 2006 XM은 일부 notes를 premium cash로 repurchase/redeem했다. exact IRR은 tender·warrant 매도경로가 없어 계산하지 않지만 payoff 구조는 강하게 적중했다.
+2003년 1월 $475m 규모의 재무구조 개선 거래가 완료됐다. 기존 담보채 $300.2m이 신규 담보채, 현금 및 신주인수권으로 교환됐다. 2006년에는 일부 채권의 프리미엄 상환도 이루어졌다. 사업의 성공 여부를 완벽히 예측한 것보다 지급 순위가 높은 증권을 싼 가격에 확보한 것이 중요했다. 실제 채권 가격과 이자 수령 및 신주인수권 매도 시점은 확인하지 못해 정확한 수익률은 산출하지 않는다.
 
----
+## 회사와 당시 상황
 
-## 1. 회사는 정확히 무엇을 하는가
+### 회사 소개
 
-XM Satellite Radio는 위성·지상 중계망으로 전국 유료 오디오를 제공하고 자동차 OEM·딜러를 통해 가입자를 획득한 초기 위성라디오 사업자였다. 이 아이디어의 대상은 common이 아니라 14% senior secured notes다. 가입자 증가가 기업가치를 만들더라도 채권 수익은 escrow coupon, 담보, exchange ratio, 신주·warrant, refinancing 순서로 결정된다.
+XM은 미국에서 위성을 통해 디지털 라디오를 제공하는 두 사업자 중 하나였다. 2001년 11월 전국 서비스를 시작했다. 음질 및 다양한 음악과 방송 프로그램, 광고 없는 청취 경험을 월 구독료로 판매했다. 경쟁사는 Sirius였다.
 
-채권 현금엔진은 `escrow coupon + cash coupon/accretion + exchange consideration + warrant value + recovery - 매입가격 - carry/transaction cost`다. enterprise 성공과 특정 채권의 realized IRR은 별개다.
+위성과 지상 중계망을 구축하고 콘텐츠를 확보하는 데 큰 고정비가 필요하지만, 가입자가 늘어날 때 추가 운영비가 그보다 적게 늘어나면 사업의 이익률이 높아질 수 있었다. 당시에는 차량 구매 후 수신기를 별도 설치하는 시장에 주로 의존했다. 작성자는 자동차 제조사가 공장에서 수신기를 장착하는 OEM 유통이 향후 핵심이라고 봤다. GM은 2003년형 차량 25개 모델에서 선택사양을 제공할 예정이었고 장착비 $325를 다음 모델연도에는 $200으로 낮출 것으로 예상했다. 월 요금은 $9.99였다.
 
-### 가치사슬과 security payoff
+### 당시 상황
 
-청취자·차량 OEM·광고주 또는 가입자가 만든 gross economics가 station/platform 비용, royalty·content, corporate cost, cash interest, capex, tax를 통과한 뒤 common에 귀속된다. 채권 아이디어는 여기에 담보·seniority·exchange consideration·recovery를 적용한다. 매출 성장, enterprise value 증가, 해당 security 수익을 같은 사건으로 취급하지 않는다.
+가입자는 약 20만 명 미만으로 시장 규모에 대한 기대에 비해 매우 적었다. 작성자는 2002년 말 약 35만 명을 예상했다. 사업계획을 이행하려면 $500~600m이 필요한데 현금은 2003년 초까지만 버틸 수 있다고 설명했다.
 
-### 매 분기 볼 핵심 KPI
+원문은 액면 $350m의 14% 담보채와 $125m의 후순위 전환채가 있다고 설명했다. 원문상 기존 채권 만기는 2009년으로 적혔으나 2003년 거래 발표에는 기존 채권 2010년 만기, 신규 할인채 2009년 만기로 표시된다.[1] 정확한 채권 식별 및 기존 채권의 원래 만기 표기는 재검증이 필요하다.
 
-가입자·SAC·churn·OEM conversion, 월 cash burn, funding need, 담보·seniority, exchange participation, new-money terms, warrant strike, 실제 redemption price
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 2. 당시 상황과 시장이 가격에 넣은 것
+사업의 미래 수익성에 대한 낙관만으로 보통주를 사는 대신 파산 가능성이 이미 크게 반영된 선순위 담보채를 매수하는 특수상황 투자다. 회사가 신규 투자자를 유치할 때 기존 채권자의 동의가 필요하다면 채권자는 낮은 가격에서 상당한 협상력을 확보할 수 있었다.
 
-XM은 가입자 증가 전 막대한 자금이 필요한 위성라디오 startup이었다. $350m 14% senior secured notes와 $125m convert subordinated가 있었고, 원문은 전체 funding need 약 $525m 또는 debt equitization 시 $350m을 추정했다. 두 coupon이 escrow돼 있어 33 price에서 economic at-risk price를 약 26으로 봤다.
+수익은 약정 이자, 상환금 및 교환 대가에서 발생한다. 신규 자금 유치로 회사가 생존하더라도 기존 보통주는 큰 폭으로 희석될 수 있으므로 기업가치 증가와 보통주 수익 및 담보채 수익을 구분해야 한다.
 
-### Reverse expectations
+### 왜 기회로 봤나
 
-기업이 성공해도 common dilution과 추가자금은 불가피했다. 채권 Long의 핵심은 파산회피 그 자체가 아니라 신규자금 제공자가 기존 secured creditor를 어떤 비율로 교환·보호하는지였다. 담보가 약하거나 exchange coercion이 value를 이전하면 26이 싸지 않을 수 있었다.
+작성자는 직접 XM 수신기를 설치하고 서비스의 음질과 편성, 수신 안정성을 긍정적으로 평가했다. 하루 한 시간 라디오를 듣는 가입자가 그중 45분을 XM으로 듣는다고 가정하면 기존 라디오 광고 약 11분을 피할 수 있었다. 수신기 $200을 4년 사용하고 월 $9.99를 지급하면 하루 비용 약 $0.47, 광고를 피하는 시간 1분당 약 4센트였다. 이는 실제 고객 조사 결과가 아니라 작성자의 소비자 가치 추정이었다.
 
----
+사업에는 성장 가능성이 있었지만 자본시장의 현금적자 기업에 대한 선호가 크게 약해져 자금난이 발생했다. 액면보다 훨씬 낮은 가격에 거래되는 선순위 채권은 이 차이를 이용할 수 있는 증권이라고 판단했다.
 
-## 3. 원문 투자논지 지도
+### 돈을 벌 논리
 
-### C1. stripped cost 약 26은 recovery 대비 싸다 — 성공
+새 자금을 기존 담보채보다 후순위로 조달하면 채권의 지급 가능성이 높아진다. 채권자는 계약상 이자를 받으면서 만기 이전 조기상환을 기대할 수 있었다. 신규 투자자가 기존 채권을 주식 또는 새로운 증권으로 전환하기를 요구하더라도 기존 채권을 낮은 가격에 확보했다면 교환 과정에서 유리한 가격을 얻을 수 있었다.
 
-**원문 주장**
+다만 담보의 실제 가치와 우선권, 신규 투자자가 더 높은 순위의 담보권을 가져갈 가능성이 중요했다. 담보채라는 이름만으로 원금 회수가 보장되는 것은 아니다.
 
-33 price에서 두 escrow coupon을 빼면 실질 위험자본은 약 26이다.
+### 작성자의 계산
 
-**경제적 메커니즘**
+액면 100당 가격 33에서 예치된 두 차례의 이자 지급분 14를 차감하면 단순 산술상 19다. 그러나 원문은 실질 가격을 약 26으로 적었다. 지급 시점과 경과이자, 가격 표기 기준 등 차이를 설명할 추가 자료가 없어 원문의 26을 그대로 보존하고 산식의 불일치를 표시한다. 기존 분석도 26을 기준으로 했다.
 
-확정 coupon이 초기 cost basis를 회수한다.
+작성자는 약 3.5년 동안 이자 49포인트 및 2005년 3월 조기상환가 107을 기대했다. 계약상 해당 경로가 실현되면 33에 매수한 채권에서 큰 수익을 얻을 수 있었다. 다만 실제 조기상환 경로와는 달랐다.
 
-**T0 근거**
+자금 수요를 $525m, 모든 채무를 주식으로 전환할 경우 $350m으로 추정했다. 신규 투자자가 지분의 최대 78%를 확보하더라도 기존 담보채 투자자가 신규 투자자보다 낮은 가격에 지분을 확보한다고 계산했다. 기존 주주 및 후순위 전환채에 $10m 가치가 이전된다고 가정했다. 원문의 채권이 내포한 자금조달 후 지분가치는 $451m이고 당시 보통주가 내포한 가치는 약 $1.5bn이었다.
 
-coupon escrow 구조.
+장기 가입자 경제성은 고객 확보비용(SAC) $100, 변동비 차감 후 마진 70%, 월 이탈률 1.5%, 제조사 수익배분 15%를 가정했다. 신규 OEM 가입자의 세후 내부수익률(IRR, 투자 현금흐름의 연환산 수익률)을 39%로 추정했다. 전체 위성라디오 가입자 2,000만 명 중 XM이 절반을 확보할 경우 매출 $1.2bn, OEM 지급액 $180m, 편성 및 고객비용 $360m, 시스템·본사·위성교체비 $180m, 가입자 확보비 $180m을 차감해 영업이익 약 $301m 및 10배 가치 $3bn을 기대했다. 이 전망은 채권의 법적 회수 가능성과 별도로 검증해야 한다.
 
-**숨은 가정**
+### 촉매
 
-escrow가 bankruptcy remote하고 제때 지급된다.
+2003년 초 현금 소진 이전 신규 자금조달, 채권 교환 또는 채무의 주식 전환이었다. 장기적으로 2005년 조기상환도 고려했다.
 
-**사전 반증조건**
+### 작성자가 인정한 위험
 
-escrow 접근불가 또는 recovery 26 미만이면 반증.
+현금 소진과 신규 자금조달 실패, 기존 채권이 주식으로 전환되면서 발생하는 희석, 예상 가입자 규모의 불확실성이었다. 신규 자금이 기존 담보채보다 후순위로 들어올 가능성이 낮다고 인정했다.
 
-**실제 결과**
+### 글이 전제한 것
 
-exchange에서 cash·new notes·warrants를 수령.
+예치된 이자가 실제 지급되고 담보권이 신규 자금조달 과정에서 유지돼야 했다. 거래 교환 대가가 매입가격보다 높아야 했고 신규 투자자가 사업 운영에 충분한 자금을 제공해야 했다. 장기 가입자 및 이익 추정은 추가 가치를 뒷받침하지만 채권 안전성의 유일한 근거가 되어서는 안 됐다.
 
-**정량 gap**
+## 투자 성과
 
-회수 package가 stripped cost를 크게 초과한 방향.
+채권의 정확한 1개월·6개월·1년·3년·5년 가격수익률, 이자 수령일 및 신주인수권 처분가격이 없다. 따라서 실현 IRR을 계산하지 않는다. 원문 가격 33 및 위험 부담액 약 26, 2003년 교환 대가와 이후 프리미엄 상환 기록은 강한 양의 수익 가능성을 지지한다.
 
-**분석 오류 또는 제한**
+참고로 보통주 분기 고가는 2003년 1분기 $6.90, 4분기 $27.30, 2004년 4분기 $40.89였다.[2] 이는 보통주 가격이지 투자 대상인 담보채의 수익률이 아니다. 이후 주가 하락도 동일하게 채권 손실로 해석하지 않는다.
 
-exact coupon timing IRR은 미복원.
+## 실제로 벌어진 일
 
-**재사용 교훈**
+2002년 12월 신규 투자자 자금과 GM의 결제유예가 포함된 자금조달 계획이 보도됐다. 기사에는 약 $450m 및 $475m의 서로 다른 규모가 있었다.[3] 2003년 1월 28일 회사는 $475m 패키지 완료를 발표했다. GM의 결제유예 및 신용공여 $250m과 신규 투자자 자금 $225m이 포함됐다. 신규 자금은 전환 할인채 수취액 $210m 및 보통주 $15m으로 구성됐다.[1][2]
 
-표면가격과 net-at-risk를 분리한다.
+기존 담보채 $300.2m, 약 92%가 교환에 응했다. 신규 14% 담보 할인채의 만기 원금은 $438m, 2003년 3월 15일 기준 누적가치는 $300.2m이었다. 기존 액면 $1,000당 만기 원금 약 $1,459에 해당한다. 신주인수권 25,514,960개, 행사가 $3.18은 기존 액면 $1,000당 약 85개다.[1][2] 기존 분석의 $70 현금 지급 및 $325m 교환대상 원금은 이번 조사에서 직접 확인하지 못했다. 현금도 교환 대가에 포함됐지만 정확한 규모는 미확인이다.
 
-### C2. 14% secured seniority가 협상력을 준다 — 성공
+2003년 1월 초 가입자는 36만 명 이상, 연말 136만 명, 2004년 말 323만 명이었다. 매출은 2003년 $91.8m에서 2004년 $244.4m으로 증가했지만 순손실도 $584.5m에서 $642.4m으로 확대됐다.[2] 자금조달이 생존기간을 연장했지만 즉시 이익을 창출한 것은 아니었다.
 
-**원문 주장**
+2005년 월 기본요금은 $9.99에서 $12.95로 올라갈 예정이었다. MLB 콘텐츠 계약에는 2005년 최대 $50m, 이후 2012년까지 연 $60m의 지급 약정이 있었다.[2] 가입자 수뿐 아니라 콘텐츠 확보비도 중요해졌다.
 
-new money는 secured creditors를 무시하기 어렵다.
+2006년 5월 XM은 $800m의 무담보채를 발행해 기존 담보채를 매입·상환했다. 공시에서 확인한 전체 담보채 상환 및 매입 규모는 $486.5m이다. 기존 분석은 14% 채권의 만기원금 $186.5m에 이자 포함 $209.6m을 지급했다고 기록했다. 그러나 이번 조사 메모는 부채 주석을 직접 열지 못했고 별도 검색 요약에는 약 $290.7m의 14% 채권 매입 기록도 있다.[4] 정확한 14% 채권 상환금은 확정하지 않는다.
 
-**경제적 메커니즘**
+2006년 매출 $933.4m, 순손실 $718.9m, 가입자 762.9만 명이었다. 소매 수요 약세 및 신제품 출시 지연으로 연말 가입자 전망을 900만에서 850만, 이후 770만~820만으로 내렸다. Sirius의 Howard Stern 영입도 경쟁 악재였다.[4][5] 사업의 장기 수익성은 예상보다 불확실했지만 이 시기 일부 기존 담보채는 이미 상환됐다.
 
-담보·우선순위가 restructuring value allocation을 지킨다.
+2007년 2월 19일 Sirius와 합병계약을 체결했다. 2008년 7월 FCC 승인을 받았다. 기존 분석은 7월 28일을 합병 완료일로 기록했으나 조사 메모의 보도는 7월 28일 승인 공표, 7월 29일 종결로 적었다.[6] 날짜 차이는 미해결이다.
 
-**T0 근거**
+## 왜 성공 또는 실패했나
 
-14% senior secured status.
+**실질 위험 부담액 약 26의 할인 매수 논지: 맞음이라는 기존 판정 유지.** 유리한 교환 대가가 확인됐다. 다만 예치 이자 차감 산식은 검토가 필요하다.
 
-**숨은 가정**
+**선순위 담보권의 협상력 논지: 맞음.** 신규 담보채와 신주인수권을 확보했다.
 
-담보가 충분하고 priming이 제한된다.
+**2005년 이자와 조기상환 경로 논지: 부분 성공.** 실제 경로는 2003년 교환 및 2006년 상환이었다.
 
-**사전 반증조건**
+**채무 재구조화의 추가 가치 논지: 맞음.** 순수 주식 전환 대신 신규 담보채와 현금 및 신주인수권을 받았다.
 
-무보상 priming이면 반증.
+**신규 자금조달 논지: 맞음.** $225m 신규 자금 및 GM의 $250m 지원이 확인됐다.
 
-**실제 결과**
+**가입자 2,000만 및 영업이익 $301m 논지: 부분 성공.** 생존과 가입자 확대는 확인됐으나 정확한 장기 수익성 전망은 미검증이다.
 
-$300.2m이 유리한 secured exchange에 참여.
+## 성공·실패 요인 분류
 
-**정량 gap**
+사업의 성장 전망과 증권의 우선권을 구분하고 신규 자금 제공자와 기존 채권자 사이의 협상 구조에 주목한 점이 강점이었다. 사업의 낙관적 장기 전망을 채권 수익의 필수조건으로 삼을 필요는 없었다. 기존 논지 점수 8.5/10, 분석 과정 8.5/10을 유지한다.
 
-우선순위가 consideration으로 전환.
+## 다음에 비슷한 아이디어를 본다면
 
-**분석 오류 또는 제한**
+담보 범위 및 지급순위, 예치 이자의 접근 가능성, 신규 자금의 우선권, 교환 대가 및 각 증권의 수령 시점을 검증한다. 채권 투자성과는 실제 수령한 현금과 교환 후 증권의 매도금액으로 산출한다. 보통주 수익률로 대신하지 않는다.
 
-담보 coverage exact appraisal는 부족.
+## 비슷한 사례
 
-**재사용 교훈**
+기존 분석에 적힌 사례 없음.
 
-seniority는 문구가 아니라 recovery waterfall로 검증한다.
+## 근거 자료
 
-### C3. 2005 call까지 coupon+107 payoff — 부분 성공
+VIC 원문: https://www.valueinvestorsclub.com/idea/XM_Satellite_Radio/1329667940
 
-**원문 주장**
+[1] https://www.sec.gov/Archives/edgar/data/0001091530/000102140803000768/dex991.txt
 
-49 points coupon과 107 call이 큰 수익을 만든다.
+[2] https://www.sec.gov/Archives/edgar/data/1091530/000119312505042835/d10k.htm
 
-**경제적 메커니즘**
+[3] https://www.washingtonpost.com/archive/business/2002/12/24/xm-to-get-450-million-in-financing/1a73851a-38b8-4e00-a4d6-8e29a42e793f/
 
-funding 후 contractual cash flow가 price discount를 닫는다.
+[4] https://www.sec.gov/Archives/edgar/data/0001116317/000119312507044379/d10k.htm
 
-**T0 근거**
+[5] https://money.cnn.com/2006/06/02/technology/satelliteradio/index.htm ; https://money.cnn.com/2006/07/26/commentary/mediabiz/index.htm
 
-indenture coupon/call terms.
+[6] https://fortune.com/2008/07/23/xm-and-sirius-merger-approval-nears/ ; https://www.radioworld.com/industry/fcc-approves-siriusxm-merger
 
-**숨은 가정**
+**자료 한계:** 인계 원문·기존 분석·조사 메모를 사용했다. 외부 자료를 독립 재열람하지 않았다. 채권 가격·실제 이자·신주인수권 매도 및 2006년 개별 상환 조건은 미확인이다.
 
-회사에 현금이 생겨 notes를 유지·상환한다.
-
-**사전 반증조건**
-
-exchange가 불리하거나 default recovery가 낮으면 반증.
-
-**실제 결과**
-
-실제 path는 2003 exchange 후 2006 premium redemption.
-
-**정량 gap**
-
-정확한 경로는 달랐지만 premium cash realization.
-
-**분석 오류 또는 제한**
-
-base path와 event path를 혼용했다.
-
-**재사용 교훈**
-
-bond target은 hold·exchange·default 시나리오를 분리한다.
-
-### C4. debt equitization도 upside — 성공
-
-**원문 주장**
-
-신규 $350m이 78%를 가져가도 notes buyer가 equity를 싸게 받는다.
-
-**경제적 메커니즘**
-
-낮은 debt price가 post-money equity claim으로 전환된다.
-
-**T0 근거**
-
-원문 post-money common $1.5bn vs notes $451m.
-
-**숨은 가정**
-
-enterprise value가 funding 후 유지된다.
-
-**사전 반증조건**
-
-과도한 dilution·낮은 warrant value면 반증.
-
-**실제 결과**
-
-실제 exchange는 new secured notes+cash+warrants였다.
-
-**정량 gap**
-
-순수 equity swap보다 더 creditor-friendly.
-
-**분석 오류 또는 제한**
-
-낙관적 enterprise value에 의존했다.
-
-**재사용 교훈**
-
-restructuring security mix를 option별로 가격화한다.
-
-### C5. $225m+ funding이 runway를 만든다 — 성공
-
-**원문 주장**
-
-필요자금 유치로 liquidation을 피한다.
-
-**경제적 메커니즘**
-
-new money와 GM concession이 cash burn을 견딜 시간을 산다.
-
-**T0 근거**
-
-$525m gross need/$350m restructured need 추정.
-
-**숨은 가정**
-
-OEM support와 capital market access가 유지된다.
-
-**사전 반증조건**
-
-필요자금 부족으로 즉시 filing이면 반증.
-
-**실제 결과**
-
-$225m gross new money와 $250m GM obligations restructuring.
-
-**정량 gap**
-
-두 축의 funding gap 완화.
-
-**분석 오류 또는 제한**
-
-funding need 추정범위가 넓었다.
-
-**재사용 교훈**
-
-cash runway는 new money와 liability concession을 함께 본다.
-
-### C6. 20m 시장·XM 50%가 terminal value를 지지 — 부분 성공
-
-**원문 주장**
-
-XM EBIT $301m·10배=$3bn을 제시했다.
-
-**경제적 메커니즘**
-
-subscriber scale이 고정 위성비를 흡수한다.
-
-**T0 근거**
-
-SAC $100·70% variable margin·1.5% churn model.
-
-**숨은 가정**
-
-OEM conversion과 churn이 forecast를 따른다.
-
-**사전 반증조건**
-
-가입자 economics 악화·추가자본이 value를 소진하면 약화.
-
-**실제 결과**
-
-XM은 생존해 2008 Sirius와 합병했지만 exact forecast 검증은 별개다.
-
-**정량 gap**
-
-방향 성공·수치 미검증.
-
-**분석 오류 또는 제한**
-
-enterprise bull case를 bond safety와 섞었다.
-
-**재사용 교훈**
-
-채권 thesis는 terminal equity forecast 없이도 성립해야 한다.
-
----
-
-## 4. 당시 Valuation과 Payoff Structure
-
-원문 coupon path는 약 3.5년 동안 49 points와 2005-03 call 107이었다. 더 가능성 높은 debt-to-equity에서 새 $350m이 최대 78%를 가져가도 notes buyer가 implied equity를 싸게 받는다고 봤다. 20m satellite-radio subs의 50%와 XM EBIT $301m·10배=$3bn은 enterprise upside를 설명했지만 bond margin of safety는 seniority와 exchange terms에서 나왔다.
-
-### 시나리오 분석
-
-| 시나리오 | 핵심 가정 | 기대 payoff | 실제 대조 |
-|---|---|---|---|
-| Bear | funding 실패·low recovery | 26 principal loss | 회피 |
-| Base | secured exchange+new money | cash·new notes·warrants | 2003 현실화 |
-| Bull | coupon+107 call | 매우 높은 IRR | 일부 premium redemption |
-
-### 핵심 수치
-
-| 지표 | T0 | 기대 | 실제 | 판정 |
-|---|---|---|---|---|
-| Note price | 33 / stripped 약 26 | recovery 상회 | 유리한 exchange·redemption | 성공 |
-| Old notes exchanged | $325m 대상 | 높은 참여 | $300.2m | 92.4% |
-| Exchange per $1,000 | equity 가능 | value 보호 | $1,459 maturity principal+$70+85 warrants | 성공 |
-| New money | $225m 필요축 | funding | $225m gross | 성공 |
-| 2006 redemption | 107 call 경로 | premium realization | $186.5m maturity value에 $209.6m incl interest | 성공 |
-
-### 촉매와 시간
-
-판정 horizon은 **약 3.5년 / exchange·call path**다. 이후 사건은 장기 사업가설 검증에는 쓰되 원 horizon의 실현수익률을 대체하지 않는다.
-
----
-
-## 5. 실제로 무슨 일이 일어났는가 — 사후 타임라인
-
-| 날짜 | 사건 | 논지에 미친 의미 |
-|---|---|---|
-| 2002-08-30 | VIC bond Long | 33·stripped 26 |
-| 2003-01-28 | financing/exchange | $300.2m 참여 |
-| 2003-03-15 | new-note accretion 기준 | $1,000 value |
-| 2004~2005 | 일부 exchanges | liability management 지속 |
-| 2006 | repurchase/redemption | $209.6m incl interest |
-| 2007-02-19 | Sirius merger 발표 | enterprise 생존 |
-| 2008-07-28 | merger 완료 | 산업구조 통합 |
-
-### 실제 사업·자본구조 추이
-
-2003-01-28 financing에서 $325m old notes 중 $300.2m이 exchange됐다. $1,000 face당 $1,459 maturity principal의 신규 14% secured discount notes(2003-03-15 accreted value $1,000), $70 cash, 85 warrants($3.18 strike)를 받았다. GM obligations $250m도 재구조화했고 $225m gross new money를 조달했다. 2006에는 $148.7m carrying/$186.5m maturity value notes를 $209.6m(이자 포함)에 repurchase/redeem했다.
-
----
-
-## 6. 실제 투자결과 — 가격 경로와 실현 가능성
-
-표준 채권가격·coupon receipt·warrant sale series가 없어 realized IRR을 단일 숫자로 만들지 않는다. 33 매입, escrow strip 후 26 exposure, 2003 exchange consideration과 2006 premium redemption은 큰 positive payoff를 지지한다. 참여 여부와 warrant 처분일에 따라 투자자별 IRR은 달라진다.
-
-가격 series는 배당·세금·거래비용을 포함한 total return과 분리한다. 데이터가 없으면 수익률·MFE·MAE를 추정하지 않는다. Short는 entry·cover·borrow, bond는 coupon·exchange·warrant 수령일이 있어야 exact IRR을 계산한다.
-
----
-
-## 7. Claim별 사후 판정
-
-| Claim | 내용 | Weight | 판정 | 핵심 gap |
-|---|---|---:|---|---|
-| C1 | stripped cost 약 26은 recovery 대비 싸다 | 20% | 성공 | 회수 package가 stripped cost를 크게 초과한 방향. |
-| C2 | 14% secured seniority가 협상력을 준다 | 18% | 성공 | 우선순위가 consideration으로 전환. |
-| C3 | 2005 call까지 coupon+107 payoff | 18% | 부분 성공 | 정확한 경로는 달랐지만 premium cash realization. |
-| C4 | debt equitization도 upside | 16% | 성공 | 순수 equity swap보다 더 creditor-friendly. |
-| C5 | $225m+ funding이 runway를 만든다 | 16% | 성공 | 두 축의 funding gap 완화. |
-| C6 | 20m 시장·XM 50%가 terminal value를 지지 | 12% | 부분 성공 | 방향 성공·수치 미검증. |
-
----
-
-## 8. 무엇이 실제 수익 또는 손실을 만들었는가
-
-수익의 원천은 위성라디오 subscriber forecast의 정확성보다 secured position과 new-money negotiation이었다. GM restructuring과 $225m 자금조달이 liquidation을 피하게 했고, coercive exchange가 오히려 principal accretion·cash·warrant를 제공했다. common 대신 debt를 산 security selection이 핵심이다.
-
-### What was right / What was wrong
-
-**맞았던 것:** 생존·합병와 관련된 관찰은 유효했다. **틀렸던 것:** 20m subs·$301m EBIT·10배 valuation은 매우 낙관적이었고 exact bond IRR을 이를 통해 정당화할 필요가 없었다. 더 강한 논지는 담보·escrow·exchange bargaining만으로 구성할 수 있었다.
-
-### Counterfactual
-
-XM common의 dilution이 훨씬 컸더라도 secured-note exchange consideration이 동일했다면 bond thesis는 여전히 성공인가? 그렇다. 두 증권의 payoff를 분리해야 한다.
-
----
-
-## 9. 분석 오류 유형과 최초 경고
-
-20m subs·$301m EBIT·10배 valuation은 매우 낙관적이었고 exact bond IRR을 이를 통해 정당화할 필요가 없었다. 더 강한 논지는 담보·escrow·exchange bargaining만으로 구성할 수 있었다.
-
-### 최초로 관찰 가능했던 경고신호
-
-반증경보는 new-money가 secured notes보다 선순위로 들어오거나 exchange recovery가 stripped cost 26 아래로 제시되는 것이었다. 실제로는 반대였다.
-
----
-
-## 10. 재사용 가능한 교훈과 다음 분석 체크리스트
-
-### Lesson 1
-
-distress에서는 좋은 회사보다 좋은 security를 찾는다.
-
-### Lesson 2
-
-escrow coupon은 purchase price에서 분리해 true capital-at-risk를 계산한다.
-
-### Lesson 3
-
-exchange IRR은 각 consideration의 수령일·market value로 계산하고 임의 합산하지 않는다.
-
-### 지금 같은 아이디어를 다시 본다면
-
-- 담보범위
-- escrow coupon
-- new-money seniority
-- exchange participation
-- warrant strike
-- maturity principal/accretion
-- call/redemption price
-
----
-
-## 11. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Business thesis | 생존·합병 |
-| Valuation thesis | 채권 payoff 성공 |
-| Catalyst thesis | 2003 exchange 성공 |
-| Timing / path | 성공 |
-| Security selection | 탁월 |
-| Thesis score | 8.5/10 |
-| Process score | 8.5/10 |
-| 종합 | **강한 성공 — security selection 적중, exact realized IRR은 경로 의존** |
-
-### 한 문장 교훈
-
-> distress에서는 좋은 회사보다 좋은 security를 찾는다.
-
----
-
-## 12. Sources / Validation Notes
-
-1. [VIC original idea](https://www.valueinvestorsclub.com/idea/XM_Satellite_Radio/1329667940) — Value Investors Club / source SQL, 2002-08-30. T0 원문, 작성자, raw 방향, valuation·catalyst 수치의 기준. SGA 2010은 본문이 누락되어 가격 series와 2019 동일 작성자 회고만 사용.
-2. [XM exchange offer](https://www.sec.gov/Archives/edgar/data/1091530/000095010902006334/dex991.htm) — SEC / XM, 2002. 교환조건과 신규자금 구조 검증.
-3. [XM 2004 Form 10-K](https://www.sec.gov/Archives/edgar/data/1091530/000119312505042835/d10k.htm) — SEC / XM, 2005. 2003 exchange 참여액·GM restructuring·new money 검증.
-4. [XM 2006 Form 10-K](https://www.sec.gov/Archives/edgar/data/1091530/000119312507044379/d10k.htm) — SEC / XM, 2007. 14% notes repurchase·redemption 금액 검증.
-5. [XM/Sirius merger announcement](https://investor.siriusxm.com/sec-filings/sirius-xm-holdings-inc/content/0000950123-07-003042/0000950123-07-003042.pdf) — SEC / Sirius XM, 2007-02-19. 합병 발표 검증.
-6. [FCC XM/Sirius merger docket](https://www.fcc.gov/proceedings-actions/mergers-transactions/xm-and-sirius) — FCC, 2008. 규제심사와 합병 승인 검증.
-7. [XM/Sirius merger completion](https://www.sec.gov/Archives/edgar/data/908937/000095012308009301/y65279exv99w1.htm) — SEC / Sirius XM, 2008-07-29. 거래 종결 검증.
-
-### 데이터 품질
-
-- T0 원문·metadata: **A/B** — source SQL과 공개 VIC URL을 기준으로 했다. SGA 2010은 body가 없어 claim reconstruction을 명시적으로 낮은 신뢰도로 처리했다.
-- 사업·거래·자본구조: **A** — SEC·회사·CRB·FCC 1차자료를 우선했다.
-- 가격경로: **B/C 또는 미검증** — 원 DB가 보존한 SGA ratio만 수치화했다. 배당 포함 여부가 불명확해 현금배당을 중복 가산하지 않았다.
-- raw SQL direction은 **Short**, 본문 실제 research direction은 **Long**다. 둘을 덮어쓰지 않고 나란히 보존했다.
+**검토 필요:** 종합 판정은 유지하되 33에서 예치 이자 14를 차감하면 19라는 산술 차이와 기존 채권 만기, 2006년 개별 채권 상환액 및 합병 완료일의 불일치를 명시한다.
