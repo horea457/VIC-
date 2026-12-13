@@ -1,436 +1,151 @@
-# Level 3 Communications (LVLT) — 2017-07-29 VIC Long
+# Level 3 Communications (LVLT) — 2017-07-29 합병 전 매수 아이디어
 
-> **Idea unit:** 이 게시일·증권 한 건만 분석한다. 같은 ticker의 다른 게시물은 별도 canonical 파일이다.
-> **Research as-of:** 2026-09-09. 원 SQL 방향은 Short로 보존하고 실제 원문 방향·증권은 research layer에서 교정했다.
+**판정:** 혼합 — 거래종결 성공, 합병 이후 목표가격 $75~90 및 배당 논지 실패. 작성자 VQRP99. 원 SQL은 Short이나 실제 원문은 Level 3 보통주를 매수하고 합병 이후 CenturyLink 주식을 보유하는 논지다.
 
----
+**아이디어 유형:** 계약이 발표된 합병의 종결을 기대하는 특수상황 투자와 합병 이후 사업 성장 및 저평가 해소를 기대하는 장기 보통주 투자의 결합이다.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Level 3 Communications / LVLT |
-| VIC 게시일 / 작성자 | 2017-07-29 / VQRP99 |
-| 분석 증권 / 실제 방향 | LVLT common into CTL merger / post-close hold |
-| 원 SQL 방향 | Short — raw 값 보존, 실제 원문은 매수 논지 |
-| 기준 진입가격 | $58.61 |
-| 기대기간 | deal close 후 1~2년; standalone 5년 |
-| raw horizon audit | 2017-09-30 예상 close·1~2년 $75~90 |
-| 최종 판정 | **혼합 — 거래종결 성공, post-close $75~90·dividend thesis 실패** |
+작성자는 Level 3가 $58.61에 거래되며 합병 대가 $26.50의 현금과 CenturyLink(CTL) 주식 1.4286주가 당시 약 $59.80의 가치라고 계산했다. 약 2%의 차익을 얻고 합병 이후에도 CenturyLink 주식을 보유하면 기존 Level 3 한 주 기준 $75~90의 가치가 될 것으로 예상했다. 합병으로 연간 EBITDA 약 $10bn을 창출하고 FCF(잉여현금흐름)는 주당 약 $2.80에서 $3까지 증가할 수 있다는 계산이었다.
 
-> **결론:** 2017-11-01 계약대로 $26.50 cash+1.4286 CTL shares를 받은 event leg는 성공했다. 그러나 post-close combined EBITDA $10bn, dividend safety와 LVLT-equivalent $75~90 rerating은 이어진 CenturyLink/Lumen의 2019 dividend cut과 2022 dividend elimination으로 반증됐다. arb와 장기 hold를 하나의 성공으로 묶으면 안 된다.
+거래는 예상한 2017년 9월 말보다 늦은 11월 1일 계약조건대로 종결됐다. 그러나 합병 이후 배당 유지 및 주가 재평가 논지는 실패했다. CenturyLink는 2019년 연간 배당을 $2.16에서 $1로 줄였고 Lumen으로 이름을 바꾼 뒤 2022년 배당을 완전히 중단했다. [1][5][7] 합병이 성사될 것이라는 판단과 합병 이후 기업의 장기 수익성에 대한 판단을 구분해야 한다.
 
----
+## 회사와 당시 상황
 
-## 1. 회사는 정확히 무엇을 하는가
+### 회사 소개
 
-Level 3 Communications는 북미·유럽·중남미의 장거리·도시 광섬유망, IP backbone, enterprise buildings와 data center를 연결해 기업·통신사·콘텐츠 사업자에게 wavelength, transport, IP transit, VPN, voice, colocation을 팔았다. 선행 network cost는 크고 incremental on-net traffic의 비용은 낮다. 따라서 traffic 증가만으로는 충분하지 않고, 단위가격 하락보다 volume·on-net 전환이 빨라야 하며 gross margin과 EBITDA가 cash interest·capex를 넘은 뒤에야 common equity 가치가 생긴다.
+Level 3는 장거리 및 도시 광섬유망을 이용해 기업과 통신사, 콘텐츠 업체에 데이터 전송과 인터넷 연결을 제공했다. 구축비가 이미 투입된 통신망에서 고객이 늘어나면 추가 매출의 이익률을 높일 수 있었다. 다만 전송가격 하락 및 외부망 이용비용과 유지투자, 이자비용까지 감안해야 실제 주주에게 현금이 남는다.
 
-Common의 현금엔진은 `Core Network Services 매출 - access/network cost - SG&A - cash interest - capex - tax = equity FCF`다. Bank debt·채권은 enterprise value에서 senior claim, 담보, coupon, 만기, exchange/tender 조건을 적용한 회수액이 payoff다. 같은 회사라도 common, secured bank debt, subordinated convert의 손익은 서로 반대일 수 있다.
+CenturyLink는 기업용 통신서비스와 기존 전화·인터넷 등 소비자 서비스를 운영했다. 합병으로 중복 네트워크 및 관리비용을 줄이고 전체 사업에서 기업용·전략 사업의 비중을 높이는 것이 목표였다. 기존 전화 등 감소하는 사업에서 발생하는 손실을 신사업 성장과 비용절감으로 상쇄해야 했다.
 
-### 가치사슬과 security payoff
+### 당시 상황
 
-고객 traffic와 계약매출이 access/network cost, SG&A, cash interest, capex, tax를 통과한 뒤 common에 남는다. Debt 아이디어는 enterprise value보다 담보·선순위·만기·refinancing source가 먼저다. Pair는 long bond와 short common, option hedge의 각 cash flow를 별도로 기록해야 한다.
+원문에 따르면 Level 3의 주가는 $58.61, 주식 수 약 3억 6,000만 주, 시가총액 약 $21bn, 순부채 $9bn이었다. 이월결손금(NOL, 미래 과세이익에서 공제할 수 있는 과거 손실)은 약 $9bn으로 설명했다. 이미 2016년 10월 합병이 발표됐으며 반독점 및 통신 규제당국의 승인이 남아 있었다. [2]
 
-### 매 분기 볼 핵심 KPI
+Level 3는 과거 높은 부채와 현금소진, 인수 통합 문제로 주주가치가 훼손됐으나 2014년 이후 현금창출이 개선됐다. 기존 분석에 따르면 2014년 지속 가능한 FCF $325m, 2015년 FCF $626m, 2016년 $1.009bn이었다. 이 수치는 당시 회사의 독립적인 성장 가능성을 판단한 근거다. 합병 후에는 Level 3만의 현금흐름이 아닌 전체 결합기업의 비용과 부채가 보통주 가치에 영향을 미친다.
 
-CNS organic·constant-currency revenue, enterprise buildings·on-net connects, churn, price decline 대비 traffic volume, incremental gross/EBITDA margin, capex/revenue, FCF, cash interest, liquidity, 순레버리지, maturity wall, debt-for-equity dilution
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 2. 당시 상황과 시장이 가격에 넣은 것
+첫 단계는 계약이 발표된 합병에서 거래 종결을 통해 인수 대가를 받는 특수상황 투자다. 거래가 무산되면 주가가 하락할 수 있고 종결이 지연될수록 연환산 수익률이 낮아진다. 이번 거래는 일부 대가가 인수기업 주식이므로 Level 3 가격과 합병 대가 사이의 차이도 CenturyLink 주가에 따라 변한다.
 
-LVLT는 $58.61, 360m shares, market cap $21bn, net debt $9bn, NOL 약 $9bn이었다. offer는 $26.50 cash+1.4286 CTL shares로 당시 약 $59.80, 2% spread였고 2017-09-30 close를 기대했다. 결합 EBITDA는 CTL $6bn+LVLT $3bn+$1bn synergy=$10bn, strategic mix 65%, mid-single digit EBITDA growth, 7~8배에서 LVLT-equivalent $75~90을 제시했다.
+두 번째 단계는 합병으로 받는 CenturyLink 주식을 보유하는 저평가 해소형 투자다. 비용절감과 기업용 데이터 사업의 성장으로 현금흐름이 증가하고 시장이 높은 배수를 적용할 경우 추가 수익을 얻을 수 있다. 하지만 합병이 종결됐다는 사실은 두 번째 단계의 성공을 보장하지 않는다. 원문에는 첫 단계의 인수기업 주가 위험을 제거하는 구체적인 헤지 비율이나 주문 내역이 없었다.
 
-### Reverse expectations
+### 왜 기회로 봤나
 
-시장 spread는 regulatory·timing risk와 CTL 주가변동을, 낮은 CTL multiple은 legacy consumer decline·integration·capex·leverage·dividend risk를 반영했다. half-cash consideration은 deal-break downside를 낮추지만 post-close CTL exposure를 제거하지 않는다.
+작성자는 Level 3의 독립적인 통신망을 다시 구축하는 데 약 $45bn이 들 것이라고 추정했다. 해당 금액에서 순부채 등을 차감한 주당 약 $95의 가치를 제시했다. 재조달원가가 실제 사업가치 또는 거래 무산 시의 주가 하한과 동일한 것은 아니다.
 
----
+독립적인 Level 3의 데이터 서비스와 FCF 성장 가능성에 비해 합병가격이 낮다고 판단했다. 동시에 결합기업에서는 기존 소비자 전화서비스의 매출 감소보다 기업용 통신서비스의 성장 및 비용절감이 클 것으로 예상했다. 원문은 전략 사업 비중이 약 50%에서 65%로, 기업 고객 관련 비중은 약 64%에서 75%로 증가할 것으로 봤다.
 
-## 3. 원문 투자논지 지도
+### 돈을 벌 논리
 
-### C1. 거래가 2017년 종결 — 성공
+첫 번째 수익원은 Level 3 매수가격보다 높은 합병 대가다. 합병으로 받을 현금은 확정된 금액이지만 CenturyLink 주식의 시장가치는 달라질 수 있다. 주식 부분을 헤지하지 않으면 합병 종결 전에도 인수기업 주가 하락의 영향을 받는다.
 
-**원문 주장**
+두 번째 수익원은 네트워크 통합, 중복 인력 및 관리비용 절감과 데이터 사업의 성장이다. 두 회사의 현금창출력이 유지되고 추가 투자 및 이자가 관리되면 합병 이후 주당 FCF가 늘고 높은 배당을 지급할 수 있다고 봤다. 배당을 유지하면서 부채도 줄일 수 있다면 시장의 할인 배수가 완화될 수 있었다.
 
-$26.50+1.4286 CTL을 예정대로 받는다.
+### 작성자의 계산
 
-**경제적 메커니즘**
+합병 대가는 Level 3 한 주당 현금 $26.50 및 CenturyLink 주식 1.4286주였다. 원문 당시 주식대가를 약 $33.30으로 계산하면 총 $59.80이다. 진입가격 $58.61과의 차이는 $1.19, 약 2.03%다. 이는 특정 시점의 명목 가격 차이며 확정 수익률이 아니다. 9월 말 종결을 예상했으나 종결 당시 CenturyLink 주가는 달라질 수 있었다.
 
-승인과 financing 완료로 2% spread가 수렴한다.
+합병 이후 EBITDA(이자·세금·감가상각 차감 전 이익)는 CenturyLink $6bn, Level 3 $3bn 및 시너지 $1bn의 합계인 $10bn으로 계산했다. 여기에 설비투자 $4bn, 현금이자 $2.2bn, 연금 및 세금 $650m을 차감하면 약 $3.15bn의 FCF가 남는다. 주당 약 $2.80이며 이후 $3까지 증가할 것으로 예상했다. 기존 전화사업 감소 및 통합 비용에 따라 실제 결과는 달라질 수 있었다.
 
-**T0 근거**
+결합기업의 EBITDA가 중간 한 자릿수 성장하고 기업가치가 EBITDA의 7~8배로 평가되면 CenturyLink 주가가 $34~45에 도달할 수 있다고 봤다. Level 3 한 주를 기준으로 계산하면 $26.50+1.4286×$34=$75.07, $45일 때 $90.79다. 최초 매수가 $58.61 대비 약 28.1~54.9%의 상승이다. 지급받은 현금을 별도로 보유한다고 가정한 계산이며 배당금은 포함하지 않았다.
 
-signed merger·small spread.
+Level 3 독립 사업의 FCF는 연 20~25% 성장해 5년 후 주당 약 $5에 도달할 것으로 봤다. 원문의 FCF 배수 20~25배를 적용하면 $100~125다. 원문에 기재된 $120~150와 단순 계산이 일치하지 않아 추가 가정을 확인하지 못했다.
 
-**숨은 가정**
+CenturyLink의 기존 연간 배당 $2.16은 당시 약 9.5%의 배당수익률이었다. 하락 시나리오로 배당을 절반인 $1.08로 줄이고 6%의 배당수익률을 적용하면 CenturyLink 주가 $18이 된다. 합병 현금을 더한 Level 3 한 주 기준 가치 $52.21은 원래 $58.61보다 약 10.9% 낮다. 배당 절반 삭감 및 6% 수익률은 가정일 뿐이며 하락폭의 상한은 아니었다.
 
-regulatory remedies와 CTL price risk가 관리된다.
+### 촉매
 
-**사전 반증조건**
+2017년 9월 30일까지 합병 종결, 이후 1~2년의 비용절감 및 기업용 데이터 사업 성장, 배당 유지와 시장 재평가를 기대했다. 독립 사업의 성장 전망에는 약 5년의 기간을 적용했다. 거래 종결 전 목표와 종결 후 목표가 서로 달랐다.
 
-deal delay·break면 반증.
+### 작성자가 인정한 위험
 
-**실제 결과**
+경기침체, 신용시장 악화, 인수 통합 실패 및 회사 관련 내부고발 문제를 위험으로 고려했다. 합병 이후 순레버리지가 약 2.8배에서 3.7배로 상승할 것으로 전망했다. 배당 삭감 가능성도 직접 계산했으나 배당이 완전히 중단되는 경우와 장기간 주가 하락은 충분히 고려하지 않았다.
 
-2017-11-01 계약조건대로 종결.
+### 글이 전제한 것
 
-**정량 gap**
+규제 승인을 받고 거래가 계약대로 종결돼야 했다. 합병 대가의 주식 부분이 크게 하락하지 않아야 했다. 기존 사업의 감소를 신규 기업용 통신 수입과 시너지로 상쇄하고, 이자 및 설비투자 차감 후 충분한 현금을 유지해야 했다. 경영진이 배당보다 부채감축을 우선하는 경우에도 주당 가치가 예상대로 증가해야 했다.
 
-예상 9월말 대비 약 한 달 지연.
+## 투자 성과
 
-**분석 오류 또는 제한**
+2017년 11월 1일 계약된 현금 $26.50 및 CenturyLink 주식 1.4286주를 받는 거래가 완료됐다. [1] 실제 종결일의 CenturyLink 주가와 최초 매매 결제가격, 헤지 여부 및 청산일은 확인하지 못했다. 따라서 합병 차익 약 2%를 실제 실현수익률로 확정하지 않는다.
 
-close date를 과도하게 정확히 잡았다.
+기존 자료에는 동일일 1개월·6개월·1년·3년·5년 수익률을 계산할 가격행이 없다. 종결 이후 CenturyLink 배당 및 수령한 현금을 포함한 정확한 총수익률도 미검증이다.
 
-**재사용 교훈**
+2017년 11월 CenturyLink 주가는 약 23% 하락했다는 보도가 있다. [4] 종결 직후부터 주식대가에 대한 손실 위험이 실제로 나타났다. 원래 목표가격 $75~90의 정확한 1~2년 시점 도달 여부를 일별 가격으로 검증하지 못했으나 이어진 배당 삭감 및 기존 사업 부진은 장기 논지에 대한 반증이었다.
 
-arb는 calendar buffer와 share hedge를 둔다.
+## 실제로 벌어진 일
 
-### C2. LVLT deal-break downside가 낮음 — 미검증
+2017년 10월 2일 미국 법무부는 Albuquerque, Boise, Tucson의 일부 자산 매각 및 30개 도시 간 연결 경로에서 24개 미점등 광섬유에 대한 25년 사용권 제공을 조건으로 거래를 승인했다. [3] 다른 규제 승인이 남아 거래 종결은 원래 예상보다 늦어졌다.
 
-**원문 주장**
+2017년 11월 1일 CenturyLink는 Level 3를 인수했다. 현금 약 $9.6bn 및 CenturyLink 주식 약 5억 1,700만 주를 지급했고 기존 CenturyLink 주주 및 Level 3 주주의 결합기업 지분은 각각 약 51%와 49%였다. 인수한 Level 3의 부채는 약 $10.6bn이라는 공시 수치가 있다. 다른 자료에서는 약 $11bn으로 표현하므로 회계 및 기준시점 차이를 확인해야 한다. [1] 실제 Level 3 주주의 주식 노출은 결합기업으로 바뀌었다.
 
-half cash와 standalone quality가 downside를 줄인다.
+2017년 11월 9일 CenturyLink 주가는 실적 발표 이후 약 12% 이상 하락했다는 보도가 있다. 11월 전체 하락폭은 약 23%, 연간 약 30%였다. 한때 배당수익률이 15.3%에 이르렀다는 보도도 있다. [4] 높은 배당수익률은 저평가일 수도 있지만 배당 삭감 및 현금창출의 지속 가능성에 대한 시장의 의심일 수도 있었다. 기존 자료의 당시 EPS $0.30과 조정 EPS $0.42는 정의가 다를 수 있어 확정적인 실적 미달폭으로 쓰지 않는다.
 
-**경제적 메커니즘**
+2017년 4분기 합병 관련 시너지의 연환산 실행액은 $75m, 장기 목표는 $975m이었다. 2018년 회사는 배당 지급 후 FCF $850m~1.05bn을 전망했다. [6] 합병의 비용절감은 실제 진행됐으나 당초 예상한 $1bn 시너지가 종결 즉시 현금으로 전환되는 것은 아니었다.
 
-LVLT FCF·replacement value가 break price를 지지한다.
+2019년 2월 CenturyLink는 연간 배당을 $2.16에서 $1로 줄였다. 2018년 조정 FCF는 $4.22bn, 2019년 전망은 $3.1~3.4bn이었다. 회사는 목표 레버리지를 2.75~3.25배로 낮추고 부채감축을 우선했다. [5] 기존 연간 배당 소요액 약 $2.3bn이 2019년 FCF 전망보다 작았으므로 배당을 줄인 이유를 단순히 지급할 현금이 없었다는 것으로만 해석할 수 없다. 미래 부채위험과 자본배분의 우선순위가 달라진 것이다.
 
-**T0 근거**
+2019년 실제 FCF는 약 $3.05bn으로 전년 대비 약 21% 감소했다는 후속 보도가 있다. [8] 기업 전체 현금흐름은 여전히 양수였으나 기존 소비자 사업 감소와 높은 금융비용 등을 감안해야 했다. 원래 제시한 주당 FCF 증가 및 높은 배당이 지속된다는 논지는 약해졌다.
 
-2016 FCF $1.009bn, NOL·network.
+2022년 11월 2일 Lumen은 연 $1의 보통주 배당을 없애고 2년간 $1.5bn의 자사주 매입을 승인했다. 당시 회사의 FCF 전망은 $2~2.2bn에서 $2.2~2.4bn으로 높아졌으나 조정 EPS는 $0.35에서 $0.14로 감소했다. 주가가 약 16~18% 하락했다는 보도가 있으며 정확한 거래 시점별 수치는 다르다. [7] 배당수익을 핵심으로 한 원래의 보유 논지는 완전히 반증됐다. 이 사건은 1~2년의 당초 보유기간 이후 발생했으므로 최초 기간의 정확한 수익률을 대신하는 자료는 아니다.
 
-**숨은 가정**
+평가기준 이후 참고로 2025년 5월 Lumen은 AT&T에 소비자 광섬유 사업을 $5.75bn에 매각하기로 발표했다. 시간외 주가가 약 13% 상승했다는 보도가 있다. [9] 회사는 약 $4.8bn의 부채를 줄이고 연간 현금이자를 약 $300m 줄일 수 있을 것으로 예상했다. 기업용 서비스와 AI 관련 네트워크 수요에 집중하는 방향이었다. 이후 거래 종결을 알리는 보도도 인계 메모에 있으나 정확한 종결일과 실제 상환액은 확인하지 못했다. [10] 후속 구조조정의 필요성은 2017년 합병 이후 보유 논지와 구분한다.
 
-standalone operating trend가 유지된다.
+## 왜 성공 또는 실패했나
 
-**사전 반증조건**
+**합병 종결 논지: 맞음.** 계약된 대가를 지급하며 거래가 완료됐다. 예상 9월 말보다 늦은 11월 1일 종결됐다.
 
-CNS/FCF 급락이면 floor 약화.
+**합병 무산 시 독립 사업가치에 의한 하방 보호 논지: 미검증.** 합병이 무산되지 않았으므로 해당 상황에서 실제 주가 하락폭은 확인할 수 없다.
 
-**실제 결과**
+**결합 EBITDA $10bn 및 시너지 논지: 부분 실패.** 시너지 실행은 확인됐으나 원래 전망대로 결합 사업의 성장이 지속되지 않았다. 동일 기준의 전체 EBITDA 및 실제 시너지 총액은 재검증하지 못했다.
 
-deal이 완료돼 직접 시험되지 않았다.
+**주당 FCF $2.80에서 $3로 성장 논지: 부분 실패.** 회사는 양의 FCF를 창출했지만 이후 감소했다. 희석주식 수를 적용한 정확한 연도별 주당 FCF는 미확인이다.
 
-**정량 gap**
+**$2.16 배당의 안전성 논지: 틀림·강한 실패.** 2019년 $1로 삭감됐고 2022년에는 배당을 완전히 없앴다.
 
-counterfactual 미검증.
+**합병 이후 Level 3 환산가 $75~90 논지: 틀림이라는 기존 판정 유지.** 배당 삭감과 장기 재무구조 개선 필요성이 논지를 반증했다. 정확한 시점별 가격 및 총수익률은 미검증이다.
 
-**분석 오류 또는 제한**
+## 성공·실패 요인 분류
 
-unobserved downside를 성공으로 볼 수 없다.
+합병 계약의 현금 및 주식 대가, 종결조건과 사업의 비용구조를 분석한 것은 타당했다. 하지만 합병 차익거래의 종료시점과 결합기업 보유의 시작시점을 구분하지 않았고 인수기업의 주가 위험을 제거하는 구체적인 헤지도 없었다. 최초로 확인되는 경고는 합병 직후인 2017년 11월 주가 급락이며 2019년 배당 삭감은 장기 논지의 직접적인 반증이었다. 기존 논지 점수 5.5/10, 분석 과정 7.5/10을 유지한다.
 
-**재사용 교훈**
+## 다음에 비슷한 아이디어를 본다면
 
-deal-break value는 독립 standalone model로 보관한다.
+합병 대가의 현금 및 주식 부분을 따로 평가한다. 거래 종결 확률과 지연기간, 주식 헤지 비용을 반영해 합병 수익률을 계산한다. 합병 후 인수기업 주식을 보유할 경우 별도의 진입가격과 목표 및 반증조건을 설정한다. 기존 사업 감소, 실제 시너지 및 통합비용, 설비투자와 금융비용을 추적하고 배당보다 부채감축이 우선될 가능성을 검토한다.
 
-### C3. combined EBITDA $10bn — 부분 실패
+## 비슷한 사례
 
-**원문 주장**
+기존 분석에 적힌 사례 없음.
 
-$6bn+$3bn+$1bn synergy가 실현된다.
+## 근거 자료
 
-**경제적 메커니즘**
+VIC 원문: https://www.valueinvestorsclub.com/idea/LEVEL_3_COMMUNICATIONS_INC/3863570505
 
-망·SG&A 중복 제거로 strategic mix와 margin이 오른다.
+[1] https://www.sec.gov/Archives/edgar/data/794323/000119312517329395/d459582d8k.htm ; https://www.sec.gov/Archives/edgar/data/0000018926/000001892617000074/ctl2017093010q.htm ; https://www.sec.gov/Archives/edgar/data/18926/000001892618000012/ctl2017123110k.htm
 
-**T0 근거**
+[2] https://www.sec.gov/Archives/edgar/data/0000018926/000001892617000013/ctl2016123110k.htm ; https://www.sec.gov/Archives/edgar/data/794323/000119312517040682/d282157ddefm14a.htm
 
-원문 pro-forma bridge.
+[3] https://www.justice.gov/opa/pr/justice-department-requires-divestitures-order-centurylink-proceed-its-acquisition-level-3 ; https://lightwaveonline.com/articles/2017/10/doj-centurylink-must-divest-assets-to-buy-level-3.html
 
-**숨은 가정**
+[4] https://sg.finance.yahoo.com/news/centurylink-inc-stock-fell-12-175000372.html ; https://www.foxbusiness.com/markets/why-centurylink-inc-stock-fell-23-in-november ; https://www.zacks.com/amp/commentary/139068/bear-of-the-day-centurylink-ctl
 
-legacy decline·integration cost가 synergy보다 작다.
+[5] https://www.sec.gov/Archives/edgar/data/18926/000001892619000003/ctl4q20188-kexhibit991.htm ; https://www.foxbusiness.com/markets/can-centurylink-sustain-its-new-dividend-after-full-year-2018-results
 
-**사전 반증조건**
+[6] https://www.sec.gov/Archives/edgar/data/18926/000001892618000006/ctl4q20178-kexhibit991.htm
 
-EBITDA·FCF가 계획을 못 따르면 반증.
+[7] https://news.lumen.com/2022-11-02-Lumen-Technologies-reports-third-quarter-2022-results ; https://investing.com/analysis/after-nixing-its-13-dividend-is-lumen-technologies-okay-to-own-200632693
 
-**실제 결과**
+[8] https://www.fool.com/investing/2020/02/17/centurylink-consumer-business-drag-high-dividend.aspx
 
-2019 FCF guide는 강했지만 자본정책은 방어적으로 바뀌었다.
+[9] https://finance.yahoo.com/news/t-agrees-buy-lumens-consumer-201156731.html
 
-**정량 gap**
+[10] https://www.barchart.com/story/news/37354886/lumen-completes-sale-of-consumer-fiber-to-the-home-business-to-att ; https://fierce-network.com/broadband/exclusive-lumen-sells-consumer-fiber-biz-att-575b ; https://www.lightwaveonline.com/home/article/55293182/lumen-sharpens-enterprise-focus-with-consumer-fiber-sale-to-att
 
-headline FCF만으로 equity rerating 부재.
+기존 분석의 독립 Level 3 FCF 자료: https://www.sec.gov/Archives/edgar/data/794323/000104746915003240/a2223988zdef14a.htm ; https://www.sec.gov/Archives/edgar/data/794323/000079432316000025/lvlt-123115_10k.htm ; https://www.sec.gov/Archives/edgar/data/794323/000079432317000002/lvlt-123116_10k.htm
 
-**분석 오류 또는 제한**
+**자료 한계:** 인계 원문·기존 분석·조사 메모를 사용했다. 외부 공시를 독립 재열람하지 않았다. 합병 종결일의 주식대가 가치, 실제 투자자의 헤지 및 매매 내역, 기간별 총수익률과 정확한 합병 시너지 총액은 미확인이다.
 
-synergy와 quality를 같은 것으로 봤다.
-
-**재사용 교훈**
-
-결합 EBITDA는 organic mix와 cost synergy를 분리한다.
-
-### C4. FCF $2.80→$3/share — 부분 실패
-
-**원문 주장**
-
-$10bn EBITDA에서 capex·interest·tax 후 충분한 현금이 남는다.
-
-**경제적 메커니즘**
-
-FCF가 deleveraging·dividend·equity value를 동시에 지지한다.
-
-**T0 근거**
-
-원문 $10-$4-$2.2-$0.65bn bridge.
-
-**숨은 가정**
-
-working capital·restructuring·integration cash가 작다.
-
-**사전 반증조건**
-
-배당 cut 또는 leverage 악화면 반증.
-
-**실제 결과**
-
-2019 FCF guide $3.1~3.4bn에도 dividend를 낮췄다.
-
-**정량 gap**
-
-gross FCF와 distributable FCF 괴리.
-
-**분석 오류 또는 제한**
-
-현금의 경쟁용도를 과소평가했다.
-
-**재사용 교훈**
-
-FCF allocation waterfall을 별도 모델링한다.
-
-### C5. dividend는 안전 — 강한 실패
-
-**원문 주장**
-
-FCF coverage가 높아 CTL payout이 유지된다.
-
-**경제적 메커니즘**
-
-배당수익이 rerating 대기기간을 보상한다.
-
-**T0 근거**
-
-원문 FCF bridge와 payout.
-
-**숨은 가정**
-
-board가 debt·capex보다 dividend를 우선한다.
-
-**사전 반증조건**
-
-dividend cut이면 즉시 반증.
-
-**실제 결과**
-
-2019 annual dividend $1로 cut, 2022 완전 elimination.
-
-**정량 gap**
-
-명시적 반증.
-
-**분석 오류 또는 제한**
-
-배당을 discretionary equity distribution이 아닌 coupon처럼 봤다.
-
-**재사용 교훈**
-
-배당안전에는 board priority와 leverage covenant를 포함한다.
-
-### C6. 7~8x에서 LVLT $75~90 — 실패
-
-**원문 주장**
-
-strategic mix 65%와 mid-single digit EBITDA growth가 rerating을 만든다.
-
-**경제적 메커니즘**
-
-질 높은 enterprise mix가 legacy telco discount를 줄인다.
-
-**T0 근거**
-
-원문 multiple sensitivity.
-
-**숨은 가정**
-
-시장과 경영진이 mix 개선을 신뢰한다.
-
-**사전 반증조건**
-
-dividend cut·multiple compression이면 실패.
-
-**실제 결과**
-
-post-close capital allocation stress로 rerating thesis가 훼손됐다.
-
-**정량 gap**
-
-$75~90 실현 근거 없음.
-
-**분석 오류 또는 제한**
-
-acquirer legacy exposure를 과소평가했다.
-
-**재사용 교훈**
-
-blended company는 segment별 duration multiple을 쓴다.
-
----
-
-## 4. 당시 Valuation과 Payoff Structure
-
-원문 FCF bridge는 $10bn EBITDA-$4bn capex-$2.2bn interest-$650m pension/tax로 약 $3.15bn, 주당 약 $2.80에서 $3를 기대했다. 7~8배 EBITDA rerating과 $1bn synergy가 $75~90을 만들었다. standalone은 replacement value $95, FCF 20~25% CAGR으로 5년 $120~150을 주장했다.
-
-### 시나리오 분석
-
-| 시나리오 | 핵심 가정 | 기대 payoff | 실제 대조 |
-|---|---|---|---|
-| Deal break | LVLT standalone | 원문 downside 제한 | 미발생 |
-| Arb | 계약대로 close | 2% spread | 2017-11-01 성공 |
-| Post-close bull | $10bn EBITDA·7~8x | $75~90 | dividend cut·rerating 실패 |
-
-### 핵심 수치
-
-| 지표 | T0 | 기대 | 실제 | 판정 |
-|---|---|---|---|---|
-| Entry / implied deal | $58.61 / 약 $59.80 | 2% spread | 계약조건 종결 | 성공 |
-| Consideration | $26.50+1.4286 CTL | 수령 | 2017-11-01 수령 | 성공 |
-| Combined EBITDA | $10bn 예상 | $1bn synergy | rerating 미실현 | 부분 |
-| FCF | 약 $2.80/share | $3 | 2019 $3.1~3.4bn guide | headline 일부 |
-| Dividend | 안전 주장 | 유지 | 2019 cut·2022 제거 | 실패 |
-
-### 촉매와 시간
-
-판정 horizon은 **deal close 후 1~2년; standalone 5년**다. 이후 사건은 장기 가설 검증에는 쓰되 원 horizon의 실현수익률을 대체하지 않는다.
-
----
-
-## 5. 실제로 무슨 일이 일어났는가 — 사후 타임라인
-
-| 날짜 | 사건 | 논지에 미친 의미 |
-|---|---|---|
-| 2017-07-29 | VIC merger/post-close Long | $58.61 |
-| 2017-11-01 | 거래 종결 | $26.50+1.4286 CTL |
-| 2017-12-31 | former LVLT holders 약 49% | CTL exposure 현실화 |
-| 2019-02 | 2019 FCF $3.1~3.4bn guide | 현금력 일부 |
-| 2019-02 | annual dividend $1로 cut | 첫 hold 반증 |
-| 2022-11-02 | dividend elimination | 장기 thesis 실패 |
-
-### 실제 사업·자본구조 추이
-
-거래는 예상보다 약 한 달 늦은 2017-11-01 종결됐고 former LVLT holders가 combined company 약 49%를 보유했다. CenturyLink는 2019 FCF $3.1~3.4bn을 안내했지만 연 dividend를 $1.00으로 낮추는 capital-allocation reset을 발표했다. Lumen은 2022-11-02 common dividend를 완전히 없앴다.
-
----
-
-## 6. 실제 투자결과 — 가격 경로와 실현 가능성
-
-contractual consideration은 직접 확인된다. 그러나 $75~90 LVLT-equivalent의 exact 1~2년 total return은 CTL share-price·배당·mark date가 필요해 여기서는 임의 계산하지 않는다. dividend cut·elimination은 long-hold thesis의 명확한 fundamental failure signal이다.
-
-가격 series가 없으면 수익률·MFE·MAE를 추정하지 않는다. Bond·pair는 exact issue, coupon, exchange, short borrow와 cash-flow date가 있어야 IRR을 계산한다.
-
----
-
-## 7. Claim별 사후 판정
-
-| Claim | 내용 | Weight | 판정 | 핵심 gap |
-|---|---|---:|---|---|
-| C1 | 거래가 2017년 종결 | 20% | 성공 | 예상 9월말 대비 약 한 달 지연. |
-| C2 | LVLT deal-break downside가 낮음 | 18% | 미검증 | counterfactual 미검증. |
-| C3 | combined EBITDA $10bn | 18% | 부분 실패 | headline FCF만으로 equity rerating 부재. |
-| C4 | FCF $2.80→$3/share | 16% | 부분 실패 | gross FCF와 distributable FCF 괴리. |
-| C5 | dividend는 안전 | 16% | 강한 실패 | 명시적 반증. |
-| C6 | 7~8x에서 LVLT $75~90 | 12% | 실패 | $75~90 실현 근거 없음. |
-
----
-
-## 8. 무엇이 실제 수익 또는 손실을 만들었는가
-
-event 수익은 small merger spread와 확정 consideration이 만들었다. 장기 손실은 legacy CTL decline, integration/capital intensity, leverage와 dividend-capital allocation이 $1bn synergy·FCF보다 크게 작용한 데서 나왔다.
-
-### Counterfactual
-
-2% arb spread만 원했다면 close 즉시 CTL shares를 매도했어야 하는가, 아니면 $75~90 long을 정당화할 별도 downside·dividend test가 있었는가?
-
----
-
-## 9. 분석 오류 유형과 최초 경고
-
-낮은 deal-break downside와 post-close operating upside를 하나의 포지션으로 묶고, dividend를 FCF output이 아니라 사실상 고정 claim처럼 취급했다.
-
-### 최초로 관찰 가능했던 경고신호
-
-2019년 annual dividend를 $1.00으로 낮춘 결정이 combined-company hold 논지의 첫 명확한 반증이다.
-
----
-
-## 10. 재사용 가능한 교훈과 다음 분석 체크리스트
-
-### Lesson 1
-
-merger arb와 post-close fundamental Long은 entry·exit·반증조건을 분리한다.
-
-### Lesson 2
-
-배당안전은 headline FCF보다 leverage·capex·management priority로 검증한다.
-
-### Lesson 3
-
-주식대가 거래는 target 가격이 아니라 acquirer exposure를 산다.
-
-### 지금 같은 아이디어를 다시 본다면
-
-- regulatory approvals
-- deal consideration mark
-- CTL hedge ratio
-- realized synergy
-- legacy revenue decline
-- capex/EBITDA
-- dividend coverage·priority
-
----
-
-## 11. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Business thesis | LVLT cash engine 성공·결합 실패 |
-| Valuation thesis | arb 성공·rerating 실패 |
-| Catalyst thesis | deal close 성공 |
-| Timing / path | 1~2년 hold 실패 |
-| Security selection | arb 적절·unhedged CTL 부적절 |
-| Thesis score | 5.5/10 |
-| Process score | 7.5/10 |
-| 종합 | **혼합 — 거래종결 성공, post-close $75~90·dividend thesis 실패** |
-
-### 한 문장 교훈
-
-> merger arb와 post-close fundamental Long은 entry·exit·반증조건을 분리한다.
-
----
-
-## 12. Sources / Validation Notes
-
-1. [VIC original idea](https://www.valueinvestorsclub.com/idea/LEVEL_3_COMMUNICATIONS_INC/3863570505) — Value Investors Club / source SQL, 2017-07-29. T0 원문, 작성자, raw 방향, valuation·catalyst 수치의 기준.
-2. [Level 3 2002 Form 10-K/A](https://www.sec.gov/Archives/edgar/data/794323/000104746903013081/a2108070z10-ka.htm) — SEC / Level 3, 2003-04. 2001~02 liquidity, debt repurchase와 junior convert financing 검증.
-3. [Level 3 2004 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000104746905006668/a2153221z10-k.htm) — SEC / Level 3, 2005-03. $1.125bn secured facility 전액상환과 2008 notes 할인매입 검증.
-4. [Level 3 2007 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000104746908002075/a2182924z10-k.htm) — SEC / Level 3, 2008-02. 인수통합, debt/equity financing, 2008 cash consumption 전망 검증.
-5. [Level 3 2011 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000079432312000003/lvlt-123111_10k.htm) — SEC / Level 3, 2012-02. Global Crossing 종결, $958m adjusted EBITDA, $716m interest, 1-for-15 reverse split 검증.
-6. [Global Crossing acquisition announcement](https://www.sec.gov/Archives/edgar/data/794323/000119312511093638/dex991.htm) — SEC / Level 3, 2011-04-11. pro-forma revenue·EBITDA와 synergy 기대 검증.
-7. [Level 3 2014 proxy](https://www.sec.gov/Archives/edgar/data/794323/000104746915003240/a2223988zdef14a.htm) — SEC / Level 3, 2015-04. 2014 sustainable FCF $325m과 2013 대비 $372m 개선 검증.
-8. [Level 3 2015 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000079432316000025/lvlt-123115_10k.htm) — SEC / Level 3, 2016-02. 2015 FCF $626m과 성숙기 cash conversion 검증.
-9. [Level 3 2016 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000079432317000002/lvlt-123116_10k.htm) — SEC / Level 3, 2017-02. 2016 FCF $1.009bn과 merger 전 재무상태 검증.
-10. [CenturyLink / Level 3 merger proxy](https://www.sec.gov/Archives/edgar/data/794323/000119312517040682/d282157ddefm14a.htm) — SEC, 2017-02. $26.50 cash + 1.4286 CTL shares의 계약조건 검증.
-11. [Level 3 merger completion 8-K](https://www.sec.gov/Archives/edgar/data/794323/000119312517329395/d459582d8k.htm) — SEC / Level 3, 2017-11-01. 거래 종결과 실제 consideration 검증.
-12. [CenturyLink 2017 Form 10-K](https://www.sec.gov/Archives/edgar/data/18926/000001892618000012/ctl2017123110k.htm) — SEC / CenturyLink, 2018-02. former LVLT ownership 약 49%와 acquisition accounting 검증.
-13. [CenturyLink FY2018 results and 2019 outlook](https://www.sec.gov/Archives/edgar/data/18926/000001892619000003/ctl4q20188-kexhibit991.htm) — SEC / CenturyLink, 2019-02. 2019 FCF guidance와 dividend reset 검증.
-14. [Lumen Q3 2022 results](https://ir.lumen.com/news/news-details/2022/Lumen-Technologies-reports-third-quarter-2022-results/default.aspx) — Lumen Technologies, 2022-11-02. common dividend elimination과 capital-allocation 전환 검증.
-
-### 데이터 품질
-
-- T0 원문·metadata: **A/B** — source SQL과 공개 VIC URL을 기준으로 했다. 공개 URL이 없는 글도 source DB 본문은 보존돼 있다.
-- 사업·거래·자본구조: **A** — SEC·회사 1차자료를 우선했다.
-- 가격·수익률: **C 또는 미검증** — 원 DB에 performance row가 없어 원문 회고·공시가격만 제한적으로 썼다.
-- raw SQL direction은 **Short**, 실제 research direction은 위 snapshot의 매수·pair 방향이다. raw 값을 덮어쓰지 않았다.
+**검토 필요:** 합병 종결 성공은 실제 무헤지 투자수익률의 성공과 동일하지 않다. 원문의 독립 사업 FCF 배수 계산과 예상가격에도 불일치가 있다.
