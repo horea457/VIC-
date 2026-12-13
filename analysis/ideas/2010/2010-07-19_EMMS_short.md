@@ -1,426 +1,133 @@
-# Emmis Communications (EMMS) — 2010-07-19 VIC Short
+# Emmis Communications (EMMS) — 2010-07-19 공매도 아이디어
 
-> **Idea unit:** 이 게시일의 증권 한 건만 분석한다. 같은 ticker의 다른 VIC 게시물은 별도 파일이다.
-> **Research as-of:** 2026-09-09. 사업·valuation·촉매·증권·가격경로를 분리해 판정한다.
+**판정:** 강한 이벤트 성공·정확한 거래 수익률 미검증. 작성자 pfq783.
 
----
+**아이디어 유형:** 비상장화 거래의 필수 승인조건이 충족되지 않을 것으로 예상한 합병차익거래형 공매도. 우선주와 보통주의 서로 다른 이해관계가 핵심이다.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Emmis Communications / EMMS |
-| VIC 게시일 / 작성자 | 2010-07-19 / pfq783 |
-| Security / 실제 방향 | EMMS Class A common equity / Short |
-| 원 SQL 방향 | Short — raw 값 보존; 본문 research direction은 별도 교정 |
-| 기준 진입가격 | $2.15 |
-| 기대기간 | 2010-09-24 drop-dead까지 약 2개월 |
-| raw horizon audit | DB parser 3년은 note maturity 문구 오인 가능성이 높아 판정 제외 |
-| 최종 판정 | **강한 이벤트 성공·exact trade return 미검증** |
+작성자는 CEO Jeffrey Smulyan과 Alden이 추진한 주당 $2.40의 Emmis 보통주 공개매수가 무산될 가능성이 크다고 판단해 $2.15에 공매도하자고 했다. 우선주 권리를 변경하려면 전체 우선주의 3분의 2가 찬성해야 했지만 이미 약 3분의 1에 달하는 투자자들이 반대를 약속했다. 거래가 무산되면 25~50%의 수익, 종결되면 약 11.6% 손실을 예상했다.
 
-> **결론:** $2.40 take-private는 common tender와 preferred amendment/exchange가 연결돼 있었고 required preferred vote를 얻지 못하면 닫힐 수 없었다. 2010-09-09 회사는 proposed amendments가 requisite vote를 얻지 못했고 exchange와 tender가 종료됐다고 밝혔다. 9월 29일 merger도 공식 종료됐다. $2.15 Short의 핵심 catalyst는 정확히 실현됐지만 break-day 가격과 borrow를 복원하지 않아 exact profit은 만들지 않는다.
+실제 2010년 9월 9일 필요한 우선주 표결을 얻지 못해 공개매수 및 교환제안이 종료됐고 9월 29일 합병계약도 해지됐다.[1] 그러나 단순히 우선주 반대 집단이 끝까지 거부해서 실패한 것은 아니었다. 수정조건이 원칙적으로 합의된 뒤 자금 제공자인 Alden이 지지를 거부했다.[2] 거래 무산이라는 예상은 맞았고 주가도 크게 하락했으나 실제 공매도 청산가격 및 대차료는 확인하지 못했다.
 
----
+## 회사와 당시 상황
 
-## 1. 회사는 정확히 무엇을 하는가
+### 회사 소개
 
-Emmis Communications는 New York·Los Angeles·Indianapolis 등 주요 시장의 radio station, 과거 TV·publishing, digital·emerging technology 자산을 보유했던 지배주주형 소형 미디어 회사다. Station 가치는 주파수 license, 지역 브랜드, audience, 광고관계를 묶은 현금흐름과 전략적 희소성에서 나오지만, minority common은 자산 자체가 아니라 debt·preferred·tax·transaction cost·지배주주의 처분 결정을 모두 지난 뒤의 residual claim이다.
+Emmis는 New York, Los Angeles, Chicago 등 주요 시장과 여러 중소도시의 라디오 방송국을 운영하고 지역 잡지 및 일부 해외 라디오 사업을 보유했다. 2010년 2월 종료 회계연도 순매출 $242.6m 중 라디오 $177.6m, 출판 $65m이었다. 전년보다 각각 21.1%, 21.7% 감소했다.[3] 광고 단가가 하락할 때 이미 고정된 방송시간 및 제작비 때문에 영업이익이 크게 감소하는 사업이었다.
 
-경제 엔진은 `station-level BCF + publishing/events/other - corporate overhead - cash interest - capex - tax`이고, asset play의 common value는 `매각가능가치 × 실현확률 × 세후·시간할인 - debt - preferred/legal claims`다. 자산을 제값에 팔아도 새 인수에 재투자하거나 현금화가 수년 늦으면 nominal NAV와 주주 IRR은 크게 달라진다.
+CEO Smulyan은 원문 기준 약 14%의 보통주를 소유하고 복수의결권 주식을 통해 의결권의 60% 이상을 보유했다. 방송국의 매각가치가 높아도 보통주 투자자는 부채와 우선주의 지급 권리를 차감한 잔여 가치만 취득한다.
 
-### 가치사슬과 common equity 청구권
+### 당시 상황
 
-광고주가 지불하는 gross revenue가 곧 주주현금은 아니다. Audience와 advertiser demand에서 station·platform 운영비, talent·sales 비용, corporate overhead, cash interest, capex, tax가 차례로 빠진다. Asset sale 아이디어는 여기에 preferred·transaction cost·control decision까지 통과해야 한다. 이 보고서는 매출 증가, EBITDA 증가, common value 증가를 같은 사건으로 취급하지 않는다.
+2010년 5월 말 현금 $6.7m, 신용약정 차입금 $346.3m이었다. 7월 6일 회전신용한도의 가용액은 $8.4m이었다. 6.25% 누적 전환우선주 2,809,170주의 청산우선액은 주당 $50, 총 약 $140.5m이며 5월 말 미지급 배당은 $13.7m이었다.[4] 원문은 6월 15일까지의 누적 미지급 배당을 $15.4m으로 설명했으므로 기준일을 구분한다.
 
-### 매 분기 볼 핵심 KPI
+원문에 따르면 최근 12개월 EBITDA는 약 $25m으로 2007년의 약 $70m보다 크게 줄었다. 광고 단가는 2007년의 65% 수준이었고 변동비 비중은 약 20%에 불과했다. 회사의 FY2011 EBITDA 예산은 약 $40m이었다. 미래 정상 이익은 불확실했다.
 
-station BCF, corporate overhead, cash interest, 순부채·preferred 청구액, covenant, 자산별 after-tax sale value, 매각대금 사용처, 완전희석 주식수, 지배주주와 minority holder의 경제적 일치
+4월 26일 비구속 의향서, 5월 24일 Alden 자금지원약정, 5월 25일 합병계약이 체결됐으며 6월 2일 주당 $2.40의 공개매수가 시작됐다.[4]
 
----
+## 투자 아이디어
 
-## 2. 당시 상황과 시장이 가격에 넣은 것
+### 어떤 유형의 아이디어인가
 
-Capital structure는 약 $345m secured credit와 $141m preferred liquidation preference(2.81m주×$50)로 복잡했다. JS Acquisition은 common을 $2.40에 tender하는 동시에 6.25% cumulative preferred를 12% PIK subordinated notes로 교환하고 preferred terms를 고치려 했다. 원문은 반대 bloc 때문에 약 2/3 consent가 어렵고, $2.15에서 close 손실은 약 11.6%인 반면 break gain은 25~50%라고 봤다.
+정해진 인수가격에 거래가 완료될 확률과 무산될 경우 가격을 비교하는 특수상황 투자다. 일반적인 기업 분석에서 미래 광고 및 현금흐름을 여러 해 예측하는 것과 달리 이번 공매도는 특정 계약의 필수 조건이 정해진 시점까지 충족될지 판단했다.
 
-### Reverse expectations
+거래가 성사되면 공매도 투자자는 약정 대가 $2.40을 기준으로 손실을 입고, 거래가 무산되면 시장이 인수 기대를 제거하면서 주가가 하락해 수익을 얻을 수 있었다. 단, $2.40이 법적으로 보장된 공매도 손실의 상한은 아니다. 더 높은 인수 제안이나 대차 회수, 주가 상승 위험이 있었다.
 
-시장 spread는 closing probability를 높게 봤다. 그러나 payoff는 운영가치보다 계약 dependency에 달렸다. 조건변경 없이 2/3 vote를 얻을 확률, blocker가 이탈할 확률, buyer가 terms를 sweeten할 확률을 합쳐도 market implied close probability보다 낮다면 Short가 성립한다. 핵심은 opinion이 아니라 cap-table math였다.
+### 왜 기회로 봤나
 
----
+우선주는 Smulyan이 참여한 비상장화가 이루어질 경우 주당 청산우선액 $50과 누적 배당을 받고 상환을 요청할 수 있었다. 인수자들은 그 부담을 감당하기보다 우선주 한 주당 액면 $30인 2017년 만기 12% PIK 후순위채로 교환하려 했다. PIK는 이자를 현금 대신 추가 채무로 지급하는 방식이다. 교환에 참여하지 않은 우선주에는 합병 시 $5.856 현금을 지급하는 안이었다.[4]
 
-## 3. 원문 투자논지 지도
+Alden은 우선주의 약 41%를 보유하고 찬성하기로 했지만 새로운 회사의 우선주와 지분에도 참여하는 구조여서 다른 우선주 투자자와 이해가 달랐다. 7월 9일 Scepter Holdings 등을 포함한 투자자들이 약 97만 주, 전체 우선주의 약 34%를 보유하고 반대하기로 약속한 공시가 원문의 핵심 근거였다. 의결권 기준일 이후 취득한 주식을 제외하면 반대 지분은 약 31%였으므로 이것만으로 법적 저지선 3분의 1을 확정할 수는 없었다. 작성자는 추가 반대 가능성을 고려해 승인이 매우 어렵다고 판단했다.
 
-### C1. preferred 2/3 consent가 필수다 — 성공
+### 돈을 벌 논리
 
-**원문 주장**
+필수 우선주 권리 변경을 승인받지 못하면 교환제안과 보통주 공개매수 모두를 종결할 수 없다. 이후 주가에는 인수 프리미엄이 사라지고 광고 경기 및 높은 부채를 반영한 독립 기업 가치가 적용될 수 있었다.
 
-common tender는 preferred amendment 통과에 종속된다.
+우선주 보유자에게 지급할 대가를 개선하면 승인 가능성은 높아지지만 인수자에게 더 많은 비용이 발생한다. 따라서 우선주 투자자의 반대와 자금 제공자의 경제성이 함께 거래를 제약했다. 작성자는 경쟁 라디오 회사의 주가가 인수 발표 이후 약 45~84% 하락했고 Russell 2000도 18% 하락했다고 설명했다. 해당 비교 수익률은 독립적으로 확인하지 못했다.
 
-**경제적 메커니즘**
+### 작성자의 계산
 
-연결조건 하나의 실패가 전체 transaction을 막는다.
+$2.15에 공매도하고 $2.40에 청산하면 (2.15-2.40)/2.15로 약 -11.6%다. 25%의 이익을 얻는 청산가는 약 $1.6125, 50%의 이익은 약 $1.075다. 대차료와 거래비용을 제외한 단순 계산이다.
 
-**T0 근거**
+작성자는 무산 시 25% 또는 50%의 이익과 종결 시 11.6%의 손실을 비교하면 시장이 각각 약 68%, 81%의 거래 성사 확률을 반영한 것으로 봤다. 자신의 성사 확률 추정은 25% 미만이었다. 예를 들어 무산 확률 75%, 무산 수익 25%라면 단순 확률가중 수익은 0.75×25%-0.25×11.6%=15.85%다. 확률과 청산가격은 추정일 뿐이며 실제 수익을 보장하지 않는다.
 
-offer·merger 조건과 preferred cap table.
+### 촉매
 
-**숨은 가정**
+8월 3일 우선주 특별총회 및 합병계약상 9월 24일의 종료 가능일이었다. 작성자는 약 2개월 안에 결론이 날 것으로 봤다. 원 SQL의 3년이라는 기간은 원문의 채무 만기 관련 문구를 잘못 해석했을 가능성이 있어 사용하지 않는다.
 
-waiver 없이 requisite vote가 유지된다.
+### 작성자가 인정한 위험
 
-**사전 반증조건**
+인수 측이 우선주 교환조건을 개선해 반대 투자자의 동의를 얻을 수 있었다. 방송사업의 정상 EBITDA와 거래 무산 이후 정확한 주가도 예측하기 어렵다고 인정했다. 당시 대차가 가능했다고 설명했지만 전체 기간의 실제 비용 및 강제회수 위험은 확인되지 않았다.
 
-buyer가 condition을 포기하거나 threshold를 확보하면 반증.
+### 글이 전제한 것
 
-**실제 결과**
+우선주 변경 승인이 보통주 거래와 실제로 연결돼 있어야 했다. 반대 투자자가 경제적 권리를 포기하지 않거나 그들에게 유리한 수정조건을 자금 제공자가 받아들이지 않아야 했다. 거래 무산 후 주가가 충분히 하락하고 공매도 포지션을 유지할 수 있어야 했다.
 
-requisite vote 미달로 amendment·exchange·tender 종료.
+## 투자 성과
 
-**정량 gap**
+기존 데이터베이스에는 정확한 기간별 수익률이 없다. 원문의 $2.15 기준 8월 30일 종가 $1.70에서 청산했다면 약 +20.9%, 9월 8일 가격 약 $1.64에서는 +23.7%의 가격상 공매도 수익이었다. 거래 종료 이후 2010년 9~11월 분기 저가는 $0.50이었다. 이 가격에서 청산한다면 약 +76.7%이나 실제 저점 날짜 및 거래 가능성은 알 수 없다.[5][6] 11월 5일 30거래일 연속 $1 미만 통보도 있어 25~50% 목표의 가격 범위에 도달했을 가능성을 지지한다.[7] 정확한 무산일 종가와 매도·매수 체결가격, 배당 및 대차료가 없으므로 실현수익률은 확정하지 않는다.
 
-직접 적중.
+## 실제로 벌어진 일
 
-**분석 오류 또는 제한**
+2010년 7월 19일 거래 관련 가처분 심리가 열렸다. 이미 여러 건의 집단소송이 제기돼 있었다. 7월 20일 참고 주가는 $2.09였다.[4][8] 우선주 반대 집단은 이후 보도에서 약 38%까지 확대된 것으로 기록됐다.
 
-중대한 오류 없음.
+특별총회 및 공개매수 만료시점은 여러 차례 연장됐다. 8월 말 반대 우선주 투자자들과 수정 경제조건에 원칙적 합의가 이뤄졌으나 자금 제공자인 Alden이 이를 지지하지 않았다. 8월 30일 회사는 이러한 상황을 공시했고 주가는 $2.02에서 $1.70으로 약 15.8% 하락했다.[2][6] 원문의 $2.15 대비로는 약 20.9% 낮은 가격이다.
 
-**재사용 교훈**
+9월 9일 우선주 정관 변경안은 필수 찬성을 확보하지 못했다. 이후 공시된 찬성 1,309,105주 및 반대 1,033,394주를 확인할 수 있다. 교환제안과 공개매수가 종료됐다.[1][9] 9월 27일 Alden은 증권매입약정을 해지했고 29일 합병계약의 해지통지가 이루어졌다.[10] 원래 9월 24일을 조금 넘겼으나 거래의 실질적인 무산은 그보다 앞섰다.
 
-모든 closing condition의 dependency graph를 만든다.
+회사의 영업은 거래 실패와 달리 일부 개선됐다. 2010년 5월 분기 매출 $60.3m, 영업이익 $3.8m, 순손실 $0.7m에서 8월 분기 매출 $66.8m, 영업이익 $8.4m, 순이익 $1.3m으로 바뀌었다. FY2011 연간 매출 $251.3m은 전년 $242.6m보다 증가했지만 순손실 $11.5m을 기록했다. 2011년 2월 말 차입금 $331m, 우선주 미지급 배당 $21m이었다.[9][11] 인수 무산 이후에도 재무부담이 컸다는 점이 주가 하락 방향과 일치한다. 다만 영업 개선의 부재가 거래 실패의 직접적인 원인은 아니었다.
 
-### C2. 반대 bloc이 거래를 막는다 — 성공
+## 왜 성공 또는 실패했나
 
-**원문 주장**
+**우선주 3분의 2 승인조건 논지: 맞음.** 필요한 승인을 얻지 못하자 거래가 종료됐다.
 
-경제적으로 불리한 exchange에 preferred holders가 반대한다.
+**반대 집단의 저지 논지: 맞음이라는 기존 판정 유지.** 다만 수정조건 합의와 Alden의 이탈이 실제 무산 경로에서 중요했다.
 
-**경제적 메커니즘**
+**종결 시 약 11.6% 손실 논지: 맞음.** 계약 대가 기준 계산이며 실제 해당 거래는 종결되지 않았다.
 
-$50 liquidation·arrears를 낮은 조건의 PIK notes로 바꾸는 손실이 vote를 막는다.
+**무산 시 25~50% 수익 논지: 미검증.** 이후 해당 가격 범위를 충족하거나 넘어섰을 가능성이 높으나 실제 청산가 및 대차료는 미확인이다.
 
-**T0 근거**
+**9월 중 촉매 발생 논지: 맞음.** 약 두 달 안에 거래가 무산됐다. 공식 해지는 9월 29일이었다.
 
-preferred economics와 ownership.
+**영업사업은 보조 요인이라는 논지: 맞음.** 계약 및 투자자 이해관계가 핵심 사건을 결정했다.
 
-**숨은 가정**
+## 성공·실패 요인 분류
 
-blocker가 충분히 결집한다.
+보통주 거래만 보지 않고 우선주 정관의 법적 권리와 투자자별 이해관계, 필요한 표결 수 및 일정까지 분석한 점이 강점이었다. 다만 수정 거래의 가능성과 자금 제공자의 이탈을 함께 검토해야 한다. 기존 논지 점수 9.0/10과 분석 과정 9.0/10을 유지한다.
 
-**사전 반증조건**
+## 다음에 비슷한 아이디어를 본다면
 
-lock-up 이탈·sweetener로 2/3 확보 시 반증.
+공개매수 조건을 각 증권의 정관, 의결권 기준일 및 실제 의결권 수에 연결한다. 수정조건이 합의될 경우 자금 제공자의 수익률도 분석한다. 인수 성사·무산·조건 변경의 세 가지 가격과 예상 대차료를 계산한다. 사건 적중과 실현 공매도 수익률을 구분한다.
 
-**실제 결과**
+## 비슷한 사례
 
-vote가 실제 통과하지 못했다.
+기존 분석에 적힌 사례 없음.
 
-**정량 gap**
+## 근거 자료
 
-blocking thesis 확인.
+[1] https://www.sec.gov/Archives/edgar/data/0000783005/000095012310084962/y03881dexv99waw1wxxvii.htm
 
-**분석 오류 또는 제한**
+[2] https://www.sec.gov/Archives/edgar/data/0000783005/000095012310082312/y03883bsc14d9za.htm
 
-exact holder votes는 별도 미복원.
+[3] https://www.sec.gov/Archives/edgar/data/783005/000095012310045834/c00173e10vk.htm
 
-**재사용 교훈**
+[4] https://www.sec.gov/Archives/edgar/data/783005/000095012310065619/c03442e10vq.htm
 
-blocker는 법적 권리와 경제적 유인을 함께 본다.
+[5] https://www.sec.gov/Archives/edgar/data/783005/000119312512223521/d335769d10k.htm
 
-### C3. close downside는 약 11.6%다 — 성공
+[6] https://rbr.com/?p=115549
 
-**원문 주장**
+[7] https://www.sec.gov/Archives/edgar/data/0000783005/000095012310101779/c07953exv99w1.htm
 
-$2.15 Short가 $2.40 close 시 제한손실이다.
+[8] https://www.ibj.com/articles/21190-judge-hears-arguments-challenging-emmis-sale ; https://www.ibj.com/articles/22157-smulyan-delays-emmis-buyout-vote-again
 
-**경제적 메커니즘**
+[9] https://www.sec.gov/Archives/edgar/data/0000783005/000095012310093325/c06873e10vq.htm
 
-fixed deal price가 adverse payoff를 cap한다.
+[10] https://www.sec.gov/Archives/edgar/data/783005/000095014210001475/form8k_092710.htm
 
-**T0 근거**
+[11] https://www.sec.gov/Archives/edgar/data/783005/000095012311047715/c16797e10vk.htm
 
-명시 offer price.
+**자료 한계:** 인계 원문·기존 분석·리서치 메모를 이용했다. 외부 공시는 독립 재열람하지 않았다. 대차 및 실제 청산가는 미확인이다.
 
-**숨은 가정**
-
-price increase·borrow squeeze가 없다.
-
-**사전 반증조건**
-
-deal sweetening 또는 borrow cost 급등이면 cap 무효.
-
-**실제 결과**
-
-deal이 종료돼 close loss는 발생하지 않았다.
-
-**정량 gap**
-
-구조적 downside 미발생.
-
-**분석 오류 또는 제한**
-
-borrow와 sweetener tail은 남음.
-
-**재사용 교훈**
-
-deal cap은 financing·borrow tail을 포함한다.
-
-### C4. break upside는 25~50%다 — 미검증
-
-**원문 주장**
-
-거래 무산 시 pre-deal value로 하락한다.
-
-**경제적 메커니즘**
-
-deal premium 제거와 weak capital structure가 가격을 낮춘다.
-
-**T0 근거**
-
-원문 downside appraisal.
-
-**숨은 가정**
-
-standalone value와 market liquidity가 유지된다.
-
-**사전 반증조건**
-
-break 후 가격이 $1.61 위에 머물면 low case 미달.
-
-**실제 결과**
-
-break-day price를 복원하지 못했다.
-
-**정량 gap**
-
-event 방향만 확인.
-
-**분석 오류 또는 제한**
-
-expected와 actual return 혼동 금지.
-
-**재사용 교훈**
-
-break price는 별도 시장데이터로 검증한다.
-
-### C5. 9월 drop-dead가 빠른 촉매다 — 성공
-
-**원문 주장**
-
-vote failure 뒤 거래가 9월 말 종료된다.
-
-**경제적 메커니즘**
-
-짧은 calendar가 carry를 제한한다.
-
-**T0 근거**
-
-8월 meeting·9월 24일 date.
-
-**숨은 가정**
-
-연장·소송이 없다.
-
-**사전 반증조건**
-
-deal 연장 시 IRR 하락.
-
-**실제 결과**
-
-9월 29일 merger termination.
-
-**정량 gap**
-
-약 10주 내 실현.
-
-**분석 오류 또는 제한**
-
-며칠의 procedural lag만 존재.
-
-**재사용 교훈**
-
-event IRR은 legal milestones로 계산한다.
-
-### C6. 운영사업 전망은 secondary다 — 성공
-
-**원문 주장**
-
-Short 성공은 radio EBITDA가 아니라 closing failure에 달렸다.
-
-**경제적 메커니즘**
-
-contractual binary가 market beta를 압도한다.
-
-**T0 근거**
-
-구조화된 tender/exchange.
-
-**숨은 가정**
-
-event window 안에 business shock가 payoff를 바꾸지 않는다.
-
-**사전 반증조건**
-
-재무개선으로 standalone price가 급등하면 반증.
-
-**실제 결과**
-
-거래조건 실패가 결과를 결정했다.
-
-**정량 gap**
-
-driver attribution 적중.
-
-**분석 오류 또는 제한**
-
-중대한 오류 없음.
-
-**재사용 교훈**
-
-event trade는 핵심 risk factor만 남긴다.
-
----
-
-## 4. 당시 Valuation과 Payoff Structure
-
-Close loss는 ($2.40-$2.15)/$2.15 ≈ 11.6%다. Break gain 25~50%라면 break price는 약 $1.61~$1.08에 해당한다. Borrow와 시간가치를 빼기 전 기대값은 `P(break)×break gain - P(close)×11.6%`다. 25% gain 기준 손익분기 break probability는 약 31.7%, 50% 기준 약 18.8%다. 계약상 blocker가 이 확률보다 강하면 비대칭이다.
-
-### 시나리오 분석
-
-| 시나리오 | 핵심 가정 | 기대 payoff | 실제 대조 |
-|---|---|---|---|
-| Bear for Short | 2/3 consent·terms sweetening | 약 -11.6% before carry | 발생하지 않음 |
-| Base | vote fail·tender 종료 | +25% 가정 | event 실현·가격 미복원 |
-| Bull for Short | 급한 deal break | +50% 가정 | 가격 미복원 |
-
-### 핵심 수치
-
-| 지표 | T0 | 기대 | 실제 | 판정 |
-|---|---|---|---|---|
-| Short entry | $2.15 | break downside | exact cover 미복원 | event 성공 |
-| Deal price | $2.40 | close loss | 약 11.6% | 정의됨 |
-| Preferred threshold | 약 66.7% | 미달 | requisite vote 미달 | 성공 |
-| Break-even probability | 31.7% / 18.8% | 25% / 50% gain case | deal break | 비대칭 |
-| Drop-dead | 2010-09-24 | 빠른 종료 | 9월 29일 종료 | 성공 |
-
-### 촉매와 시간
-
-원문 기대기간은 **2010-09-24 drop-dead까지 약 2개월**다. 판정에서는 이 기간을 고정한다. 그 뒤의 corporate event는 장기 사업가설 검증에는 쓰되 원 horizon 수익률을 대체하지 않는다.
-
----
-
-## 5. 실제로 무슨 일이 일어났는가 — 사후 타임라인
-
-| 날짜 | 사건 | 논지에 미친 의미 |
-|---|---|---|
-| 2010-05-25 | Going-private agreement | $2.40 tender |
-| 2010-07-19 | VIC Short | $2.15 |
-| 2010-08 | preferred vote process | 핵심 condition |
-| 2010-09-09 | vote 미달 | offer 종료 |
-| 2010-09-24 | drop-dead | termination right |
-| 2010-09-29 | merger 종료 | thesis 실현 |
-
-### 실제 사업·자본구조 추이
-
-2010-09-09 proposed preferred amendments가 required vote를 얻지 못했고, 그 조건에 묶인 exchange offer와 common tender도 종료됐다. 9월 24일 drop-dead date가 지났고 9월 29일 JS Parent가 merger agreement를 종료했다. Holders는 기존 Emmis shareholders로 남았다. 운영사업의 장기 결과와 무관하게 원 이벤트 thesis는 이 시점에 판정 가능했다.
-
----
-
-## 6. 실제 투자결과 — 가격 경로와 실현 가능성
-
-$2.15 entry와 $2.40 close cap은 복원됐지만 종료 직후 주가·borrow fee·실제 cover date는 없다. 따라서 원문이 말한 25~50% gain을 actual return으로 쓰지 않는다. 확정 가능한 것은 close condition 실패와 merger termination이다.
-
-가격 데이터는 배당·세금·거래비용을 포함한 total return과 분리한다. 원 DB에 event-date series가 없으면 수익률·MFE·MAE를 추정해 채우지 않는다. Short는 borrow와 cover rule, event trade는 계약상 payout과 duration이 있어야 exact IRR을 계산한다.
-
----
-
-## 7. Claim별 사후 판정
-
-| Claim | 내용 | Weight | 판정 | 핵심 gap |
-|---|---|---:|---|---|
-| C1 | preferred 2/3 consent가 필수다 | 20% | 성공 | 직접 적중. |
-| C2 | 반대 bloc이 거래를 막는다 | 18% | 성공 | blocking thesis 확인. |
-| C3 | close downside는 약 11.6%다 | 18% | 성공 | 구조적 downside 미발생. |
-| C4 | break upside는 25~50%다 | 16% | 미검증 | event 방향만 확인. |
-| C5 | 9월 drop-dead가 빠른 촉매다 | 16% | 성공 | 약 10주 내 실현. |
-| C6 | 운영사업 전망은 secondary다 | 12% | 성공 | driver attribution 적중. |
-
----
-
-## 8. 무엇이 실제 수익 또는 손실을 만들었는가
-
-수익기회는 radio 가치평가가 아니라 common tender가 preferred vote에 종속된 계약구조에서 나왔다. 제한된 close loss와 더 큰 break payoff, 두 달 남짓한 event calendar가 결합된 점이 좋았다.
-
-### Counterfactual
-
-Buyer가 preferred에 얼마를 더 제공하면 blocker가 2/3 threshold를 넘기고 Short 기대값이 음수가 되는가?
-
----
-
-## 9. 분석 오류 유형과 최초 경고
-
-성과판정에서 25~50% 기대 gain을 actual gain으로 바꾸면 안 된다. 3년 raw horizon도 event calendar와 모순되므로 제외했다.
-
-### 최초로 관찰 가능했던 경고신호
-
-반증은 preferred holders의 2/3 지지 또는 terms sweetening이다. 실제로는 2010-09-09 vote failure가 catalyst를 확정했다.
-
----
-
-## 10. 재사용 가능한 교훈과 다음 분석 체크리스트
-
-### Lesson 1
-
-Merger-break Short는 valuation opinion보다 closing threshold와 blocking stake를 먼저 본다.
-
-### Lesson 2
-
-close loss·break gain·확률 손익분기점을 같은 표에 둔다.
-
-### Lesson 3
-
-원문 horizon parser보다 계약상 drop-dead date를 우선한다.
-
-### 지금 같은 아이디어를 다시 본다면
-
-- 필요 vote threshold
-- blocker ownership
-- 조건간 dependency
-- sweetener capacity
-- close loss
-- break price
-- borrow·drop-dead date
-
----
-
-## 11. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Business thesis | 해당 없음 |
-| Valuation thesis | 비대칭 성공 |
-| Catalyst thesis | 강한 성공 |
-| Timing / path | event 적중 |
-| Security selection | common Short 적절 |
-| Thesis score | 9.0/10 |
-| Process score | 9.0/10 |
-| 종합 | **강한 이벤트 성공·exact trade return 미검증** |
-
-### 한 문장 교훈
-
-> Merger-break Short는 valuation opinion보다 closing threshold와 blocking stake를 먼저 본다.
-
----
-
-## 12. Sources / Validation Notes
-
-1. VIC original text retained in source SQL — Value Investors Club / source SQL, 2010-07-19. 공개 URL이 저장되지 않은 원문 description·catalyst 복원.
-2. [Emmis 2011 Form 10-K](https://www.sec.gov/Archives/edgar/data/783005/000095012311047715/c16797e10vk.htm) — SEC / Emmis, 2011-05-10. $2.40 tender, preferred amendment 실패, 거래 종료 검증.
-3. [Emmis merger termination Form 8-K](https://www.sec.gov/Archives/edgar/data/783005/000095014210001475/form8k_092710.htm) — SEC / Emmis, 2010-09-29. 9월 24일 drop-dead 이후 merger termination 검증.
-4. [Emmis 2016 Form 10-K](https://www.sec.gov/Archives/edgar/data/783005/000078300516000072/emms10k-2016.htm) — SEC / Emmis, 2016-05. preferred litigation의 2015 affirmation·settlement 검증.
-
-### 데이터 품질
-
-- 원문 방향·작성자·기간·excerpt: **A/B** — 원 source DB와 공개 VIC URL을 대조했다. 공개 URL이 없는 3건은 저장된 SQL 원문을 사용했다.
-- 사업·거래·법원·자본구조: **A** — SEC와 회사 1차자료를 우선했다.
-- 가격경로: **C 또는 미검증** — 원 DB에 있는 TSQ 단기 ratio와 원문에 명시된 가격만 사용했다. 그 밖의 exact total return·MFE·MAE는 만들지 않았다.
-- 원 SQL `is_short=true`는 모든 아이디어에서 감사추적용으로 보존했다. 실제 Long/Short와 multi-leg hedge는 research layer에서 별도로 기록했다.
+**검토 필요:** 기존 성공 판정을 유지하되 최종 거래 실패를 반대 집단의 단순한 거부로 설명하지 않는다. 수정조건을 자금 제공자가 수용하지 않았다는 사실을 포함한다.
