@@ -1,438 +1,139 @@
-# Sirius Satellite Radio (SIRI) — 2006-12-31 VIC Short
+# Sirius Satellite Radio (SIRI) — 2006-12-31 공매도 아이디어
 
-> **Idea unit:** 이 게시일의 증권 한 건만 분석한다. 같은 ticker의 다른 게시물은 별도 canonical 파일이다.
-> **Research as-of:** 2026-09-09. 사업·valuation·촉매·증권·가격경로를 분리하고 사후정보는 판정에만 사용한다.
+**판정:** 혼합/실패. 재무위험 적중, 정확한 공매도 수익 미검증 및 합병으로 예상 경로 변경. 작성자 bode314.
 
----
+**아이디어 유형:** 성장 둔화와 높은 현금소진에 비해 과도한 기업가치가 부여된 플랫폼 공매도. 가입자 전망 하향 및 신규 자금조달이 촉매였다.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Sirius Satellite Radio / SIRI |
-| VIC 게시일 / 작성자 | 2006-12-31 / bode314 |
-| 분석 증권 / 실제 방향 | SIRI common equity / Short |
-| 원 SQL 방향 | Short — raw 값 보존, research direction은 별도 교정 |
-| 기준 진입가격 | 원문 공개 URL·정확한 가격 미복원 |
-| 기대기간 | 2007년 guidance·financing |
-| raw horizon audit | 촉매는 2007년 |
-| 최종 판정 | **혼합/실패 — 재무위험 적중, short payoff 미검증·merger가 경로 변경** |
+작성자는 위성라디오 Sirius의 가입자 순증 속도가 둔화되고 콘텐츠 및 자동차 제조사 지급비용 때문에 예상한 고정비 효과가 나타나지 않는다고 판단했다. 기업가치 약 $6bn에 가입자 약 600만 명은 가입자당 $1,000에 해당했다. 가입자가 1,000만 명으로 늘어도 충분한 이익을 창출하기 어렵고 2007년 말 다시 자금을 조달해야 할 것이라고 봤다.
 
-> **결론:** 가입자 guidance 하향, 월 churn 1.4~1.8%, 연 $600m+ operating loss와 $6bn EV의 긴장을 지적한 것은 타당했다. 그러나 2007 subscriber revenue는 49% 성장했고 2007-02 XM 합병 발표가 standalone insolvency path를 바꿨다. 2009 Liberty rescue는 funding risk를 확인했지만 exact short return은 없어 승리로 소급하지 않는다.
+2007년에는 실제 가입자 832만 명 및 매출 $922m을 기록하며 성장했다. 2월 XM과 합병을 발표하면서 독립적인 Sirius의 사업 경로가 바뀌었다. 2008년 금융위기 이후 주가는 큰 폭으로 하락했고 2009년 Liberty의 구제금융이 필요했다. 자금 위험의 방향은 맞았지만 2007년 촉매와 정확한 공매도 실현수익률은 미확인이다.
 
----
+## 회사와 당시 상황
 
-## 1. 회사는 정확히 무엇을 하는가
+### 회사 소개
 
-Sirius XM은 북미 위성라디오 구독, 차량 내 trial·conversion, 광고, streaming·Pandora를 운영한다. OEM이 신차에 수신기를 탑재하고 Sirius XM이 trial 사용자를 self-pay 구독자로 전환한다. 위성·콘텐츠 비용의 상당 부분이 고정이라 가입자와 ARPU 성장은 높은 incremental margin을 만들지만, churn·royalty·OEM subsidy·위성 capex·부채와 자사주매입이 주당 FCF를 크게 바꾼다.
+Sirius는 자동차와 기타 수신기를 통해 위성라디오의 음악·스포츠·토크 방송을 제공하고 월 구독료를 받는 사업자였다. 신차에 수신기를 설치해 체험 사용자를 확보하고 유료 가입자로 전환하는 것이 성장의 중요한 경로였다. 위성망과 콘텐츠는 큰 초기 비용을 요구하며 가입자 증가 이후 고정비를 분산할 수 있어야 수익이 발생한다.
 
-현금엔진은 `self-pay subscribers × ARPU + advertising - revenue share·royalty - content/customer service - satellite capex - cash tax - interest`다. 고정비 leverage와 churn이 반대 방향으로 작동한다.
+구독료에서 자동차 제조사와의 수익배분, 콘텐츠와 로열티, 고객관리 및 가입자 확보 비용을 차감한다. 위성 교체투자와 이자도 보통주 현금흐름을 줄인다. 당시 경쟁사는 XM이었다.
 
-### 가치사슬과 security payoff
+### 당시 상황
 
-청취자·차량 OEM·광고주 또는 가입자가 만든 gross economics가 station/platform 비용, royalty·content, corporate cost, cash interest, capex, tax를 통과한 뒤 common에 귀속된다. 채권 아이디어는 여기에 담보·seniority·exchange consideration·recovery를 적용한다. 매출 성장, enterprise value 증가, 해당 security 수익을 같은 사건으로 취급하지 않는다.
+2006년 12월 4일 회사는 연말 가입자 전망을 630만 명에서 590만~610만 명으로 낮췄다. 추수감사절 이후 소매 판매 부진이 원인이었다.[1] 작성자는 Howard Stern의 영입으로 이례적으로 가입자가 증가한 2005년 4분기의 높은 비교기준 때문에 2006년 말 순증 인원이 전년보다 줄 것으로 예상했다.
 
-### 매 분기 볼 핵심 KPI
+원문의 2006년 3분기 매출 $167.1m, 매출총이익 $102.3m, 운영비 $204.1m 및 영업손실 $101.8m은 주식보상비 $43.4m을 제외한 계산이었다. 콘텐츠와 추가 위성, 본사비용 및 제조사 수익배분이 예상보다 커 이익 전환이 늦어지고 있다고 봤다. 원문은 현금흐름 손익분기 시점이 2005년 말에서 2006년 말, 다시 2007년 말로 연기됐다고 설명했다.
 
-self-pay net adds, trial conversion, churn, ARPU, SAC·OEM subsidy, royalty rate, adjusted EBITDA margin, satellite capex, FCF, leverage·buyback price
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 2. 당시 상황과 시장이 가격에 넣은 것
+높은 가입자 성장을 전제로 한 기업가치가 실제 고객 경제성과 현금소진을 감안하면 과도하다고 보는 공매도다. 순증 가입자 수가 감소하고 예상한 손익분기 달성이 늦어지면 이익 전망과 평가 배수가 함께 낮아질 수 있었다.
 
-Sirius는 2006 subscriber guidance를 6.3m에서 5.9~6.1m으로 낮췄고 net adds가 둔화됐다. Q3 revenue $167.1m, gross profit $102.3m, operating expense $204.1m, EBIT -$101.8m이었다. 원문은 EV 약 $6bn·subscriber당 약 $1,000, 10m subs에서도 $670/sub를 문제 삼았다.
+공매도의 수익은 기업의 손실 자체가 아니라 주식 가격 하락에서 발생한다. 예상보다 좋은 성장이나 경쟁사 합병으로 미래 이익이 개선되면 기존 손실에도 주가가 오를 수 있다.
 
-### Reverse expectations
+### 왜 기회로 봤나
 
-시장은 현재 손실이 아니라 높은 fixed-cost platform의 미래 scale과 XM 결합 가능성을 살 수 있었다. Short가 성공하려면 2007 CFFO break-even 실패와 추가 financing이 dilution 또는 distress로 직결되고, merger/strategic capital이 그 tail을 막지 않아야 했다.
+기존 가입자가 증가할수록 일정한 이탈률 아래에서도 매월 해지하는 고객의 절대수가 증가한다. 원문은 XM의 월 이탈률 1.4~1.8%를 예로 들었다. XM이 이미 겪은 순증 가입자 둔화가 Sirius에도 발생한다고 판단했다. 이후 Sirius의 2007년 월 이탈률 가이던스는 2.2~2.4%였다.[2] 두 수치는 회사와 시점이 달라 동일한 지표로 비교하지 않는다.
 
----
+원문에 따르면 Sirius의 순증 가입자는 2006년 1분기 76.1만 명, 2분기 60만 명, 3분기 44.1만 명이었다. 4분기 약 97.3만 명을 예상했는데 전년보다 15% 감소하는 값이었다. 신규 가입자 수가 계속 빠르게 늘 것이라는 기대를 시장이 조정할 가능성이 있었다.
 
-## 3. 원문 투자논지 지도
+### 돈을 벌 논리
 
-### C1. subscriber growth는 둔화 — 실패
+차량 내 iPod 연결 및 인터넷 오디오가 확대되면 소비자가 추가 월 요금을 내고 위성라디오를 사용할 유인이 약해질 수 있었다. 무료 인터넷 라디오 및 저렴한 온라인 음악 서비스가 대체재로 성장할 수 있었다. Sirius는 독점적인 콘텐츠로 차별화하려 했지만 이를 확보하기 위해 상당한 비용을 지급해야 했다.
 
-**원문 주장**
+작성자는 Howard Stern이 약 150만 명의 추가 가입자를 확보했다고 추정했다. 월 $11을 받으면 연간 약 $198m의 추가 매출이지만 계약은 5년 $500m이었다. 가입자 확보비용과 이탈까지 고려하면 실제 이익은 매출 증가보다 훨씬 작을 수 있었다. 주식으로 보상을 지급해도 기존 주주는 희석을 부담한다.
 
-guidance 6.3m→5.9~6.1m과 net adds 둔화가 수요약화를 보인다.
+### 작성자의 계산
 
-**경제적 메커니즘**
+시가총액 $5bn 및 부채 $1bn을 합한 기업가치 $6bn을 가입자 600만 명으로 나누면 가입자당 $1,000이다. 원문은 가입자 1,000만 명에서도 $670의 기업가치가 적용된다고 설명했다. 단순히 $6bn을 1,000만 명으로 나누면 $600이므로 두 계산 사이에 추가 부채 등 다른 가정이 있는지는 확인하지 못했다.
 
-가입자 부족이 fixed cost absorption을 늦춘다.
+가입자당 기업가치 $670에 10배 EBITDA(이자·세금·감가상각 차감 전 이익)를 적용하면 연간 가입자당 이익 $67, 월 약 $5.58이 필요하다. 원문은 당시 비용 구조에서 가입자가 약 1,200만 명이 되어야 흑자전환할 수 있으며 그 시점은 2010년 이후일 것으로 봤다.
 
-**T0 근거**
+정확한 목표주가 및 진입가격은 복원하지 못했다. 2006년 약 45% 하락한 뒤에도 공매도의 손익비가 좋다고 판단했다.
 
-2006 revised guidance·1.4~1.8% monthly churn.
+### 촉매
 
-**숨은 가정**
+2007년 가입자 가이던스 및 분석가 전망 하향, 2007년 영업현금흐름 흑자전환 실패, 하반기 추가 자금조달이었다.
 
-guidance miss가 2007에도 이어진다.
+### 작성자가 인정한 위험
 
-**사전 반증조건**
+독점 콘텐츠가 여전히 유효한 차별화 요소이고 Howard Stern의 팬이 일반 가입자보다 이탈률이 낮을 수 있다고 인정했다. 차량 내 인터넷 및 iPod이 실제 가입자에게 어느 정도 영향을 줄지는 불확실하다고 설명했다.
 
-subscriber·revenue growth가 재가속하면 반증.
+### 글이 전제한 것
 
-**실제 결과**
+독립 사업자로서 Sirius의 높은 비용이 계속되고 가입자 순증 둔화를 가격 인상 및 비용절감으로 상쇄하지 못해야 했다. 신규 자금조달이 기존 주주를 희석시키는 조건으로 이루어져야 했다. 경쟁사와의 합병처럼 시장구조 자체를 바꾸는 사건은 충분히 고려하지 않았다.
 
-2007 subscriber +38%, subscriber revenue +49%.
+## 투자 성과
 
-**정량 gap**
+정확한 게시일 종가, 공매도 진입 및 청산가, 대차료가 없다. 2007년 1월 10일 기사에는 $3.71이 기록돼 있지만 이는 게시일 가격이 아니다. 2007년 1분기 고저가 $4.26~3.18, 2분기 $3.25~2.66, 3분기 $3.59~2.71, 4분기 $3.94~2.76이었다. 2008년 4분기에는 $0.69~0.08로 하락했다.[3] 공시 요약의 가격으로 정확한 거래일은 확인되지 않았다.
 
-방향이 반대로 전개.
+2009년 2월 초 약 $0.05까지 하락했다는 보도가 있다.[4] 큰 가격 하락에 따른 수익 가능성이 있었지만 합병 발표 당시 상승과 이후 금융위기, 보유비용을 고려해야 한다. 1개월·6개월·1년·3년·5년의 정확한 공매도 수익률은 미확인이다. 2009년 저점만 선택해 2007년 촉매의 성공으로 소급하지 않는다.
 
-**분석 오류 또는 제한**
+## 실제로 벌어진 일
 
-한 차례 guidance cut을 trend로 고정했다.
+2006년 연말 가입자는 602.5만 명으로 전년보다 82% 증가해 낮아진 가이던스 범위를 충족했다. 4분기 순증 90.5만 명, 매출 $193.4m, 순손실 $245.6m이었다. 4분기 FCF(잉여현금흐름)는 $30.4m으로 양수였다. 연간 순손실은 약 $1.1bn이었다.[2] 연간 현금소진에 대한 우려는 유효했지만 일부 분기의 현금흐름 개선도 있었다.
 
-**재사용 교훈**
+경쟁사 XM의 2006년 말 가입자는 762.9만 명, 4분기 매출 $257.1m 및 순손실 $256.7m이었다. 영업현금흐름은 $43m으로 처음 양수가 됐다.[5] 두 회사 모두 2006년 가입자 전망을 낮췄다. 업종 전체 성장 둔화가 발생했지만 현금흐름 전환의 가능성 역시 있었다.
 
-subscriber thesis는 cohort·churn·gross adds로 갱신한다.
+2007년 2월 19일 Sirius와 XM은 주식교환 방식의 합병을 발표했다. 합산 기업가치는 약 $13bn, XM 한 주당 Sirius 4.6주였다. 발표 후 장전 거래에서 Sirius 약 13%, XM 약 28% 상승했다는 보도가 있다.[6] 정규장 종가는 확인하지 못했다. 두 경쟁사가 합쳐지면 콘텐츠 경쟁 및 중복비용이 줄어들 수 있어 기존 공매도 가설의 산업구조가 달라졌다.
 
-### C2. Howard Stern economics는 부정적 — 미검증/부분 실패
+2007년 1분기 매출 $204m(+61%), 순손실 $144.7m은 전년 $458.5m보다 작았다. 가입자는 658.1만 명이었다.[7] 연말 가입자 832.2만 명(+38%) 및 연간 매출 $922m을 기록했다.[8] 기존 분석의 가입자 관련 매출 49% 증가 수치는 이번 조사에서 독립 확인하지 못했다.
 
-**원문 주장**
+2008년 7월 FCC가 합병을 승인했다. 기존 분석의 합병 완료일은 7월 28일이다. 2008년 합산 연말 가입자는 1,900.4만 명, 합산 조정 영업손실은 $136.3m으로 전년 $565.5m보다 줄었다. 4분기 합산 조정 영업이익은 $31.8m이었다.[9] 합병 이후 영업개선은 나타났으나 약 $4.75bn의 영업권 손상도 발생했다. 손상 인식 분기는 조사 메모에서 확정하지 못했다.[3]
 
-약 1.5m subs/$200m revenue 대비 $500m/5년 contract가 과도하다.
+2008년 말에는 신용시장의 악화로 2009~2010년 만기 약 $537m의 채무 차환이 어려워졌다. 2009년 2월 17일 Liberty Media가 $530m의 대출을 약정했다. 첫 $250m은 당일 집행했고 금리는 15%, 만기는 2012년 12월이었다. 전환 시 보통주의 약 40%에 해당하는 우선주도 받았다.[10] 원래 우려한 자금조달 및 희석 위험이 현실화됐다. 다만 이는 원문의 2007년 하반기보다 늦었으며 합병 이후 금융위기 상황에서 발생한 사건이다.
 
-**경제적 메커니즘**
+기존 분석은 이후 Liberty 대출 상환, Pandora 인수 및 장기 수익성 개선을 기록했다. 이번 조사에서는 관련 후속 공시를 직접 확인하지 못했다. 2009년 이후 실제 공매도 수익률은 미확인이다.
 
-content cost가 contribution을 흡수한다.
+## 왜 성공 또는 실패했나
 
-**T0 근거**
+**가입자 순증 둔화 논지: 부분 성공.** 2006년 전망 하향이 확인됐으나 2007년에도 가입자는 38% 성장했다.
 
-원문 subscriber attribution 추정.
+**차량 내 디지털 대체재의 위험 논지: 부분 성공/미검증.** 대체재의 정확한 가입자 이탈 기여도는 확인되지 않았다.
 
-**숨은 가정**
+**높은 콘텐츠 및 운영비로 이익 전환 지연 논지: 맞음.** 큰 순손실 및 자금조달 위험이 발생했다.
 
-incremental retention·brand spillover가 작다.
+**가입자당 기업가치가 지나치게 높다는 논지: 부분 성공.** 이후 주가가 크게 낮아졌으나 동일 기준 기업가치 및 이익 배수는 미확인이다.
 
-**사전 반증조건**
+**2007년 하반기 자금조달 촉매 논지: 틀림이라는 기존 판정 유지.** 2007년 합병 발표로 경로가 달라졌고 2009년 구제금융이 발생했다.
 
-subscriber/revenue growth가 content spend를 정당화하면 약화.
+**보통주 공매도 수익 논지: 미검증.** 큰 하락은 확인됐으나 실제 보유기간과 청산가가 없다.
 
-**실제 결과**
+## 성공·실패 요인 분류
 
-2007 높은 subscriber/revenue 성장과 merger scale이 나타났다.
+가입자 순증과 이탈률, 콘텐츠 비용 및 기업가치를 연결한 분석은 강점이었다. 그러나 전략적 합병의 가능성을 충분히 반영하지 않아 재무 위험이 실제 주가 하락으로 이어지는 시점을 확정할 수 없었다. 기존 논지 점수 5.0/10 및 분석 과정 7.0/10을 유지한다.
 
-**정량 gap**
+## 다음에 비슷한 아이디어를 본다면
 
-계약의 완전한 unit economics는 미복원.
+가입자 수 증가와 고객당 증분 현금흐름을 구분한다. 콘텐츠 계약 비용 및 주식보상, 신규 자금조달에 따른 희석을 계산한다. 경쟁사 합병 가능성과 신규 전략적 투자자가 제공할 자금 및 조건을 별도 시나리오로 둔다. 공매도 실적은 실제 청산가와 보유비용으로 검증한다.
 
-**분석 오류 또는 제한**
+## 비슷한 사례
 
-direct subs만 세고 churn·brand option을 누락했다.
+기존 분석에 적힌 사례 없음.
 
-**재사용 교훈**
+## 근거 자료
 
-content ROI는 acquisition+retention+ad revenue로 본다.
+[1] https://www.satellitetoday.com/connectivity/2006/12/06/sirius-drops-2006-subscriber-guidance/
 
-### C3. 연 $600m+ loss는 financing을 강제 — 부분 성공
+[2] https://www.sec.gov/Archives/edgar/data/0000908937/000093041307001686/c47024_ex99-1.htm
 
-**원문 주장**
+[3] https://www.sec.gov/Archives/edgar/data/0000908937/000119312509049874/d10k.htm
 
-Q3 EBIT -$101.8m과 높은 cash burn이 추가자금을 요구한다.
+[4] https://www.fool.com/investing/general/2009/12/29/sirius-xm-radio-the-year-in-review.aspx
 
-**경제적 메커니즘**
+[5] https://www.sec.gov/Archives/edgar/data/0001091530/000119312507039154/dex991.htm
 
-현금소진이 dilution·high-cost debt·distress를 만든다.
+[6] https://money.cnn.com/2007/02/19/news/companies/xm_sirius/index.htm
 
-**T0 근거**
+[7] https://www.sec.gov/Archives/edgar/data/0000908937/000093041307003937/c48256_ex99-1.htm
 
-Q3 2006 P&L과 원문 annualization.
+[8] https://www.sec.gov/Archives/edgar/data/0000908937/000095012308002331/y50289e10vk.htm
 
-**숨은 가정**
+[9] https://investor.siriusxm.com/sec-filings/all-sec-filings/content/0000930413-09-001334/c56897_ex99-1.htm
 
-operating leverage가 funding 전에 충분히 개선되지 않는다.
+[10] https://www.sec.gov/Archives/edgar/data/0000908937/000093041309000841/c56660_8k.htm
 
-**사전 반증조건**
+**자료 한계:** 인계 원문·기존 분석 및 조사 메모를 사용했다. 외부 공시를 독립 재열람하지 않았다. 정확한 주가·대차료·공매도 청산가 및 Liberty 대출 상환 경로는 미확인이다.
 
-strategic capital·merger가 runway를 연장하면 timing 반증.
-
-**실제 결과**
-
-2009 Liberty rescue가 필요했지만 merger가 2007 발표됐다.
-
-**정량 gap**
-
-risk 적중·short timing 지연.
-
-**분석 오류 또는 제한**
-
-필요자금과 주가촉매 날짜를 동일시했다.
-
-**재사용 교훈**
-
-cash runway에는 strategic funding scenario를 둔다.
-
-### C4. EV $6bn/$1,000 per sub는 과대 — 부분 실패
-
-**원문 주장**
-
-10m subs에서도 $670/sub로 높은 기대를 반영한다.
-
-**경제적 메커니즘**
-
-필요 EBITDA/sub가 현실 unit economics를 넘으면 multiple이 압축된다.
-
-**T0 근거**
-
-원문 EV/sub reverse valuation.
-
-**숨은 가정**
-
-incremental margin이 충분히 높지 않다.
-
-**사전 반증조건**
-
-합병 synergy와 scale로 EBITDA margin이 크게 오르면 반증.
-
-**실제 결과**
-
-2017~2018 합병회사의 EBITDA/FCF scale은 강해졌다.
-
-**정량 gap**
-
-장기 operating leverage가 valuation critique를 약화.
-
-**분석 오류 또는 제한**
-
-static unit metric에 fixed-cost leverage를 누락했다.
-
-**재사용 교훈**
-
-subscriber multiple은 mature contribution으로 환산한다.
-
-### C5. iPod·WiMAX가 차량 moat를 침식 — 지연된 성공
-
-**원문 주장**
-
-portable·in-car internet가 paid satellite value를 낮춘다.
-
-**경제적 메커니즘**
-
-대체재가 listening time과 willingness-to-pay를 가져간다.
-
-**T0 근거**
-
-2006 device/technology landscape.
-
-**숨은 가정**
-
-차량 connectivity가 빠르게 보급된다.
-
-**사전 반증조건**
-
-OEM funnel과 exclusive content가 subs를 계속 늘리면 timing 실패.
-
-**실제 결과**
-
-단기에는 subscriber 성장·합병이 우세했고 장기 경쟁은 늦게 나타났다.
-
-**정량 gap**
-
-방향은 맞고 horizon이 길었다.
-
-**분석 오류 또는 제한**
-
-technology adoption curve를 촉매로 과속했다.
-
-**재사용 교훈**
-
-secular short에는 adoption milestone을 둔다.
-
-### C6. 2007 financing/guidance가 short catalyst — 실패
-
-**원문 주장**
-
-CFFO break-even 실패와 H2 financing이 valuation을 깬다.
-
-**경제적 메커니즘**
-
-현금필요가 equity dilution 우려로 가격에 반영된다.
-
-**T0 근거**
-
-원문 2007 catalyst list.
-
-**숨은 가정**
-
-XM deal이 standalone financing event를 대체하지 않는다.
-
-**사전 반증조건**
-
-merger 발표·revenue growth면 catalyst 무효.
-
-**실제 결과**
-
-2007-02 merger 발표, 2007 subscriber revenue +49%.
-
-**정량 gap**
-
-촉매가 반대 전략이벤트에 덮였다.
-
-**분석 오류 또는 제한**
-
-event tree를 단일 downside path로 봤다.
-
-**재사용 교훈**
-
-catalyst calendar에는 positive optionality도 넣는다.
-
----
-
-## 4. 당시 Valuation과 Payoff Structure
-
-원문은 10m subs에서도 EV/sub $670이며 10배 valuation을 지지하려면 subscriber당 EBITDA $67이 필요하다고 계산했다. 이는 유용한 reverse DCF지만, fixed satellite/content cost와 merger synergies가 subscriber당 economics를 크게 바꿀 수 있었다. Howard Stern 계약 $500m/5년을 단순 비용으로만 보지 않고 acquisition value와 retention을 함께 봐야 했다.
-
-### 시나리오 분석
-
-| 시나리오 | 핵심 가정 | 기대 payoff | 실제 대조 |
-|---|---|---|---|
-| Bear for short | XM merger·subscriber scale | short squeeze/손실 | 2007 발표 |
-| Base | guidance miss·financing | valuation 압축 | risk는 적중 |
-| Bull for short | 현금고갈·독자 distress | 큰 하락 | 2009 rescue까지 지연 |
-
-### 핵심 수치
-
-| 지표 | T0 | 기대 | 실제 | 판정 |
-|---|---|---|---|---|
-| 2006 subscriber guide | 6.3m→5.9~6.1m | 추가 하향 | 2007 subscriber +38% | 실패 |
-| Monthly churn | 1.4~1.8% | 악화 | 정확한 후속 비교 미복원 | 미검증 |
-| Q3 EBIT | -$101.8m | cash burn | 2009 strategic rescue | 위험 적중 |
-| EV/sub | 약 $1,000 | 압축 | 장기 scale economics 개선 | 부분 실패 |
-| Merger | 미반영 | 없음 | 2007-02 발표·2008-07 완료 | short 반증 |
-
-### 촉매와 시간
-
-판정 horizon은 **2007년 guidance·financing**다. 이후 사건은 장기 사업가설 검증에는 쓰되 원 horizon의 실현수익률을 대체하지 않는다.
-
----
-
-## 5. 실제로 무슨 일이 일어났는가 — 사후 타임라인
-
-| 날짜 | 사건 | 논지에 미친 의미 |
-|---|---|---|
-| 2006-12-31 | VIC Short | guidance·cash burn |
-| 2007-02-19 | XM merger 발표 | 첫 반증 |
-| 2007-12-31 | subscriber revenue +49% | 영업방향 반대 |
-| 2008-07-28 | merger 완료 | scale·synergy option |
-| 2009-02 | Liberty financing | standalone risk 확인 |
-| 2009 | Liberty loan 상환 | 즉시 insolvency 회피 |
-
-### 실제 사업·자본구조 추이
-
-2007 subscriber revenue는 subscriber 38% 증가에 힘입어 49% 늘었다. Sirius와 XM은 2007-02-19 합병을 발표했고 2008-07-28 완료했다. 2009에는 Liberty로부터 최대 $530m을 빌려 near-term liquidity를 확보했고 같은 해 이를 상환했다. 독자기업 funding risk는 실제였지만 merger·strategic capital이 terminal outcome을 바꿨다.
-
----
-
-## 6. 실제 투자결과 — 가격 경로와 실현 가능성
-
-게시일 공개 URL과 표준 가격 series가 없어 short entry·cover·borrow cost·MFE·MAE·IRR을 계산하지 않는다. 2009 rescue가 있었다는 사실을 2007 short profit으로 간주하지 않는다. short 판정은 2007 subscriber growth와 merger announcement 때문에 혼합/실패 쪽으로 둔다.
-
-가격 series는 배당·세금·거래비용을 포함한 total return과 분리한다. 데이터가 없으면 수익률·MFE·MAE를 추정하지 않는다. Short는 entry·cover·borrow, bond는 coupon·exchange·warrant 수령일이 있어야 exact IRR을 계산한다.
-
----
-
-## 7. Claim별 사후 판정
-
-| Claim | 내용 | Weight | 판정 | 핵심 gap |
-|---|---|---:|---|---|
-| C1 | subscriber growth는 둔화 | 20% | 실패 | 방향이 반대로 전개. |
-| C2 | Howard Stern economics는 부정적 | 18% | 미검증/부분 실패 | 계약의 완전한 unit economics는 미복원. |
-| C3 | 연 $600m+ loss는 financing을 강제 | 18% | 부분 성공 | risk 적중·short timing 지연. |
-| C4 | EV $6bn/$1,000 per sub는 과대 | 16% | 부분 실패 | 장기 operating leverage가 valuation critique를 약화. |
-| C5 | iPod·WiMAX가 차량 moat를 침식 | 16% | 지연된 성공 | 방향은 맞고 horizon이 길었다. |
-| C6 | 2007 financing/guidance가 short catalyst | 12% | 실패 | 촉매가 반대 전략이벤트에 덮였다. |
-
----
-
-## 8. 무엇이 실제 수익 또는 손실을 만들었는가
-
-맞은 것은 standalone cash burn과 추가자금 필요였다. 틀린 것은 Howard Stern·content spending의 subscriber acquisition 효과와 XM merger option을 충분히 가격화하지 않은 점이다. Short security는 timing과 strategic event에 취약했고, eventual funding stress가 즉시 수익을 보장하지 않았다.
-
-### What was right / What was wrong
-
-**맞았던 것:** standalone risk 적중와 관련된 관찰은 유효했다. **틀렸던 것:** standalone EV/subscriber와 손실 run-rate를 정적 사용했고 merger synergy·strategic financing이라는 path dependency를 작게 뒀다.
-
-### Counterfactual
-
-XM merger가 발표되지 않고 2007 subscriber revenue가 49% 성장했다면 cash burn alone이 언제 short payoff로 전환됐을까?
-
----
-
-## 9. 분석 오류 유형과 최초 경고
-
-standalone EV/subscriber와 손실 run-rate를 정적 사용했고 merger synergy·strategic financing이라는 path dependency를 작게 뒀다.
-
-### 최초로 관찰 가능했던 경고신호
-
-2007-02-19 XM merger 발표가 thesis를 즉시 재평가해야 할 첫 사건이었다.
-
----
-
-## 10. 재사용 가능한 교훈과 다음 분석 체크리스트
-
-### Lesson 1
-
-플랫폼 short는 cash burn뿐 아니라 strategic buyer·merger option을 명시적으로 가격화한다.
-
-### Lesson 2
-
-EV/subscriber는 incremental margin과 fixed-cost absorption을 함께 본다.
-
-### Lesson 3
-
-eventual distress는 entry-to-cover short IRR을 대체하지 않는다.
-
-### 지금 같은 아이디어를 다시 본다면
-
-- net adds·churn
-- trial conversion
-- SAC
-- monthly cash burn
-- liquidity runway
-- merger probability
-- borrow cost·cover rule
-
----
-
-## 11. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Business thesis | standalone risk 적중 |
-| Valuation thesis | 비싸다는 지적 부분 |
-| Catalyst thesis | merger로 경로 변경 |
-| Timing / path | 실패/미검증 |
-| Security selection | common Short 취약 |
-| Thesis score | 5.0/10 |
-| Process score | 7.0/10 |
-| 종합 | **혼합/실패 — 재무위험 적중, short payoff 미검증·merger가 경로 변경** |
-
-### 한 문장 교훈
-
-> 플랫폼 short는 cash burn뿐 아니라 strategic buyer·merger option을 명시적으로 가격화한다.
-
----
-
-## 12. Sources / Validation Notes
-
-1. VIC source-DB preserved original — Value Investors Club / source SQL, 2006-12-31. T0 원문, 작성자, raw 방향, valuation·catalyst 수치의 기준. SGA 2010은 본문이 누락되어 가격 series와 2019 동일 작성자 회고만 사용.
-2. [Sirius 2007 Form 10-K](https://www.sec.gov/Archives/edgar/data/908937/000095012308002331/y50289e10vk.htm) — SEC / Sirius, 2008. 2007 subscriber·revenue 성장 검증.
-3. [XM/Sirius merger announcement](https://investor.siriusxm.com/sec-filings/sirius-xm-holdings-inc/content/0000950123-07-003042/0000950123-07-003042.pdf) — SEC / Sirius XM, 2007-02-19. 합병 선택권과 조건 검증.
-4. [Sirius XM 2016 filing/results](https://investor.siriusxm.com/sec-filings/sirius-xm-holdings-inc/content/0000908937-17-000007/0000908937-17-000007.pdf) — SEC / Sirius XM, 2017. 2016 revenue·EBITDA·FCF 검증.
-5. [Sirius XM FY2017 results](https://investor.siriusxm.com/news-events/press-releases/detail/1204/siriusxm-reports-fourth-quarter-and-full-year-2017-results) — Sirius XM, 2018. 2017 EBITDA·FCF 검증.
-6. [Q2 2018 results](https://investor.siriusxm.com/news-events/press-releases/detail/1141/siriusxm-reports-second-quarter-2018-results) — Sirius XM, 2018. net adds·revenue·FCF momentum 검증.
-7. [Q3 2018 results](https://investor.siriusxm.com/news-events/press-releases/detail/1114/siriusxm-reports-third-quarter-2018-results) — Sirius XM, 2018. 40% 초과 EBITDA margin 검증.
-8. [CRB SDARS III rates](https://www.crb.gov/rate/16-CRB-0001-SR-PSSR-SDARSIII/appendix-a-rates-and-terms.pdf) — Copyright Royalty Board, 2017. 2018~2022 15.5% royalty rate 검증.
-9. [Pandora acquisition completion](https://investor.siriusxm.com/news-events/press-releases/detail/1084/siriusxm-completes-acquisition-of-pandora) — Sirius XM, 2019-02-01. Pandora 인수와 대가 검증.
-10. [Sirius XM FY2021 results](https://www.sec.gov/Archives/edgar/data/908937/000090893722000004/siriq42021earningsrelease.htm) — SEC / Sirius XM, 2022. subscriber·buyback authorization 검증.
-11. [2024 Liberty simplification](https://investor.siriusxm.com/news-events/press-releases/detail/2105/siriusxm-kicks-off-new-phase-as-an-independent-public) — Sirius XM, 2024. 거래·reverse split·추가 debt 검증.
-12. [Sirius XM 2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/908937/000090893726000006/siri-20251231.htm) — SEC / Sirius XM, 2026. 2025 subscriber·FCF·사업구조 검증.
-
-### 데이터 품질
-
-- T0 원문·metadata: **A/B** — source SQL과 공개 VIC URL을 기준으로 했다. SGA 2010은 body가 없어 claim reconstruction을 명시적으로 낮은 신뢰도로 처리했다.
-- 사업·거래·자본구조: **A** — SEC·회사·CRB·FCC 1차자료를 우선했다.
-- 가격경로: **B/C 또는 미검증** — 원 DB가 보존한 SGA ratio만 수치화했다. 배당 포함 여부가 불명확해 현금배당을 중복 가산하지 않았다.
-- raw SQL direction은 **Short**, 본문 실제 research direction은 **Short**다. 둘을 덮어쓰지 않고 나란히 보존했다.
+**검토 필요:** 기존 종합 판정을 유지하면서 2008~2009년의 큰 하락과 2007년의 촉매 미달을 분리한다. 원문의 가입자당 기업가치 계산과 이탈률의 기준 차이도 명시한다.
