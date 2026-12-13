@@ -1,436 +1,133 @@
-# Level 3 Communications (LVLT) — 2004-12-30 VIC Pair Long
+# Level 3 Communications (LVLT) — 2004-12-30 전환사채 매수·보통주 공매도 아이디어
 
-> **Idea unit:** 이 게시일·증권 한 건만 분석한다. 같은 ticker의 다른 게시물은 별도 canonical 파일이다.
-> **Research as-of:** 2026-09-09. 원 SQL 방향은 Short로 보존하고 실제 원문 방향·증권은 research layer에서 교정했다.
+**판정:** 성공 가능성 높음 — 채권 원금 회수 및 기존 주식 희석의 방향은 적중했다. 정확한 조합 수익률은 미검증. 작성자 doggy835. 원 SQL은 Short이나 실제 원문은 전환사채 매수와 보통주 공매도의 조합이다.
 
----
+**아이디어 유형:** 같은 회사의 채권과 보통주의 상대적 가격 차이에 투자하는 자본구조 특수상황 투자. 저가 콜옵션으로 보통주 급등 위험을 줄이는 방안도 제시했다.
 
-## 0. Idea Snapshot
+## 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | Level 3 Communications / LVLT |
-| VIC 게시일 / 작성자 | 2004-12-30 / doggy835 |
-| 분석 증권 / 실제 방향 | Long 6% subordinated convertible notes / Short 100 LVLT common per bond / optional Jan-2006 $7.50 calls |
-| 원 SQL 방향 | Short — raw 값 보존, 실제 원문은 매수 논지 |
-| 기준 진입가격 | bond just below 60; common 약 $3.45; call 약 $0.05 |
-| 기대기간 | 2009~2010 bond maturity |
-| raw horizon audit | maturity 또는 restructuring까지 |
-| 최종 판정 | **성공 가능성 높음 — principal survival·dilution은 적중, exact pair IRR은 미검증** |
+작성자는 6% 후순위 전환사채가 액면 100당 60 미만에 거래되지만 보통주 시가총액이 $2.35bn에 달하는 것은 증권 사이의 상대적인 가격 불일치라고 봤다. 액면 $1,000 채권 한 장을 $585에 매수하고 보통주 100주를 약 $3.45에 공매도하는 조합을 제시했다.
 
-> **결론:** 회사는 bankruptcy를 피했고 6% converts를 2008~09 매입·교환한 뒤 2010 잔액 약 $111m을 만기에 갚았다. 따라서 bond survival과 equity dilution을 함께 산 구조는 논리적으로 성공 가능성이 높다. 다만 어느 6% tranche를 몇 주 short했고 tender/exchange에 어떻게 응했는지 없어 exact pair IRR은 확정하지 않는다.
+회사는 파산을 피하면서 6% 채권을 할인 매입하거나 다른 채권 및 주식으로 교환했다. 남은 2009년물 $55m과 2010년물 $111m은 각각 만기에 상환했다.[1] 그러나 2006~2007년 보통주가 $6 이상까지 반등했고 원문의 콜옵션은 2006년 1월 만기였다. 따라서 단기 평가손실 및 추가 증거금 위험이 있었다. 실제 보유 채권, 대차비용 및 공매도 청산 내역이 없어 전체 투자수익을 확정하지 않는다.
 
----
+## 회사와 당시 상황
 
-## 1. 회사는 정확히 무엇을 하는가
+### 회사 소개
 
-Level 3 Communications는 북미·유럽·중남미의 장거리·도시 광섬유망, IP backbone, enterprise buildings와 data center를 연결해 기업·통신사·콘텐츠 사업자에게 wavelength, transport, IP transit, VPN, voice, colocation을 팔았다. 선행 network cost는 크고 incremental on-net traffic의 비용은 낮다. 따라서 traffic 증가만으로는 충분하지 않고, 단위가격 하락보다 volume·on-net 전환이 빨라야 하며 gross margin과 EBITDA가 cash interest·capex를 넘은 뒤에야 common equity 가치가 생긴다.
+Level 3는 도시 간 광섬유망을 활용해 통신사 및 기업의 대역폭과 인터넷 전송 서비스를 공급했다. 원문은 약 $15bn을 들여 건설한 망에서 연간 $1.6~1.8bn의 통신매출 및 유지투자 차감 후 $150~250m의 현금을 얻는다고 설명했다. 그 외 소프트웨어 재판매와 석탄광산 사업도 보유했다.
 
-Common의 현금엔진은 `Core Network Services 매출 - access/network cost - SG&A - cash interest - capex - tax = equity FCF`다. Bank debt·채권은 enterprise value에서 senior claim, 담보, coupon, 만기, exchange/tender 조건을 적용한 회수액이 payoff다. 같은 회사라도 common, secured bank debt, subordinated convert의 손익은 서로 반대일 수 있다.
+통신사업 자체에서 현금이 발생해도 이자 및 부채의 원금 상환, 추가 설비투자 등의 의무가 남아 있었다. 자본구조에서 채권과 보통주가 가지는 권리가 다르므로 회사의 미래에 대해 같은 예측을 하더라도 증권별 수익은 달라진다.
 
-### 가치사슬과 security payoff
+### 당시 상황
 
-고객 traffic와 계약매출이 access/network cost, SG&A, cash interest, capex, tax를 통과한 뒤 common에 남는다. Debt 아이디어는 enterprise value보다 담보·선순위·만기·refinancing source가 먼저다. Pair는 long bond와 short common, option hedge의 각 cash flow를 별도로 기록해야 한다.
+원문에 따르면 담보부채 및 모기지 등 $875m, 선순위 무담보채 $3.4bn, 2009~2010년 만기의 6% 후순위 전환채 $875m이 있었다. 합계 $5.15bn이었다. 현금·시장성증권 $850m을 차감한 순부채 $4.3bn과 시가총액 $2.35bn의 합인 기업가치는 $6.65bn이었다.
 
-### 매 분기 볼 핵심 KPI
+게시 이후 발표된 2004년 말 실제 현금 및 시장성증권은 $782m, 장기부채 $5.211bn, 발행주식 약 6억 8,878만 주(2005년 3월 2일)였다. 주주결손은 약 $157m이었다. 2009년 만기 6% 전환후순위채 $362m과 2010년물 $514m의 합은 $876m으로 원문과 거의 일치했다.[2] 채권의 전환가 및 실제 거래가격은 독립 확인하지 못했다.
 
-CNS organic·constant-currency revenue, enterprise buildings·on-net connects, churn, price decline 대비 traffic volume, incremental gross/EBITDA margin, capex/revenue, FCF, cash interest, liquidity, 순레버리지, maturity wall, debt-for-equity dilution
+## 투자 아이디어
 
----
+### 어떤 유형의 아이디어인가
 
-## 2. 당시 상황과 시장이 가격에 넣은 것
+동일 회사의 자본구조에서 상대적으로 저렴한 채권을 매수하고 비싸다고 판단한 보통주를 공매도하는 상대가치 투자다. 회사 전체의 주가 상승을 기대하는 매수와 달리 채권의 약정 현금흐름과 두 증권의 가격 차이가 수익의 원천이다.
 
-capital structure는 secured $875m, senior unsecured $3.4bn, 6% subordinated converts $875m, debt $5.15bn, cash $850m, net debt $4.3bn, common market cap $2.35bn, TEV $6.65bn이었다. bond는 60 아래로 10%+ current yield, bond당 common 100주를 short하고 $7.50 Jan-2006 calls를 $0.05에 사 tail risk를 제한하자는 구조였다. fully diluted shares는 5년 전 360m에서 700m 이상으로 늘어 dilution을 핵심으로 봤다.
+채권이 상환되고 주가가 정체하면 큰 수익을 얻을 수 있었다. 회사가 채무를 주식으로 교환할 경우 채권자 회수 가능성은 높아지는 반면 기존 보통주가 희석될 수 있어 양쪽에서 유리한 결과가 발생할 가능성도 있었다. 단, 보통주의 단기 상승 및 대차 중단이 채권 상환보다 먼저 발생할 수 있었다.
 
-### Reverse expectations
+### 왜 기회로 봤나
 
-pair는 방향중립처럼 보여도 완전 hedge가 아니다. convert delta, borrow availability·fee, coupon blockage, exchange ratio, call expiry, tender 선택이 수익을 바꾼다. bankruptcy에서 subordinated recovery가 0이고 common도 0이면 coupon과 short gain이 bond loss를 얼마나 상쇄하는지가 핵심이다.
+작성자는 핵심 사업 및 망의 실제 경제적 가치를 $2~3bn으로 평가했다. 이는 순부채 $4.3bn에 미달하므로 보통주의 잔여가치가 낮다고 판단했다. 그러나 2008년 이전 주요 채권 만기가 없어 경영진이 추가 구조조정을 통해 수년간 회사를 생존시킬 수 있을 것으로 봤다.
 
----
+원문은 완전희석주식 수가 5년 전 약 3억 6,000만 주에서 7억 주 이상으로 늘었다고 설명했다. 채권을 주식으로 교환하고 직원에게 주식을 지급한 결과였다. 작성자는 추가 희석이 보통주의 상승을 제한하면서 채권 상환을 지원할 수 있다고 예상했다.
 
-## 3. 원문 투자논지 지도
+### 돈을 벌 논리
 
-### C1. 6% converts below 60은 싸다 — 성공
+액면 $1,000 채권에서 연 6%인 $60의 이자를 받으면서 원금 지급을 기다린다. $585에 매수했다면 매입금 대비 경상 이자수익률은 약 10.26%다. 만기 원금이 지급되면 가격 차익 $415도 얻는다.
 
-**원문 주장**
+보통주 100주를 $3.45에 공매도하면 주가가 0으로 하락할 때 최대 $345의 가격 차익이 생긴다. 이 수익은 채권의 손실을 일부 상쇄할 수 있다. 그러나 주가가 상승하면 공매도 평가손실이 발생하고 대차비용 및 증거금이 필요하다. 콜옵션은 정해진 만기까지만 그 상승 위험을 제한한다.
 
-10%+ current yield와 par upside가 있다.
+### 작성자의 계산
 
-**경제적 메커니즘**
+원문의 2008년 말 파산 및 후순위채 회수액 0 시나리오는 채권 손실 -$585, 4년 이자 +$240, 주가가 0인 경우 공매도 이익 +$345로 합계 0이었다. 회사가 그보다 일찍 파산하거나 이자 지급을 중단하면 예상 이자수입이 줄어 손실이 생길 수 있었다.
 
-coupon·pull-to-par가 common보다 먼저 지급된다.
+채권이 정상 만기 상환되고 보통주가 그대로 유지되면 채권 차익 +$415 및 5년 이자 +$300으로 총 +$715를 예상했다. 이는 매매 및 대차비용과 옵션비용 전의 손익이며 실제 수익률로 제시한 값은 아니다.
 
-**T0 근거**
+회사가 생존하면서 주가가 급등하는 경우에는 행사가 $7.50 콜옵션으로 주식 공매도 손실을 $405로 제한해 +$310을 남길 수 있다고 설명했다. 옵션 비용 $25~50을 추가 차감한다고 했다. 원문이 예시로 든 옵션은 2006년 1월 만기다. 2009~2010년까지의 주가 상승 전체를 막으려면 만기에 맞춰 옵션을 갱신해야 하며 이후의 가격과 계약 가능성을 확인해야 했다.
 
-bond price·coupon·capital stack.
+변동성에 따라 공매도 수량을 조정하는 방안도 제시했다. 주가가 $2.25에서 $4.75로 움직였다 다시 내려올 경우 추가 수익을 얻는 구조였다. 그러나 주가의 방향이 한쪽으로 지속되면 기본 시나리오의 하방 보호가 약해질 수 있다고 인정했다.
 
-**숨은 가정**
+### 촉매
 
-회사 생존·coupon 지급·maturity refinancing.
+계속되는 채무교환 및 할인매입, 기존 보통주의 추가 희석, 2009~2010년 만기 상환이었다. 회사의 급격한 성장이나 확정적인 매각은 필요조건이 아니었다.
 
-**사전 반증조건**
+### 작성자가 인정한 위험
 
-coupon block·haircut exchange면 반증.
+예상보다 이른 파산 및 선순위채권자와 보통주 측이 후순위채에 불리한 조건을 만들 가능성을 언급했다. 보통주 급등과 공매도 수량 조정에 따른 하방 방어 축소도 인정했다. 옵션 만기 이후 헤지비용 및 공매도 대차조건의 지속가능성은 충분히 검토하지 않았다.
 
-**실제 결과**
+### 글이 전제한 것
 
-다수 notes가 매입·교환되고 잔액은 2010 par 상환됐다.
+회사가 적어도 2008년 말까지 이자를 지급하고 2009~2010년 원금을 상환하거나 유리한 가격으로 교환해야 했다. 공매도 포지션을 충분한 담보와 합리적인 대차비용으로 유지할 수 있어야 했다. 콜옵션의 실제 보호기간이 채권 및 공매도 보유기간과 일치해야 했다.
 
-**정량 gap**
+## 투자 성과
 
-principal survival 확인.
+원문의 채권 매입가 $585 및 주식 공매도 가격 $3.45는 참고값이다. 매입한 6% 채권의 정확한 종목, 실제 만기 지급일과 교환 참여 여부, 공매도 청산일 및 이자수입과 대차비용을 확인하지 못했다. 1개월·6개월·1년·3년·5년의 조합 수익률 및 실제 IRR은 계산하지 않는다.
 
-**분석 오류 또는 제한**
+공시 요약 기준 보통주 가격은 2005년 1분기 저점 $1.90, 2006년 4분기 고점 $6.02, 2007년 1분기 고점 $6.76이었다. $3.45와 비교하면 $6.76에서는 주가가 약 96% 상승해 100주 공매도에서 약 $331의 평가손실이 발생할 수 있었다. 2008년 4분기 저점은 $0.57, 2010년 4분기는 $0.83~1.21의 범위였다.[3] 해당 가격들은 일별 실제 공매도 결제가격이 아니다. 2006~2007년 수치의 종가 여부도 재확인할 필요가 있다.
 
-tranche별 path를 뭉쳤다.
+## 실제로 벌어진 일
 
-**재사용 교훈**
+2005년 2월 발표된 2004년 연간 매출은 $3.712bn이었다. 통신매출 $1.685bn, 정보서비스 $1.936bn, 석탄사업 $91m이었다. 조정 OIBDA(감가상각 전 영업이익) $525m은 전년 $757m보다 감소했고 순손실 $458m, FCF -$344m이었다. 2005년 FCF는 -$260~320m을 전망했다.[2][4] 원문의 유지투자 차감 전후 현금 수치와 회사의 연결 FCF는 정의가 다를 수 있다.
 
-각 note를 별도 cash-flow ledger로 관리한다.
+2005년 말 현금·시장성증권 $862m, 부채 $6.023bn, 주주결손 $476m이었다. WilTel을 현금 약 $391m과 주식 약 1억 1,500만 주로 인수했다. 2007년 말 부채는 약 $6.86bn으로 더 늘었고 순손실은 $1.114bn이었다.[3] 기존 보통주의 희석뿐 아니라 전체 부채도 증가했다.
 
-### C2. common short가 bankruptcy loss를 상쇄 — 방향 성공·수치 미검증
+2006~2007년 보통주가 $6 이상으로 상승했다. 원문이 제시한 2006년 1월 만기 $7.50 콜옵션은 그보다 먼저 만료됐다. 2005년 4분기 종가 고점은 $3.90이었고 2006년 1월 실제 만기일의 가격은 확인하지 못했다. 이후 옵션 갱신 여부도 미확인이다. 이 기간의 주가 상승을 최초 옵션이 계속 보호했다고 볼 수 없다.
 
-**원문 주장**
+2008년 금융위기 중 회사는 채권의 할인매입을 추진했다. 신용평가사 S&P가 B-에서 CC, 이어 선택적 부도(SD)로 등급을 낮췄다는 보도가 있다.[5] 회사가 파산하지 않았다고 해도 채권자에게 할인 교환을 제안한 사실은 무조건적인 원금 회수 가정에 불리했다.
 
-100주 short gain이 zero sub recovery를 메운다.
+2008년에는 2009년물 $39m과 2010년물 $32m의 매입, 2009년물 $18m의 주식 교환, 별도 공개매수로 각각 $124m과 $173m의 매입이 기록됐다. 두 매입 규모의 중복 여부는 확인하지 못했다. 같은 인계 파일의 2002년 채권 사례에는 2008년 공개매수 중 액면 $124m을 $114m, 액면 $173m을 $121m에 매입한 내용이 있다. 각각 약 92%, 70%로 계산되나 해당 트랜치와 직접 대조해야 한다.[6]
 
-**경제적 메커니즘**
+2009년에는 2009년물 $126m 및 2010년물 $55m을 매입했고 2010년물 $142m과 별도의 2.875% 전환선순위채 $140m을 신규 7% 전환선순위채 $200m 및 현금 $78m과 교환했다. 2009년 3분기 만기 채무 $55m, 2010년 1분기 잔여 $111m을 상환했다.[1] 실제 상환은 확인됐으나 각 채권 투자자의 현금수령액은 응한 거래에 따라 달라졌다.
 
-같은 EV 하락에서 residual common이 먼저 소멸한다.
+2010년 연간 매출 $3.651bn 및 순손실 $622m, 현금 $616m이었다.[1] 회사가 지속적으로 순손실을 내고 있음에도 재무구조 관리로 채권을 정리했다. 2011년 15대1 주식병합 및 Global Crossing 인수, 2017년 CenturyLink 합병이 이루어졌다.[7] 만기 이후 주가를 원래 공매도 성과와 직접 연결하지 않는다.
 
-**T0 근거**
+## 왜 성공 또는 실패했나
 
-원문 stress payoff -585+240+345=0.
+**60 미만의 전환후순위채 저평가 논지: 맞음이라는 기존 판정 유지.** 회사는 잔여 채권을 정상 상환했다. 할인매입 및 교환의 실제 개별 수익은 미확인이다.
 
-**숨은 가정**
+**보통주 공매도의 채권손실 상쇄 논지: 방향 성공·수치 미검증.** 2008년 이후 주가는 하락했으나 중간 반등 및 실제 청산 내역이 있다면 결과는 달라질 수 있다.
 
-common entry·cover와 short 유지가 가능하다.
+**저가 콜옵션의 상승위험 방어 논지: 미검증.** 2006년 1월 만기 이후 주가가 상승했다. 옵션 갱신이 없었다면 보호 효과는 없었다.
 
-**사전 반증조건**
+**추가 희석에 의한 상대가치 논지: 맞음.** 주식 발행 및 채무교환이 이루어졌다. 주가가 중간에 크게 오를 수 있다는 반증도 있다.
 
-borrow recall·common squeeze면 반증.
+**2008년 파산 시 손익분기 논지: 미검증.** 실제 파산은 발생하지 않았다. 조기 파산과 이자 중단 및 대차비용을 반영해야 한다.
 
-**실제 결과**
+**정상 만기 시 $715 손익 논지: 부분 성공.** 잔여 원금 상환은 확인되나 조합의 실제 손익은 복원하지 못했다.
 
-회사 bankruptcy는 없었고 common dilution이 계속됐다.
+## 성공·실패 요인 분류
 
-**정량 gap**
+사업의 완전한 턴어라운드보다 자본구조의 상대적인 가격 차이와 회사의 생존 가능성을 분석한 점이 강점이다. 단기 옵션과 장기 채권의 만기가 다른 점 및 실제 공매도 유지비용이 중요한 약점이었다. 기존 논지 점수 8.0/10, 분석 과정 8.5/10을 유지한다.
 
-정확한 short gain 미복원.
+## 다음에 비슷한 아이디어를 본다면
 
-**분석 오류 또는 제한**
+채권 트랜치와 변제순위, 이자 및 교환조건을 고정하고 실제 현금흐름을 기록한다. 공매도의 대차료와 리콜 위험, 최대 평가손실 및 추가 증거금을 계산한다. 옵션의 만기를 공매도 유지기간과 맞추고 갱신비용을 포함한다. 마지막 상환액이 아니라 중간에 포지션을 유지할 수 있었는지 검토한다.
 
-borrow friction을 제외했다.
+## 비슷한 사례
 
-**재사용 교훈**
+기존 분석에 적힌 사례 없음.
 
-short leg는 locate·fee·recall을 손익에 넣는다.
+## 근거 자료
 
-### C3. cheap call이 upside tail을 막음 — 미검증
+[1] https://www.sec.gov/Archives/edgar/data/794323/000104746911001410/a2202016z10-k.htm ; https://www.sec.gov/Archives/edgar/data/794323/000104746910001553/a2196706z10-k.htm
 
-**원문 주장**
+[2] https://www.sec.gov/Archives/edgar/data/0000794323/000104746905006668/a2153221z10-k.htm
 
-$0.05 Jan06 $7.50 calls가 common 급등을 제한한다.
+[3] https://www.sec.gov/Archives/edgar/data/794323/000104746906002775/a2167821z10-k.htm ; https://www.sec.gov/Archives/edgar/data/794323/000104746908002075/a2182924z10-k.htm
 
-**경제적 메커니즘**
+[4] https://www.sec.gov/Archives/edgar/data/0000794323/000079432305000035/f8k991_02082005.txt
 
-out-of-the-money option이 short convexity를 보완한다.
+[5] https://247wallst.com/banking-finance-and-taxes/2008/11/18/level-3-scores/ ; https://dbrs.morningstar.com/research/225717/dbrs-revises-trend-on-level-3-to-stable-from-positive
 
-**T0 근거**
+[6] https://www.sec.gov/Archives/edgar/data/0000794323/000104746909002002/a2190910z10-k.htm — 함께 제공된 2002년 채권 사례 조사 메모.
 
-원문 call 가격·strike.
+[7] https://www.sec.gov/Archives/edgar/data/0000794323/000079432312000003/lvlt-123111_10k.htm ; https://www.sec.gov/Archives/edgar/data/794323/000119312517329395/d459582d8k.htm
 
-**숨은 가정**
-
-급등이 option expiry 전 발생한다.
-
-**사전 반증조건**
-
-expiry 뒤 급등하거나 volatility repricing이면 실패.
-
-**실제 결과**
-
-position path와 option exercise 기록이 없다.
-
-**정량 gap**
-
-hedge effectiveness 미검증.
-
-**분석 오류 또는 제한**
-
-만기 mismatch를 작게 봤다.
-
-**재사용 교훈**
-
-tail hedge는 exposure horizon과 만기를 맞춘다.
-
-### C4. dilution이 common upside를 제한 — 성공
-
-**원문 주장**
-
-share count 360m→700m+가 per-share value를 희석한다.
-
-**경제적 메커니즘**
-
-debt-for-equity가 creditor를 보호하고 common claim을 넓힌다.
-
-**T0 근거**
-
-원문 fully diluted share comparison.
-
-**숨은 가정**
-
-operating value growth가 dilution보다 작다.
-
-**사전 반증조건**
-
-FCF 급증이 share growth를 압도하면 반증.
-
-**실제 결과**
-
-이후 debt-for-equity와 convert issuance가 계속됐다.
-
-**정량 gap**
-
-메커니즘 확인.
-
-**분석 오류 또는 제한**
-
-gross shares와 economic dilution을 혼용 가능.
-
-**재사용 교훈**
-
-per-share EV·FCF로 dilution을 추적한다.
-
-### C5. Chapter 11 downside도 breakeven — 미검증
-
-**원문 주장**
-
-zero bond recovery에서도 coupon+short가 원금을 메운다.
-
-**경제적 메커니즘**
-
-cross-capital-structure hedge가 tail loss를 상쇄한다.
-
-**T0 근거**
-
-원문 payoff table.
-
-**숨은 가정**
-
-coupon 4년 수령·short 100주 유지가 동시에 가능하다.
-
-**사전 반증조건**
-
-조기 default·coupon stop이면 반증.
-
-**실제 결과**
-
-Chapter 11은 발생하지 않아 stress case 자체는 시험되지 않았다.
-
-**정량 gap**
-
-모델 robustness 미검증.
-
-**분석 오류 또는 제한**
-
-default timing을 YE08로 고정했다.
-
-**재사용 교훈**
-
-distress payoff는 default date별로 만든다.
-
-### C6. maturity면 큰 absolute profit — 부분 성공
-
-**원문 주장**
-
-common flat이면 bond+coupon에서 +715다.
-
-**경제적 메커니즘**
-
-bond discount와 carry가 pair 수익의 주축이다.
-
-**T0 근거**
-
-원문 base payoff.
-
-**숨은 가정**
-
-full coupon·par payment·low borrow cost.
-
-**사전 반증조건**
-
-discount tender·비싼 borrow면 수익 감소.
-
-**실제 결과**
-
-notes survival은 확인되나 tender/exchange path가 달랐다.
-
-**정량 gap**
-
-exact +715 미확인.
-
-**분석 오류 또는 제한**
-
-corporate actions를 단순 maturity로 처리했다.
-
-**재사용 교훈**
-
-tender consideration을 실제 cash flow로 대체한다.
-
----
-
-## 4. 당시 Valuation과 Payoff Structure
-
-원문 stress case는 YE2008 Chapter 11에서 bond -585, coupon +240, common short +345로 breakeven이다. maturity·common flat이면 +715, maturity·common 급등은 cheap call로 cap을 씌워 +310에서 call cost 25~50을 뺀다고 했다. 이는 borrow fee·margin·tax·conversion adjustment 전 payoff다.
-
-### 시나리오 분석
-
-| 시나리오 | 핵심 가정 | 기대 payoff | 실제 대조 |
-|---|---|---|---|
-| Bear | YE08 Ch11·sub recovery 0 | 원문 거의 breakeven | bankruptcy 미발생 |
-| Base | bond maturity·common flat/약세 | +715 전 비용 | principal survival·dilution |
-| Bull risk | common 급등 | call hedge 후 +310 전 비용 | 경로자료 없음 |
-
-### 핵심 수치
-
-| 지표 | T0 | 기대 | 실제 | 판정 |
-|---|---|---|---|---|
-| Convert price | <60 | par+coupon | 매입·교환·잔액 par 상환 | 성공 |
-| Current yield | 10%+ | 지속 | coupon path issue별 상이 | 부분 |
-| Common hedge | 100 shares/bond | downside 상쇄 | exact cover 없음 | 미검증 |
-| Diluted shares | 700m+ vs 360m | common 압박 | debt-for-equity 지속 | 성공 |
-| 2010 잔액 | 6% notes | 지급 | 약 $111m 만기상환 | 성공 |
-
-### 촉매와 시간
-
-판정 horizon은 **2009~2010 bond maturity**다. 이후 사건은 장기 가설 검증에는 쓰되 원 horizon의 실현수익률을 대체하지 않는다.
-
----
-
-## 5. 실제로 무슨 일이 일어났는가 — 사후 타임라인
-
-| 날짜 | 사건 | 논지에 미친 의미 |
-|---|---|---|
-| 2004-12-30 | VIC convert/common pair | bond <60·common short |
-| 2008 | 6% converts 일부 매입 | discount exit 가능 |
-| 2009 | 추가 매입 | principal 축소 |
-| 2009 | 일부 새 7% convert로 교환 | cash-flow path 변경 |
-| 2010 | 잔여 약 $111m 만기상환 | bond survival |
-| 2011 | reverse split | 누적 dilution/가격 흔적 |
-
-### 실제 사업·자본구조 추이
-
-2008년 6% converts due 2009 약 $39m과 due 2010 약 $32m을 매입했고, 2009년에는 각각 약 $126m·$55m을 더 매입했다. 2010 issue 약 $142m 등은 새 7% converts $200m와 cash $78m으로 교환됐고, 2010년 남은 6% converts 약 $111m은 만기에 상환됐다. 회사는 지속적으로 debt-for-equity를 사용해 common dilution thesis도 확인했다.
-
----
-
-## 6. 실제 투자결과 — 가격 경로와 실현 가능성
-
-bond coupon·principal survival과 희석 방향은 확인된다. 하지만 정확한 issue, short entry·cover, borrow fee, call 수량·만기, tender 선택, exchange consideration이 없어 pair의 realized IRR·MFE·MAE는 계산하지 않는다.
-
-가격 series가 없으면 수익률·MFE·MAE를 추정하지 않는다. Bond·pair는 exact issue, coupon, exchange, short borrow와 cash-flow date가 있어야 IRR을 계산한다.
-
----
-
-## 7. Claim별 사후 판정
-
-| Claim | 내용 | Weight | 판정 | 핵심 gap |
-|---|---|---:|---|---|
-| C1 | 6% converts below 60은 싸다 | 20% | 성공 | principal survival 확인. |
-| C2 | common short가 bankruptcy loss를 상쇄 | 18% | 방향 성공·수치 미검증 | 정확한 short gain 미복원. |
-| C3 | cheap call이 upside tail을 막음 | 18% | 미검증 | hedge effectiveness 미검증. |
-| C4 | dilution이 common upside를 제한 | 16% | 성공 | 메커니즘 확인. |
-| C5 | Chapter 11 downside도 breakeven | 16% | 미검증 | 모델 robustness 미검증. |
-| C6 | maturity면 큰 absolute profit | 12% | 부분 성공 | exact +715 미확인. |
-
----
-
-## 8. 무엇이 실제 수익 또는 손실을 만들었는가
-
-수익은 60 아래 bond의 coupon·pull-to-par, company survival, refinancing과 common dilution/약세에서 나왔을 가능성이 크다. 핵심은 enterprise direction을 맞히는 것이 아니라 같은 enterprise 안에서 더 싼 claim을 사고 비싼 residual을 판 것이다.
-
-### Counterfactual
-
-common이 급등하고 bond가 강제교환되며 short borrow가 회수됐다면 5센트 call만으로 실제 hedge를 유지할 수 있었는가?
-
----
-
-## 9. 분석 오류 유형과 최초 경고
-
-payoff table은 훌륭하지만 dynamic delta·borrow·tender path와 subordinated recovery timing을 정적으로 처리했다.
-
-### 최초로 관찰 가능했던 경고신호
-
-short borrow recall, conversion ratio 조정, coupon blockage 중 하나라도 발생하면 정적 arbitrage가 깨진다. 실제 liability management가 시작된 2008년부터 position-level 재계산이 필요했다.
-
----
-
-## 10. 재사용 가능한 교훈과 다음 분석 체크리스트
-
-### Lesson 1
-
-capital-structure pair는 두 다리의 cash flow와 path dependency를 함께 기록한다.
-
-### Lesson 2
-
-convert hedge는 고정 주식수보다 delta·borrow·corporate action이 중요하다.
-
-### Lesson 3
-
-정확한 issue와 tender 선택이 없으면 realized arbitrage IRR을 만들지 않는다.
-
-### 지금 같은 아이디어를 다시 본다면
-
-- exact note tranche
-- conversion ratio
-- short borrow·fee
-- coupon dates
-- call expiry·strike
-- tender/exchange election
-- margin requirements
-
----
-
-## 11. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Business thesis | 생존 성공 |
-| Valuation thesis | bond/common 상대가치 적중 |
-| Catalyst thesis | liability management |
-| Timing / path | 경로 복잡·대체로 성공 |
-| Security selection | 우수 |
-| Thesis score | 8.0/10 |
-| Process score | 8.5/10 |
-| 종합 | **성공 가능성 높음 — principal survival·dilution은 적중, exact pair IRR은 미검증** |
-
-### 한 문장 교훈
-
-> capital-structure pair는 두 다리의 cash flow와 path dependency를 함께 기록한다.
-
----
-
-## 12. Sources / Validation Notes
-
-1. [VIC original idea](https://www.valueinvestorsclub.com/idea/Level_3/2370352061) — Value Investors Club / source SQL, 2004-12-30. T0 원문, 작성자, raw 방향, valuation·catalyst 수치의 기준.
-2. [Level 3 2002 Form 10-K/A](https://www.sec.gov/Archives/edgar/data/794323/000104746903013081/a2108070z10-ka.htm) — SEC / Level 3, 2003-04. 2001~02 liquidity, debt repurchase와 junior convert financing 검증.
-3. [Level 3 2004 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000104746905006668/a2153221z10-k.htm) — SEC / Level 3, 2005-03. $1.125bn secured facility 전액상환과 2008 notes 할인매입 검증.
-4. [Level 3 2007 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000104746908002075/a2182924z10-k.htm) — SEC / Level 3, 2008-02. 인수통합, debt/equity financing, 2008 cash consumption 전망 검증.
-5. [Level 3 2011 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000079432312000003/lvlt-123111_10k.htm) — SEC / Level 3, 2012-02. Global Crossing 종결, $958m adjusted EBITDA, $716m interest, 1-for-15 reverse split 검증.
-6. [Global Crossing acquisition announcement](https://www.sec.gov/Archives/edgar/data/794323/000119312511093638/dex991.htm) — SEC / Level 3, 2011-04-11. pro-forma revenue·EBITDA와 synergy 기대 검증.
-7. [Level 3 2014 proxy](https://www.sec.gov/Archives/edgar/data/794323/000104746915003240/a2223988zdef14a.htm) — SEC / Level 3, 2015-04. 2014 sustainable FCF $325m과 2013 대비 $372m 개선 검증.
-8. [Level 3 2015 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000079432316000025/lvlt-123115_10k.htm) — SEC / Level 3, 2016-02. 2015 FCF $626m과 성숙기 cash conversion 검증.
-9. [Level 3 2016 Form 10-K](https://www.sec.gov/Archives/edgar/data/794323/000079432317000002/lvlt-123116_10k.htm) — SEC / Level 3, 2017-02. 2016 FCF $1.009bn과 merger 전 재무상태 검증.
-10. [CenturyLink / Level 3 merger proxy](https://www.sec.gov/Archives/edgar/data/794323/000119312517040682/d282157ddefm14a.htm) — SEC, 2017-02. $26.50 cash + 1.4286 CTL shares의 계약조건 검증.
-11. [Level 3 merger completion 8-K](https://www.sec.gov/Archives/edgar/data/794323/000119312517329395/d459582d8k.htm) — SEC / Level 3, 2017-11-01. 거래 종결과 실제 consideration 검증.
-12. [CenturyLink 2017 Form 10-K](https://www.sec.gov/Archives/edgar/data/18926/000001892618000012/ctl2017123110k.htm) — SEC / CenturyLink, 2018-02. former LVLT ownership 약 49%와 acquisition accounting 검증.
-13. [CenturyLink FY2018 results and 2019 outlook](https://www.sec.gov/Archives/edgar/data/18926/000001892619000003/ctl4q20188-kexhibit991.htm) — SEC / CenturyLink, 2019-02. 2019 FCF guidance와 dividend reset 검증.
-14. [Lumen Q3 2022 results](https://ir.lumen.com/news/news-details/2022/Lumen-Technologies-reports-third-quarter-2022-results/default.aspx) — Lumen Technologies, 2022-11-02. common dividend elimination과 capital-allocation 전환 검증.
-
-### 데이터 품질
-
-- T0 원문·metadata: **A/B** — source SQL과 공개 VIC URL을 기준으로 했다. 공개 URL이 없는 글도 source DB 본문은 보존돼 있다.
-- 사업·거래·자본구조: **A** — SEC·회사 1차자료를 우선했다.
-- 가격·수익률: **C 또는 미검증** — 원 DB에 performance row가 없어 원문 회고·공시가격만 제한적으로 썼다.
-- raw SQL direction은 **Short**, 실제 research direction은 위 snapshot의 매수·pair 방향이다. raw 값을 덮어쓰지 않았다.
+**자료 한계:** 인계 원문, 기존 분석 및 조사 메모를 활용했다. 외부 출처를 독립 재열람하지 않았다. 채권별 실현수익률과 실제 공매도 및 옵션 매매 내역, 대차료는 미확인이다. 2008년 매입 수치 중복과 개별 공개매수 조건은 재검증이 필요하다.
