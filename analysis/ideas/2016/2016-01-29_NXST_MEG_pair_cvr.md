@@ -1,340 +1,175 @@
-# Media General / Nexstar (MEG–NXST) — 2016-01-29 VIC Pair / CVR Trade
+# Media General / Nexstar (MEG–NXST) — 2016-01-29 페어·CVR 투자 아이디어
 
-> **Idea unit:** 2016-01-29 Media General merger consideration에서 spectrum auction CVR만 최대한 분리해 산 event-driven trade다.  
-> 이 아이디어는 Nexstar common equity Long이 아니라 **MEG Long + 계약상 지급되는 0.1249 NXST를 Short hedge하여 CVR/stub를 격리**하는 구조다.
+**판정:** 거래 구조 성공 / CVR 가치 추정 과대. 작성자 jdr907. 단, 추가 조사에서는 가치 과대평가의 정도와 지급 지연에 관한 기존 판정에 재검토가 필요하다.
 
----
+**아이디어 유형:** 특수상황형 — 합병 차익거래에 포함된 조건부 지급권(CVR)을 분리하여 매수하는 거래. Nexstar 보통주 매수 아이디어가 아니다.
 
-## 0. Idea Snapshot
+## 1. 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 관련 회사 | Media General / Nexstar Broadcasting Group |
-| VIC 게시일 | 2016-01-29 |
-| Idea ID | `924b250f-5703-4a82-8537-fac2a187abd1` |
-| 작성자 | jdr907 |
-| Raw SQL flag | Short |
-| Research direction | **Pair / Event-driven** |
-| Security | Long MEG common + Short 0.1249 NXST per MEG share |
-| 거래대가 | $10.55 cash + 0.1249 NXST + spectrum auction CVR |
-| 원문 내재 CVR 가치 | 시장 약 $0.85 |
-| 원문 기대 CVR | base $2~3, upside 최대 약 $4 |
-| 실제 핵심 | spectrum gross proceeds $478.6m; initial CVR payment $258.6m; 2017YE remaining liability $12.4m |
-| 최종 판정 | **Trade structure 성공 / CVR 가치 추정 과대** |
-| 데이터 검증 기준일 | 2026-09-09 |
+**무엇을 샀나:** Media General(MEG) 보통주 1주를 사고 Nexstar(NXST) 보통주 0.1249주를 공매도한다. 합병대가가 MEG 1주당 현금 $10.55, NXST 0.1249주와 방송 주파수 경매 수익에 연동되는 CVR 1개였기 때문이다. SQL 원방향 Short는 보존하되 실제 경제적 방향은 Pair/Event-driven으로 교정한다.
 
----
+**돈이 나오는 곳:** 합병으로 받을 NXST 주식을 미리 공매도하여 NXST 가격변동을 상당 부분 상쇄하고, 계약상 추가 현금 지급권을 낮은 비용으로 확보한다. 주파수 경매에 성공하고 공제 후 순수익이 지급되면 이 권리의 가격과 지급액 사이의 차이가 투자이익이 된다.
 
-## 1. 이 거래는 정확히 무엇인가
+**투자 논지**
 
-## 1.1 일반 주식투자와 다른 이유
+1. 현금과 주식 대가만으로 MEG 가격을 대부분 설명할 수 있어 CVR이 매우 저렴하다고 보았다. 원문은 합병대가에 6% 할인율을 가정하면 내재 CVR이 약 $0.85라고 추산했다.
+2. MEG가 보유한 일부 주파수의 경매 시작가격이 방송국의 기존 영업가치보다 높았다. 작성자는 실제 낙찰가격이 시작가격보다 크게 낮을 수 있음을 인정하면서도 CVR당 $2~3, 최대 약 $4를 기대했다.
+3. 계약상 지급될 NXST 주식과 동일한 비율을 공매도하면 합병이 완료될 때 주식을 인도해 헤지를 청산할 수 있다.
+4. 규제 승인 및 인수금융이 가능하다고 보았다. FCC 경매가 거래 일정의 핵심 제약이었다.
+5. 실제 지급까지 약 8~10개월, 보수적으로 1년을 가정했다. 원문의 예상 수익률은 CVR $2이면 20%, $3이면 30%였다.
+6. 경매가 실패해 CVR이 무가치하더라도 합병이 완료되면 현금 및 주식 대가가 남는다고 보았다. 다만 합병 자체가 실패하면 손실이 생길 수 있다고 인정했다.
 
-2016년 Nexstar는 Media General을 인수하기로 했다. MEG 주주가 받는 가치는 세 조각이었다.
+**제안 기간의 성과:** 1년 내 지급 전망은 실패했다. 2017년 1월 17일 합병은 종결됐으나 첫 CVR 지급은 2017년 8월 28일, 게시 약 19개월 뒤였다. 추가 정산은 2022년 5월까지 지연됐다.[3][4][5] 정확한 매수·공매도 체결가, 차입료, 배당 및 최종 권리 수가 없어 실현수익률은 확인하지 못했다.
 
-1. **현금 $10.55**
-2. **Nexstar 주식 0.1249주**
-3. **FCC incentive spectrum auction 결과에 연동되는 CVR**
+**왜 그렇게 됐나:** 주파수 경매 총수입 $4억7,860만은 높은 자산가치에 대한 판단을 뒷받침했다. 그러나 초기 분배액은 $2억5,865만 수준이었고 세금·공제 및 유보금이 존재했다. 추가 조사에서 초기 지급액을 2016년 5월 보통주 수로 나누면 약 $1.97로, 기존 분석이 시사한 큰 과대평가보다는 원문 기대범위 하단에 가깝다. 실제 권리 수가 달라 정확한 주당 지급액은 아니다.
 
-원 아이디어는 Nexstar 사업 자체의 주가 상승에 베팅하는 것이 아니라, MEG 주가 속에 암묵적으로 싸게 거래되는 **CVR의 기대가치**를 사려는 특수상황이었다.
+**기억할 교훈:** 기초자산의 가치와 내 증권에 계약상 귀속되는 금액을 분리한다. 지급액만큼 지급시기와 헤지 비용도 중요하다.
 
-따라서 경제적 payoff는:
+## 2. 회사와 당시 상황
 
-**MEG 매수가격  
-- 확정 현금 $10.55  
-- 0.1249 × NXST 주가노출  
-= 시장이 CVR + deal risk에 붙인 가격**
+### 회사 소개
 
-으로 볼 수 있다.
+Nexstar와 Media General은 미국 지역 TV 방송국 사업자였다. 지역 광고와 정치광고, 유료방송 사업자로부터 받는 재송신료가 수입원이었다. 방송국의 송출에 쓰이는 전파 주파수는 제한된 자원이다. FCC 인센티브 경매에서는 방송사가 주파수 사용권을 반환하거나 다른 대역으로 옮기는 대가를 받고 이동통신 사업자가 해당 대역을 확보할 수 있었다.
 
-0.1249 NXST를 Short하면 fundamental NXST beta의 상당 부분이 제거된다.
+CVR(Contingent Value Right)은 특정 사건의 결과에 따라 추가 현금을 받을 권리다. 이번 경우에는 방송국을 계속 운영해 얻는 이익이나 Nexstar 주가가 아니라 Media General의 주파수 처분으로 생긴 계약상 순수익을 청구하는 권리였다.
 
-## 1.2 CVR이란 무엇인가
+### 당시 상황
 
-CVR(Contingent Value Right)은 특정 사건 결과에 따라 추가 현금을 받을 권리다. 여기서는 Media General 방송국이 FCC spectrum auction에 참여해 얻는 순수익 일부가 주주에게 돌아오는 구조였다.
+2016년 1월 27일 Nexstar와 Media General은 확정 합병계약을 체결했다. 발표상 거래규모는 $46억이었으며 현금 $10.55와 주식 0.1249주에 CVR을 더하는 조건이었다.[1] 기존 Meredith 거래를 해지하는 과정에서 MEG는 $6,000만을 지급했다.[2] 합병에 실패할 경우에는 계약상 해지수수료가 존재했지만 그것이 주주 개인의 손실을 보상하는 것은 아니었다.
 
-중요한 점은 **auction gross proceeds = CVR payout**이 아니라는 것이다.
+2016년 1월 26일 종가는 NXST $49.14, MEG $16.13이었다. 이때 확정 대가의 표시가격은 $16.69다.[2] 게시일인 1월 29일의 정확한 가격은 확인하지 못했다. 따라서 이 숫자와 원문이 언급한 $0.10 스프레드 및 6% 할인 가정을 같은 날짜의 실제 체결가로 섞어서는 안 된다.
 
-실제 waterfall은 대략:
+MEG의 2015년 매출은 $13.05억, 순손실은 $3,946만, 장기부채는 $22.36억이었다. Nexstar 매출은 $8.96억이었다.[2] 이 사업가치는 합병이 깨졌을 때 MEG에 남는 독립기업 가치와 NXST 공매도의 손실 가능성을 판단하는 데 중요하다. 정상적으로 합병된다면 이번 거래에서 두 기업의 영업실적을 직접 매수하는 것이 목적은 아니다.
 
-**Gross spectrum auction proceeds  
-- 세금  
-- repacking/channel-sharing 비용  
-- transaction/administrative costs  
-- 계약상 공제항목  
-- 기타 holdback  
-= CVR holders에게 분배 가능한 금액**
+작성자는 합산 방송국 171개, 100개 시장, 미국 인구의 약 39% 도달을 근거로 규제승인이 가능하다고 봤다. 그러나 개별 시장의 방송국 중복과 자산매각도 심사 대상이었다. 실제로 2016년 9월 DOJ는 방송국 7개 매각을 조건으로 승인했다는 자료가 있다.[6]
 
-이다.
+## 3. 투자 아이디어
 
-## 1.3 거래의 단위경제성
+### 어떤 유형의 아이디어인가
 
-이 아이디어의 단위는 ‘방송국 1개’가 아니라 **MEG 1주가 갖는 CVR claim**이다.
+합병대가의 세 조각 가운데 CVR의 경제적 가치만 최대한 분리하는 특수상황 거래다. 주식을 장기 보유해 이익 성장이나 PER 상승을 기다리는 것과 달리 합병 종결과 주파수 경매, 현금 분배라는 구체적인 사건이 수익을 결정한다.
 
-따라서 필요한 계산은:
+다만 확정 현금과 주식 대가 역시 합병 종결을 조건으로 한다. CVR을 싸게 산다는 논지가 맞아도 거래가 깨지거나 공매도 차입이 불가능해지면 원래 기대한 수익을 얻지 못할 수 있다.
 
-**Expected CVR/share  
-= Σ(auction outcome별 확률 × net distributable proceeds) / eligible shares**
+### 왜 기회로 봤나
 
-이다.
+주파수는 방송국의 영업가치와 별도의 경제적 가치를 가질 수 있었다. 원문은 샌프란시스코 KRON의 경매 시작가 $3.95억과 회사가 추산한 방송 현금흐름 기준 가치 $5,300만을 비교했다. Hartford WCTX 역시 시작가 $3.95억에 비해 영업가치는 $2,600만으로 제시됐다.
 
-방송국 가치가 높다는 주장과 CVR holder payout이 높다는 주장은 다르다. 법적 waterfall을 통과해 실제 권리자에게 돈이 와야 한다.
+경매 시작가격은 하락식 경매의 출발점에 불과하므로 실제 낙찰대금은 아니다. 작성자도 이를 인정했다. 그러나 시작가격의 일부만 실현돼도 상당한 추가 지급액이 가능하다고 판단했다.
 
----
+### 돈을 벌 논리
 
-## 2. 당시 상황과 시장의 가격
+MEG 매수가격에서 현금 $10.55 및 0.1249 NXST의 시장가치를 차감하면 남는 금액은 CVR과 합병 실패 위험 등의 가격이다. 실제 현금 차입 및 공매도 수익금 사용 가능성을 고려한 뒤 CVR의 예상 지급액이 이 가격과 보유 비용을 초과하면 투자이익이 난다.
 
-## 2.1 게시 당시 상황
+주파수 경매 순수익은 FCC 지급금에서 거래비용, 폐국에 따른 방송현금흐름의 계약상 공제, 세금 등을 빼는 구조다. 따라서 총 경매수입이 그대로 권리자에게 돌아오지는 않는다. 원문 자체도 이 공제 항목과 40% 세율 가정을 언급했다. 공제의 존재를 아예 누락했다는 사후 설명은 원문과 맞지 않는다.
 
-2016-01-27 Nexstar와 Media General은 거래조건에 합의했다. 시장은 cash와 NXST stock consideration은 비교적 쉽게 가격에 넣을 수 있었지만 FCC incentive auction의 결과는 불확실했다.
+### 작성자의 계산
 
-이 때문에 CVR에는:
+원문 내재 CVR $0.85는 합병대가에 6% 할인을 가정한 추정치다. 직접 거래되는 독립 CVR의 관찰가격이 아니다. 합병대가와 MEG 주가의 표면적인 차이가 거의 없다는 설명과도 구분해야 한다.
 
-- 어떤 station이 auction에 들어가는지
-- spectrum clearing price
-- 세금·비용
-- closing timing
-- 거래 실패 가능성
+MEG 경영진의 이전 자료상 세후 주파수 가치는 주당 $2.07~4.29였고 원문은 $2~3을 기본으로 봤다. 이후 공시에는 RBC의 평가 가정 $3.09, Meredith의 추정 $1.50, Nexstar FY2016 10-K의 추정 $1.70~2.10이 나온다.[2][3] 서로 다른 시점과 방법의 수치다.
 
-이 한꺼번에 할인돼 있었다.
+작성자가 제시한 20~30% 수익률은 단순히 $2 또는 $3을 $0.85로 나눈 수익률이 아니다. 약 $10 안팎의 헤지 후 투자금과 1년의 보유기간을 전제로 한 계산이다. 공매도 대금 사용에 제약이 있거나 추가 증거금이 필요하면 실제 투자자본 대비 수익률은 달라진다.
 
-## 2.2 시장이 암묵적으로 넣은 CVR
+### 촉매
 
-원문은 MEG 가격에서 현금과 0.1249 NXST를 빼면 CVR 가치가 약 $0.85 정도밖에 반영되지 않았다고 보았다.
+FCC 경매 개시 및 낙찰, 규제기관 승인, 합병 종결, 주파수 매각대금 수령과 CVR 지급이 차례대로 필요한 촉매였다.
 
-원 저자는 보유 spectrum의 경제적 가치가 더 높아 **$2~3 base, 최대 약 $4**까지 가능하다고 추정했다.
+### 작성자가 인정한 위험
 
-핵심 비대칭은:
+경매가 실패할 위험, 규제기관이 합병을 차단할 위험, 부채시장의 악화로 인수가 무산될 위험 및 지급 지연을 인정했다. 그러나 CVR만 무가치해지는 상황과 합병 자체의 실패는 다른 위험이다. 전자는 합병이 완료된다면 확정대가가 남지만 후자는 MEG와 NXST의 가격이 서로 분리되어 양쪽 포지션에서 손실이 발생할 수 있다.
 
-**시장 implied CVR 약 $0.85 vs 원문 expected CVR $2~3+**
+### 글이 전제한 것
 
-였다.
+합병 조건 및 헤지 비율이 바뀌지 않고 NXST를 안정적인 비용으로 빌릴 수 있어야 한다. 주파수 경매에서 발생한 수입을 권리자에게 지급할 수 있도록 계약상 공제가 충분히 작아야 하고, 지급이 지나치게 늦어지지 않아야 한다. 공매도에 따른 배당금 지급, 차입료, 담보 및 자금조달비용도 고려해야 한다.
 
----
+## 4. 투자 성과
 
-## 3. 원문 투자논지 지도
+### 기간별 수익률
 
-| Claim | 원문 주장 | 작동 메커니즘 | 숨은 가정 | 사전 반증조건 |
-|---|---|---|---|---|
-| C1 | MEG에 CVR이 싸게 내재돼 있다 | cash/stock을 hedge하면 contingent claim만 남음 | hedge basis가 계약과 잘 맞음 | deal spread/CVR implied value 급상승 |
-| C2 | spectrum gross value가 높다 | scarce broadcast spectrum → auction bids | auction clearing price 충분 | auction demand/price 하락 |
-| C3 | CVR holder가 gross value 상당 부분을 받는다 | auction proceeds → contract waterfall → payout | 세금/비용/holdback 낮음 | net/gross conversion 급락 |
-| C4 | NXST hedge로 business beta를 제거할 수 있다 | 0.1249 ratio short | ratio/borrow/closing terms 안정 | borrow squeeze 또는 terms 변경 |
-| C5 | 거래가 예정대로 닫힌다 | regulatory approval → CVR 발행 | FCC/DOJ 승인 가능 | closing probability 급락 |
-| C6 | duration이 감당 가능하다 | event calendar가 가치실현 시점 제한 | auction/settlement 지연 제한 | 수년 지연 + carry 증가 |
+MEG 1주 매수와 NXST 0.1249주 공매도의 정확한 체결가 및 비용 자료가 없어 1개월·6개월·1년·3년·5년 수익률은 미확인이다. NXST 보통주의 단독 수익률을 대신 사용하지 않는다.
 
-## C1. 시장이 CVR을 지나치게 싸게 평가한다
+초기 CVR 지급액 약 $2억5,865만을 2016년 5월 MEG 보통주 131,122,272주로 단순 나누면 약 $1.97이다. 최종 총 지급대상액 $273,116,060을 같은 분모로 나누면 약 $2.08이다.[2][5] 이 계산은 옵션 관련 CVR과 실제 종결시 발행된 권리 수를 반영하지 않았으므로 정확한 권리당 지급액이 아니다. 원문의 $0.85는 실제 매입가가 아닌 할인율 가정에 따른 내재가격이므로 이 둘을 비교해 실현 투자수익률을 확정할 수도 없다.
 
-**원문 주장**  
-MEG 주가에서 확정 cash와 NXST stock value를 제거하면 CVR이 약 $0.85에 거래되고 있는데 내재 spectrum value를 감안하면 너무 낮다는 주장이다.
+### 최고점과 최저점
 
-**경제적 메커니즘**  
-합병 consideration의 다른 조각을 hedge하면 남는 payoff가 CVR에 가까워진다. 실제 payout이 implied price보다 크면 event return이 발생한다.
+NXST는 2016년 1분기 $34.65~58.46, 4분기 $47.00~67.20에서 거래됐다.[3] 그러나 MEG 가격과 헤지를 합산한 손익 경로가 없으므로 페어 거래의 최고·최저 수익률과 증거금 부담은 확인하지 못했다.
 
-**숨은 가정**  
-MEG의 잔여 deal risk와 NXST hedge basis가 작아야 한다.
+### 목표 달성 여부
 
-**실제**  
-CVR은 실제로 양(+)의 payout을 냈다.
+합병과 경매, 양의 CVR 지급은 성공했다. 1년 이내 지급과 20~30%의 연환산 수익률 달성은 확인되지 않았다. 최초 지급이 약 19개월 뒤였고 추가 지급은 2022년이므로 원문과 동일한 현금 지급액을 가정해도 시간 때문에 연환산 수익률은 낮아진다.
 
-**판정: 적중**
+## 5. 실제로 벌어진 일
 
-## C2. Spectrum auction proceeds는 충분히 크다
+- 2016년 1월 27일: 합병 발표.[1]
+- 2016년 1월 29일: 페어 투자 제안.
+- 2016년 3월 29일: FCC 인센티브 경매 개시.[3]
+- 2016년 6월 8일: 양사 주주 합병 승인.[7]
+- 2016년 9월: DOJ 조건부 승인.[6]
+- 2017년 1월 11일: FCC 승인 보도. 1월 17일 합병 종결, CVR 발행.[4]
+- 2017년 3월 30일: 경매 입찰 종료. 4월 13일 공식 결과 발표. 순방향 경매 총수입 약 $198억, 방송사 지급액 약 $100.5억이었다.[8]
+- 2017년 7월 21일: Nexstar가 Media General 주파수 처분 총수입 $478.6m을 수령했다.[4]
+- 2017년 8월 21일: 분배통지서 요약상 총수입 $478,608,583, 분배액 $272,260,225, 유보금 $13,613,011, 초기 지급예정액 $258,647,214였다.[9]
+- 2017년 8월 28일: 초기 지급 완료. 2017년 말까지 경매 관련 세금 $180.9m 납부.[4] 세금과 계약 공제액의 정확한 대응관계는 미확인이다.
+- 2022년 5월 18일: 추가 정산금 $13,936,030 지급. 총 지급대상액은 $273,116,060이었다.[5] 이전 지급액은 해당 공시상 $258,646,819로 2017년 통지서와 소액 차이가 난다. 기존 분석의 2017년 말 잔여부채 $12.4m은 독립 확인하지 못했다.
 
-Nexstar는 Media General 관련 spectrum auction gross proceeds를 약 $479m으로 추정했고 실제 2017년 gross proceeds는 $478.6m이었다.
+## 6. 왜 성공 또는 실패했나
 
-**판정: 매우 적중**
+**저렴한 CVR 확보 논지: 맞음.** 실제 상당한 추가 지급액이 발생했다. 다만 $0.85는 할인율에 의존한 추정이므로 정확한 매입비용과 실현수익률은 미검증이다.
 
-## C3. Gross proceeds가 CVR holders에게 거의 그대로 전달된다
+**주파수 자산가치 논지: 매우 적중.** 실제 총수입 $478.6m은 주파수의 높은 경제적 가치를 확인해 준다.
 
-여기가 가장 중요한 오류였다. 실제 initial CVR payment는 $258.6m이고 2017년 말 remaining liability는 $12.4m이었다. Gross $478.6m과 상당한 차이가 난다.
+**총수입에서 권리자 분배액으로 전환되는 논지: 기존 판정 실패.** 초기 분배는 총수입의 약 54%, 유보금을 포함한 분배예정액은 약 57%였다. 그러나 원문은 거래비용, 폐국 가치 공제 및 세금의 존재를 명시했다. 초기 지급 추정 약 $1.97과 최종 지급 추정 약 $2.08은 원문 기본범위 $2~3의 하단에 가깝다. 기존의 큰 가치평가 실패 판정은 재검토가 필요하다. 정확한 권리 수 및 계약 정의는 여전히 미확인이다.
 
-즉 원문은 **asset value**는 잘 맞혔지만 **claim value**를 과대평가했다.
+**헤지 구조 논지: 맞음.** 합병계약상의 교환비율을 이용해 NXST 가격노출을 줄이는 구조는 타당했다. 실제 헤지 비용과 손익은 확인하지 못했다.
 
-**판정: 실패 / 핵심 valuation error**
+**거래 종결 논지: 맞음.** 2017년 1월 합병이 완료됐다.
 
-## C4. 0.1249 NXST Short로 beta를 제거한다
+**지급기간 논지: 기존 판정 대체로 적중, 검토 필요.** 경매와 초기 지급은 2017년에 이루어졌지만 원문의 8~12개월 전망을 넘겼다. 특히 유보금 최종 정산은 2022년까지 지연됐다. 사건 실현과 투자기간 적중을 별도로 평가해야 한다.
 
-거래조건에 명시된 stock ratio만큼 hedge하는 방식은 특수상황의 핵심 장점이었다. NXST가 크게 움직여도 CVR thesis의 상대적 순도가 높아진다.
+## 7. 처음부터 다시 분석한다면
 
-다만 borrow fee, dividend, hedge rebalance, closing timing은 실제 realized return에서 차감해야 한다.
+경매 시작가가 아니라 실제 낙찰가능액의 확률분포를 추정한다. 그 다음 계약서의 공제·세금·유보 조항을 항목별로 적용하고 옵션을 포함한 적격 권리 수로 나눈다. 총수입과 청구권 가치를 혼동하지 않도록 한다.
 
-**판정: 적중**
+합병 성공·실패, 낮은 경매가, 차입료 상승, 지급 지연을 각각 시나리오로 두고 실제 자금이 들어오고 나가는 날짜별로 연환산 수익률을 계산한다. 공매도 수익금을 사용할 수 없는 상황과 추가 담보 요구도 포함한다.
 
-## C5. 거래는 닫힌다
+최초 반증 신호는 거래 당시 계약의 공제 정의와 FCC 일정 변경이다. 2017년 초기 지급이 예상보다 늦어지고 유보금이 남았을 때에는 남은 권리의 가치와 회수기간을 다시 계산해야 했다.
 
-거래는 2017-01-17 종결됐다.
+## 8. 비슷한 사례와 재사용할 교훈
 
-**판정: 적중**
+기존 분석에 적힌 사례 없음.
 
-## C6. 이벤트 시간이 가치를 잠그지 않는다
+- 기초자산의 가치와 법률상 지급받을 순수익을 분리한다.
+- 표면 스프레드, 합병실패 위험, 내재 CVR 가격을 구분한다.
+- 배당과 주식 차입료, 증거금, 지급시기를 반영한다.
+- 최초 분배와 최종 정산을 구분하고 정확한 권리 수를 확인한다.
 
-거래종결 → spectrum proceeds 수령 → initial CVR payout이 2017년에 이어졌다. duration은 존재했지만 무한정 늘어지지 않았다.
+## 9. 최종 판단
 
-**판정: 대체로 적중**
+거래구조 선택과 합병·경매의 성공이라는 기존 판정은 유지한다. 다만 원문의 가치 과대평가 정도는 추가 공시로 볼 때 기존 평가보다 작을 수 있고, 지급기간은 반대로 더 큰 약점이었다.
 
----
+검토 필요: 정확한 CVR당 초기·최종 지급액, 합병 당시 적격 권리 수, MEG 및 NXST 체결가와 차입 비용을 확보하여 가치평가 및 기간 판정을 재검토한다. 기존 최종 판정은 이 자료가 확보될 때까지 보존한다.
 
-## 4. Valuation과 Legal Waterfall
+## 근거 자료
 
-## 4.1 원문 방식
+[1] 합병 발표 — https://www.nexstar.tv/nexstar-broadcasting-group-enters-into-definitive-agreement-to-acquire-media-general-for-4-6-billion-in-accretive-cash-and-stock-transaction/
 
-원문은 대략:
+[2] 합병 424B3 — https://www.sec.gov/Archives/edgar/data/0001142417/000119312516582336/d119732d424b3.htm
 
-**MEG price - $10.55 cash - 0.1249×NXST = implied CVR**
+[3] FY2016 10-K — https://www.sec.gov/Archives/edgar/data/1142417/000156459017002905/nxst-10k_20161231.htm
 
-을 통해 약 $0.85를 도출했다.
+[4] FY2017 10-K — https://www.sec.gov/Archives/edgar/data/0001142417/000156459018003921/nxst-10k_20171231.htm
 
-그리고 spectrum 가치를 station별로 추정해 $2~3 base case를 제시했다.
+[5] 2022 CVR 정산 8-K 부속서 — https://www.sec.gov/Archives/edgar/data/1142417/000095017022007422/nxst-ex99_1.htm
 
-## 4.2 더 나은 방식
+[6] DOJ 조건부 승인 보도 — https://rbr.com/nexstar-meg/
 
-이 거래는 반드시 두 단계를 분리해야 한다.
+[7] 주주 승인 — https://www.nexstar.tv/shareholders-of-nexstar-broadcasting-and-media-general-vote-to-approve-nexstars-acquisition-of-media-general/
 
-### Step 1 — Asset value
-**각 station spectrum × auction clearing value = gross proceeds**
+[8] 경매 결과 — https://www.everycrsreport.com/reports/IF10751.html
 
-### Step 2 — Security claim value
-**Gross proceeds  
-- taxes  
-- repack/channel-sharing  
-- transaction/admin  
-- contractual deductions/holdbacks  
-= distributable CVR pool  
-÷ eligible CVRs  
-= CVR per share**
+[9] 2017 CVR 분배 통지 — https://sec.gov/Archives/edgar/data/1142417/000156459017017917/nxst-8k_20170821.htm
 
-원문은 Step 1은 매우 잘 맞혔고 Step 2를 너무 낙관적으로 봤다.
+VIC 원문 — https://valueinvestorsclub.com/idea/NEXSTAR_BROADCASTING_GROUP_NXST/2939181073
 
-## 4.3 시나리오
-
-| Case | Auction | Net/gross conversion | 결과 |
-|---|---|---|---|
-| Adverse | 낮은 clearing price | 낮음 | implied $0.85 이하 가능 |
-| Base | gross ~$400~500m | 중간 | positive payout, 원문 base보다 낮을 수 있음 |
-| Bull | 높은 spectrum price | 높음 | $2~3+ 가능 |
-
-실제는 **gross proceeds는 Bull에 가까웠지만 net-to-holder conversion은 Base/Adverse에 가까웠다.**
-
-## 4.4 Deal risk와 carry
-
-Event trade의 실제 IRR은 단순 payout spread가 아니라:
-
-**CVR payout + cash consideration + hedge P&L - entry cost - borrow - dividends - financing cost**
-
-를 투자기간으로 연환산해야 한다.
-
-현재 curated DB에는 정확한 MEG T0 price, NXST hedge execution price, borrow/dividend carry가 고정돼 있지 않아 정확 realized IRR은 미기재한다.
-
----
-
-## 5. 실제 Timeline
-
-| 날짜 | 이벤트 | 의미 |
-|---|---|---|
-| 2016-01-27 | 거래조건 합의 | $10.55 + 0.1249 NXST + CVR |
-| 2016-01-29 | VIC pair 게시 | implied CVR discount |
-| 2017-01-17 | Media General close | CVR 발행/거래구조 확정 |
-| 2017-07-21 | spectrum proceeds 수령 | gross $478.6m |
-| 2017-08-28 | initial CVR payment | $258.6m pool |
-| 2017-12-31 | remaining CVR liability | $12.4m |
-
----
-
-## 6. 실제 투자결과
-
-**방향성:** 성공. 시장이 CVR을 0으로 보던 것은 아니었지만, 실제로 추가 지급가치가 존재했다.
-
-**정량 추정:** 원문이 기대한 $2~3 base case보다 실제 holder payout은 낮았다. 따라서 “CVR이 undervalued”는 맞았지만 “얼마나 undervalued인가”는 과장됐다.
-
-정확 realized IRR은 MEG entry, NXST hedge execution, borrow, dividend, final CVR distributions를 한 세트로 맞춘 뒤 계산해야 한다.
-
----
-
-## 7. Claim별 사후 판정
-
-### 맞춘 것
-- CVR이 유의미한 경제적 가치를 가짐
-- spectrum gross proceeds 수준
-- merger closing
-- hedge 구조 자체
-
-### 틀린 것
-- gross spectrum proceeds → CVR payout conversion
-- 세금·비용·contractual deductions의 크기
-
-### 가장 중요한 숨은 가정
-**자산가치가 곧 증권가치로 거의 그대로 이전된다.**
-
-### 최초 경고신호
-CVR agreement의 정의상 deductible/expense/tax 항목을 세부적으로 읽었을 때 gross proceeds와 distributable pool 사이 gap이 클 수 있다는 점.
-
----
-
-## 8. 무엇이 실제 수익과 오차를 만들었는가
-
-수익의 핵심은 방송주 방향성이 아니라 **고정 현금·주식대가를 헤지하고 별도 CVR claim만 남긴 계약 구조**였다. 거래 종결과 spectrum proceeds 발생은 이 구조를 실제 현금가치로 전환했다. 오차는 auction asset의 headline gross value에서 세금·repacking·관리비·holdback을 뺀 **실제 distributable pool**로 내려오는 구간에서 발생했다.
-
-### Counterfactual
-
-Opening bid에 50% haircut, gross proceeds에서 CVR pool로의 conversion에 추가 40% haircut, 18개월 지급지연과 short borrow·배당 carry를 적용해도 내재가 $0.85 대비 충분한 연환산 수익률이 남았는가?
-
----
-
-## 9. 분석 오류 유형과 최초 경고
-
-핵심 오류는 **FCC opening bid → gross auction proceeds → issuer net proceeds → CVR distributable proceeds**를 하나의 가치로 취급한 것이다. 또한 “CVR이 0이어도 downside가 거의 0”이라는 표현은 시간가치, deal break, borrow fee, 배당 mismatch와 hedge execution을 제외했다.
-
-### 최초로 관찰 가능했던 경고신호
-
-CVR agreement의 세금·비용·공제·holdback 정의가 T0의 최초 경고였다. 사후에는 2017년 gross proceeds 약 $478.6m 대비 초기 CVR 지급액 약 $258.6m이 공개되며 gross-to-net haircut이 핵심 변수였음이 확인됐다.
-
----
-
-## 10. 재사용 가능한 교훈과 체크리스트
-
-1. CVR은 underlying asset이 아니라 계약서의 **net distributable claim**으로 가치평가한다.
-2. Exchange ratio hedge는 비율만이 아니라 borrow, 배당, rebalance, closing date를 현금흐름에 넣는다.
-3. Event outcome과 event duration을 분리해 지급지연까지 IRR에 반영한다.
-
-### 지금 같은 아이디어를 다시 본다면
-
-- exchange ratio와 hedge rebalancing
-- deal break·regulatory conditions
-- gross-to-net CVR waterfall
-- 세금·거래비용·escrow·holdback
-- CVR outstanding 수와 지급순위
-- short borrow·배당·지급지연
-- exact execution price와 hedge-adjusted IRR
-
----
-
-## 11. 최종 Scorecard
-
-| 항목 | 판정 |
-|---|---|
-| Asset thesis | **강한 적중** |
-| Legal/waterfall thesis | **실패** |
-| Valuation thesis | **부분 적중** |
-| Deal-closing thesis | **적중** |
-| Hedge/security selection | **강한 적중** |
-| Timing | **대체로 적중** |
-| 최종 투자결과 | **성공, 기대수익 과대** |
-
-### 한 문장 교훈
-
-> **CVR·stub 투자에서는 underlying asset value보다 그 가치가 어떤 법적 waterfall을 거쳐 내 증권에 몇 달러 귀속되는지를 먼저 모델링해야 한다.**
-
----
-
-## 12. Sources / Validation Notes
-
-1. Value Investors Club — 2016-01-29 Media General/Nexstar CVR pair idea.
-2. Nexstar transaction announcement — $10.55 cash + 0.1249 NXST + CVR.
-3. Nexstar 2017 annual report — $478.6m gross spectrum proceeds, $258.6m initial CVR payment, $12.4m remaining liability.
-4. Canonical structured postmortem: `data/curated/batch_044_nexstar_eplus_deep_v7.json`.
-
-## 추가 정밀화 필요
-- 2016-01-29 MEG와 NXST exact execution price
-- exact final CVR per-share distributions
-- NXST borrow fee/dividend carry
-- hedge-adjusted realized IRR와 max adverse excursion
+자료 한계: 인계된 원문·기존 분석·조사 메모에 근거했다. 일부 공시는 요약만 확보됐고 CVR 계약 전체와 정확한 분배 권리 수 및 거래기록은 미확인이다.
