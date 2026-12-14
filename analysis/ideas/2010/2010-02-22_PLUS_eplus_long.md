@@ -1,368 +1,183 @@
-# ePlus inc. (PLUS) — 2010-02-22 VIC Long
+# ePlus inc. (PLUS) — 2010-02-22 매수 아이디어
 
-> **Idea unit:** 2010-02-22 게시물 한 건만 분석한다. 같은 ticker의 다른 entity·다른 시점과 섞지 않는다.
-> **Research as-of:** 2026-09-09. SQL raw direction과 원문상 실제 direction, 사업결과와 투자수익을 분리한다.
+**판정:** 방향 교정·회계 해석·장기 사업논지 성공, 원래 투자기간의 가격성과 미검증. 작성자 paddy788.
 
----
+**아이디어 유형:** 저평가 해소형. 보조 유형은 금융자산 및 비소구 차입금의 회계 해석, 경기 회복과 현금 재투자를 통한 이익 증가다.
 
-## 0. Idea Snapshot
+## 1. 한눈에 보기
 
-| 항목 | 내용 |
-|---|---|
-| 회사 / Ticker | ePlus inc. / PLUS |
-| Idea ID | `1f6793f5-26f0-44b5-bcd6-7a2c70ffe1f1` |
-| 게시일 / 작성자 | 2010-02-22 / paddy788 |
-| 원 SQL 방향 | Short |
-| 원문 검증 방향 | **Long** |
-| 기준가격/valuation anchor | $16 |
-| 원 horizon | 수년 |
-| 최종 판정 | **방향교정·회계해석·장기 사업논지 성공, 원 horizon 가격성과 미검증** |
+**무엇을 샀나:** 2010년 2월 22일 미국 IT 장비 및 서비스 회사 ePlus의 보통주를 약 $16에 매수하는 제안이다. 같은 종목 기호의 Plus500과 무관하다. SQL 원방향 Short는 보존하지만 원문 첫 문장의 매수 권고와 상승 목표에 따라 실제 방향을 Long으로 교정한다.
 
-> **결론:** SQL은 Short지만 원문 첫 문장이 ePlus 매수를 권한다. $16 가격, cash $9.59/share, TBV $19.51, FY10 EPS 약 $2와 수년 내 $3 EPS/$30+를 제시했다. 핵심 edge는 database가 lease-backed non-recourse notes를 corporate debt로 잡아 EV를 $59m 과대계상한다는 회계 교정이다. 결과적으로 **방향교정·회계해석·장기 사업논지 성공, 원 horizon 가격성과 미검증**.
+**돈이 나오는 곳:** 시장이 장비 리스의 비소구 차입금을 일반 기업 차입금과 동일하게 계산해 기업가치를 과대평가한다고 보았다. 리스에 투입한 자본과 운전자본을 정확히 구분하면 현금 감소가 영업 손실이 아니라 수익성 높은 재투자일 수 있었다. 경기 회복과 낮은 가격에서의 자사주 매입이 주당 가치 증가를 뒷받침할 것으로 기대했다.
 
----
+**투자 논지**
 
-## 1. 회사는 정확히 무엇을 하는가
+1. 데이터베이스에 표시된 기업가치 $1.68억에서 비소구 차입금 $5,900만을 제외하면 $1.09억이라는 계산이었다. 표면 가격은 경제적 기업가치보다 약 54% 높았다.
+2. 2009년 3월 말부터 12월 말까지 순리스투자는 $3,430만에서 $6,620만으로 증가했다. 약 $2,500만의 현금 감소는 사업 손실보다 리스에 자본을 재투자한 결과라고 설명했다.
+3. IT 장비의 부가가치 재판매(VAR) 사업이 금융위기 이후 회복하고 있었다. 미처 공급받지 못한 주문 약 $2,000만과 이연매출 증가 약 $1,000만도 향후 이익의 근거였다.
+4. FY2010 4분기 EPS $0.50, 연간 조정 EPS 약 $2, 수년 내 EPS $3을 예상했다.
+5. 주당 현금 $9.59와 유형순자산 $19.51은 $16의 진입가격에 하방 방어력을 제공한다고 봤다.
+6. 내부자 지분 약 50%와 기존 자사주 매입 이력을 근거로 자본이 낭비되지 않을 것으로 기대했다. 수년 안에 주가 $30 이상을 예상했다.
 
-ePlus는 기업·공공기관의 서버·네트워크·보안·클라우드 장비를 설계·조달·구축하는 VAR/IT services와 장비 금융·리스를 결합한다. 현금엔진은 `product gross profit + service gross profit + lease spread·residual recovery - 인력·판관비 - 운전자본 - 세금·capex`다. 따라서 총매출보다 gross profit dollars, service mix, 매출채권·재고 회전, lease credit와 recourse/non-recourse debt 구분이 중요하다.
+**제안 기간의 성과:** FY2010 실제 GAAP EPS는 $1.50, 영업권 손상을 제외한 EPS는 $1.79였다. FY2011 및 FY2012 EPS는 각각 $2.82와 $2.84로 회복됐다.[1][2] 분할 조정 월별 가격을 두 차례의 2대1 분할 이전 단위로 환산하면 2012년 11월 약 $37.60에 해당하는 참고가격이 나온다.[3][4] 목표 $30을 2012년 안에 달성했을 가능성이 높지만 정확한 일별 가격, 배당 조정 여부 및 청산일은 확보하지 못해 기존 판정을 유지한다.
 
-### Common equity까지의 현금 waterfall
+**기억할 교훈:** 금융부문을 보유한 산업회사는 채무의 계약상 소구권, 관련 자산의 수익 및 실제 주주투입 자본을 일관되게 평가한다. 현금이 감소했다는 사실만으로 현금창출력이 악화됐다고 판단하지 않는다.
 
-보고 EBITDA에서 restructuring·integration, maintenance/growth capex, 운전자본, pension/legacy cash, interest·tax를 차감한 뒤의 FCF가 주주가치다. 배수 비교 전에 회계상 debt의 recourse, 고객·지역 mix, 자본집약도와 희석을 같은 기준으로 맞춘다.
+## 2. 회사와 당시 상황
 
-### 매 분기 확인할 KPI
+### 회사 소개
 
-- Organic/local-currency growth와 price·volume·mix
-- Gross/segment margin과 route·customer unit economics
-- EBITDA→CFO→FCF conversion
-- Net debt, pension·legacy·regulatory cash claims
-- Share count, dividend·buyback과 acquisition ROIC
+ePlus는 중견기업의 서버, 라우터, 저장장치, 네트워크와 소프트웨어를 설계·조달·구축하는 기술사업과 같은 장비의 리스 및 금융사업을 운영했다. 자체 구매관리 소프트웨어도 보유했으며 특허 라이선스 수입이 간헐적으로 발생했다.
 
----
+원문에 따르면 기술사업은 약 30개 지역 사무소를 통해 고객에게 서비스를 제공했고 공급업체가 고객에게 직접 배송하는 방식으로 재고 부담을 낮췄다. 2009년 12월 분기 VAR 매출 약 $1.63억에 비해 분기 말 재고는 $1,160만이었다. 매출만 보지 않고 총이익과 매출채권 회수 및 재고에 묶인 자본을 평가해야 한다.
 
-## 2. 당시 상황과 시장이 가격에 넣은 것
+리스 사업에는 금융리스와 운용리스가 있었다. 고객으로부터 받는 임대료에서 차입비용을 뺀 금액과 만기 후 장비의 재판매·재임대 수익이 이익을 결정한다. 고객의 임대료를 담보로 금융기관에서 자금을 조달하는 비소구 차입은 해당 계약의 고객과 담보자산이 주된 상환재원이다. 회사의 진술 및 보증 위반이 없으면 회사 자체의 상환 의무는 제한된다는 내용이 FY2010 10-K에 확인된다.[5]
 
-SQL은 Short지만 원문 첫 문장이 ePlus 매수를 권한다. $16 가격, cash $9.59/share, TBV $19.51, FY10 EPS 약 $2와 수년 내 $3 EPS/$30+를 제시했다. 핵심 edge는 database가 lease-backed non-recourse notes를 corporate debt로 잡아 EV를 $59m 과대계상한다는 회계 교정이다.
+### 당시 상황
 
-### Reverse expectations
+**직전 흐름:** ePlus는 2008년 Nasdaq에 복귀한 뒤 금융위기로 IT 장비 수요가 둔화됐다. FY2009 4분기 매출은 28.3% 감소했고 연간 EPS는 $1.52였다. 이번 인계 메모에서는 FY2009 자료를 직접 다시 열지 않았으므로 해당 전년 실적은 FY2010 비교 공시와 함께 해석한다.
 
-시장은 $16에 원문이 기회로 본 요소의 실패·지연 가능성을 상당 부분 반영했다. 핵심은 좋은 회사/나쁜 회사라는 서술이 아니라 원문 기대와 가격에 내재된 기대 중 어느 쪽이 실제 KPI에 가까웠는지다.
+**사업 현황:** FY2010 상반기에는 고객의 IT 장비 구매 연기가 이어졌다. 이후 회사는 네 분기 연속 전분기 대비 매출이 증가했다고 설명했다. 게시 후 발표한 FY2010 전체 매출은 $6.843억으로 2% 감소했지만 4분기 매출은 $1.804억으로 34.5% 늘었다. 연간 순이익은 $1,270만, EPS는 $1.50이었다.[1] 이 수치는 당시 보고치다. 2012년 회계 재작성 이후의 순액 표시 매출과 혼용하지 않는다.
 
----
+원문은 장비 재판매 시장이 분산돼 있으며 CDW가 2007년 약 $70억의 차입 인수 거래로 비상장화됐고 Insight Enterprises가 후행 EBITDA 6.5배, 이익 18배에 거래됐다고 설명했다. 이번 메모에서는 두 경쟁사의 당시 가격과 배수를 독립 확인하지 못했다.
 
-## 3. 원문 투자논지 지도
+**재무와 자본:** 원문은 2009년 12월 기준 현금 $8,200만, 소구성 단기 운전자본 차입 $6,200만, 비소구 노트 약 $5,900만으로 기업가치를 계산했다. 다른 문단에 직접금융리스의 비소구 금융 $6,460만과 순투자 계산에 쓰인 $5,850만도 제시돼 있다. 계약잔액 및 장부 분류의 정확한 조정관계는 확인하지 못했다.
 
-### C1. raw Short가 아니라 Long — 교정 성공
+FY2010 결산 시 현금은 $8,510만으로 전년 $1억780만보다 감소했다. 비소구 노트는 $8,500만에서 $5,360만으로 감소했다. 자기자본은 $1억8,550만으로 주당 $22.83이었다.[1] 이는 영업권을 포함한 장부가이며 원문의 2009년 12월 유형순자산 $19.51과 직접 비교할 수 없다.
 
-**원문 주장**
+**경영진과 주요 주주:** 원문은 내부자가 50% 이상, CEO Phillip G. Norton이 약 26%, Hovde Capital이 15%의 지분을 보유했다고 설명했다. 정확한 게시일 지분율은 독립 검증하지 못했다. 회사는 FY2010에 약 37만8,000주를 평균 $16.18, 총 약 $610만에 매입했다.[1] 원문 기대가 실제 집행으로 일부 이어졌다는 근거다.
 
-I am recommending the purchase라고 명시했다.
+**업계와 외부 환경:** 금융위기 이후 IT 장비 구매 회복과 고객의 투자 재개가 사업 개선의 배경이었다. 회사 자체의 분기 매출 회복은 공시에서 확인되지만 시장지수 및 경쟁사의 동일 기간 실적은 확보하지 못했다.
 
-**경제적 메커니즘**
+## 3. 투자 아이디어
 
-I am recommending the purchase라고 명시했다.라는 기대가 $16→$30+ payoff를 통해 earnings·FCF 또는 valuation gap으로 전환되는 구조다.
+### 어떤 유형의 아이디어인가
 
-**T0 근거**
+회계에 표시된 부채의 법적 성격을 구분해 시장에서 잘못 평가된 기업을 찾는 저평가 해소형이다. 일반적인 재무 데이터베이스는 부채의 담보와 상환책임을 모두 파악하기 어렵다. 표면상 레버리지가 높아 보여도 차입금을 상환할 책임이 주로 리스 고객에 있다면 주주가 부담하는 위험은 일반 회사채와 다르다.
 
-$16→$30+ payoff
+여기에 IT 장비 수요 회복 및 금융자산 재투자라는 성장 요소가 더해졌다. 회사의 현금이 실제로 수익성이 높은 리스에 투입되고 경기 회복으로 기술사업 이익이 증가하면 낮은 가격에서 추가 이익 성장과 평가 정상화를 기대할 수 있다.
 
-**숨은 가정**
+### 왜 기회로 봤나
 
-ticker가 미국 ePlus다.
+작성자는 두 가지 오해를 지적했다. 비소구 노트를 일반 차입금으로 분류해 기업가치를 높게 계산한 것과, 리스에 자금을 추가 투입하면서 현금이 줄어든 현상을 단순 현금 소진으로 해석한 것이다. 이러한 오해가 해소되면 가격이 정상 이익과 자산가치보다 낮다는 것이 드러날 것으로 판단했다.
 
-**사전 반증조건**
+### 돈을 벌 논리
 
-원문이 하락 payoff를 목표로 하면 반증.
+기술사업의 고객 주문 회복으로 총이익이 증가하고 금융사업에서는 위기 중 높아진 리스 수익률을 활용할 수 있었다. 현금으로 비소구 차입을 줄이거나 새로운 리스를 취급하면 관련 자산의 순투자가 늘고 미래 금융이익이 증가할 수 있다. 이익으로 쌓인 자본을 저렴한 자사주나 수익성 높은 인수에 투입하면 주당가치가 커진다.
 
-**실제 결과**
+그러나 비소구 자산에서 발생한 총 리스수익을 이익에 모두 포함하면서 관련 차입금만 기업가치에서 제거하면 배수가 지나치게 낮아질 수 있다. 금융부문을 순자산과 자기자본 수익률로 평가하거나, 관련 자산·부채 및 이익을 함께 분리하는 것이 일관된 평가다.
 
-본문·valuation·촉매가 모두 Long이다.
+### 작성자의 계산
 
-**판정과 재사용 교훈**
+원문상 표면 기업가치는 시가총액 $1.29억 + 전체 차입금 $1.21억 - 현금 $8,200만 = $1.68억이다. 비소구 노트 $5,900만을 차감하면 $1.09억이다. 두 값의 차이는 조정 후 기업가치 대비 약 54.1%다. 이 계산은 원문을 재현한 것이며 실제 공정가치가 반드시 $1.09억이라는 뜻은 아니다.
 
-**교정 성공** — direction은 flag보다 action verb·payoff로 확정한다.
+순리스투자는 리스투자자산에서 관련 비소구 차입금을 뺀 금액이다. 2009년 3월 $1.193억 - $8,500만 = $3,430만에서 12월 $1.247억 - $5,850만 = $6,620만으로 늘었다는 원문 계산이다. 순증 $3,190만은 현금 감소 약 $2,500만보다 크며, 다른 현금흐름도 함께 발생했음을 뜻한다. 2009년 12월 10-Q를 이번 메모에서 확보하지 못해 해당 중간잔액 및 현금흐름 조정을 독립 검증하지 못했다.
 
-### C2. non-recourse debt가 EV를 $59m 과대계상 — 강한 성공
+$16에서 현금 $9.59를 단순 차감하고 EPS $2로 나누면 약 3.21배다. 유형순자산 $19.51 대비 주가는 약 0.82배다. 주당 $3 이익에 10배의 배수를 적용하면 $30이 된다. 목표가는 원문 진입가 대비 약 +87.5%이며, 현금의 영업 필요성과 향후 이익의 실현이 전제된다. 현금 이자수익이 EPS에 포함돼 있다면 현금만 가격에서 제거해서는 안 된다.
 
-**원문 주장**
+### 촉매
 
-lease notes를 corporate funded debt처럼 보면 안 된다.
+FY2010 4분기 실적 발표, 공급 지연 주문과 이연매출의 인식, 기술사업 회복, 금융부문의 높은 수익성, 자사주 매입 또는 특별배당이었다. 원문은 수년 내 $30 이상을 기대했지만 정확한 목표 날짜는 제시하지 않았다.
 
-**경제적 메커니즘**
+### 작성자가 인정한 위험
 
-lease notes를 corporate funded debt처럼 보면 안 된다.라는 기대가 $168m reported vs $109m adjusted EV를 통해 earnings·FCF 또는 valuation gap으로 전환되는 구조다.
+VAR 사업은 낮은 장비 마진과 경기민감성을 갖는다. 금융부문은 고객 신용 및 담보장비 잔존가치의 영향을 받는다. 비소구 금융에도 진술 및 보증 위반 시 회사의 상환책임이 생길 수 있다. 현금과 내부자 지분이 많다는 사실이 자본배분 성과를 보장하지 않는다.
 
-**T0 근거**
+### 글이 전제한 것
 
-$168m reported vs $109m adjusted EV
+위기 때 리스에 추가 투자한 자본이 차후 충분한 현금수익을 창출해야 했다. 공급 지연 주문이 취소되지 않고 매출 및 이익으로 전환되고, 장비사업의 마진도 유지돼야 했다. 경영진은 사업 유지를 위한 자금을 제외한 잉여현금을 합리적으로 배분해야 했다. 유형순자산의 하방 방어는 채권과 리스자산의 실제 회수 가능성에 의존했다.
 
-**숨은 가정**
+## 4. 투자 성과
 
-채권자가 corporate asset에 청구할 수 없다.
+### 기간별 수익률
 
-**사전 반증조건**
+SQL에 가격성과 행이 없고 일별 조정가격 및 실제 매매자료도 없다. 정확한 1개월·6개월·1년·3년·5년 수익률은 기존대로 미확인이다.
 
-representation/fraud recourse가 material하면 반증.
+인계 메모의 월별 분할 조정 가격은 2010년 1월 약 $3.65, 2011년 1월 약 $6, 2012년 11월 약 $9.40, 2014년 2월 약 $14, 2014년 12월 약 $18.68이다.[3] 2017년과 2021년 각각 2대1 분할이 발생했으므로 두 분할만 역산하면 2011년 1월 약 $24, 2012년 11월 약 $37.60, 2014년 2월 약 $56이 된다.[4] 원문 $16 대비 참고 상승률은 각각 약 +50%, +135%, +250%다. 그러나 정확한 1년·3년 종료가격이 아니며 배당 조정 방식이 확인되지 않아 확정 수익률로 사용하지 않는다.
 
-**실제 결과**
+### 최고점과 최저점
 
-법적·경제적 분류는 타당했다.
+보유기간의 정확한 일별 고가·저가와 최대낙폭은 확보하지 못했다. 월별 가격 자료에서 2012년 11월 환산가격이 $30을 넘었지만 최초 도달일과 실제 투자자의 매도는 확인하지 못했다.
 
-**판정과 재사용 교훈**
+### 목표 달성 여부
 
-**강한 성공** — EV debt는 recourse와 matched asset을 함께 감사한다.
+FY2010의 이익 전망은 미달했지만 FY2011~FY2012 EPS는 $3에 근접했고 가격자료도 수년 내 $30 이상이라는 목표에 부합할 가능성을 보여준다. 다만 일별 주가 및 매도 기록이 없으므로 기존의 정확한 목표 달성일·수익률 미검증 판정을 유지한다.
 
-### C3. cash 감소는 burn이 아니라 lease 투자 — 성공
+## 5. 실제로 벌어진 일
 
-**원문 주장**
+- 2010년 2월 22일: $16 매수 제안.
+- 2010년 6월: FY2010 4분기 매출 $1.804억(+34.5%), EPS $0.42 발표. 연간 EPS는 $1.50, $400만 영업권 손상을 제외한 EPS는 $1.79였다. 원문의 4분기 $0.50 및 연간 약 $2에 모두 미달했다.[1]
+- FY2010: 약 37만8,000주를 평균 $16.18에 매입했다. 4분기 매입은 약 21만7,000주, 평균 $16.39였다.[1]
+- 2011년 2월: FY2011 3분기 매출 $2.305억, 순이익 $750만, EPS $0.89를 발표했다. 전년 EPS $0.27에는 영업권 손상이 반영됐고 이를 제외하면 $0.54였다. 9개월 누적 EPS는 $2.41이었다.[6]
+- 2011년 1월 27일: Lawson Software의 특허 침해 배심 평결. 5월 23일 관련 제품의 영구 금지명령이 내려졌다.[7][2] 해당 소송은 원문의 특허 수익 논지와 관련되나 장기적으로 확정된 수익은 아니었다.
+- FY2011 및 FY2012: 순이익 각각 $2,370만, $2,340만, EPS $2.82 및 $2.84였다. 기존의 $3 목표는 이 두 해에는 넘지 못했다.[2]
+- 2012년: 제3자 소프트웨어 보증·유지보수·서비스 매출을 총액이 아닌 순액으로 표시하도록 재작성했다. 회사는 이 표시 변경이 세전이익과 순이익에는 영향을 주지 않았다고 설명했다. 과거 금융매출의 별도 오류도 수정했다. FY2010 보고 매출 $6.843억과 이후 재작성 수치 $5.506억을 혼용하지 않는다.[2]
+- 2012년 11월: Lawson 소송의 항소심이 일부 평결을 뒤집었고 손해배상 청구는 받아들이지 않았다. 2015년에는 특허청의 청구항 취소에 따라 금지명령과 관련 벌금이 무효화됐다.[8][9] 이 사건에 대한 일별 주가 반응은 확인하지 못했다.
+- 2017년 4월 및 2021년 12월: 두 차례의 2대1 주식분할.[4]
+- 2024년 2월: FY2024 3분기 매출이 18.4% 감소한 $5.091억을 기록한 뒤 장중 최대 약 28%, 종가 약 13% 주가 하락이 보도됐다.[10] 장기 성장에도 기술사업의 변동성이 남았음을 보여준다.
+- FY2025: 순매출 $20.688억, 순이익 $1.08억, EPS $4.05, 현금 $3.894억, 자기자본 $9.776억이었다. 금융사업 매출 $5,960만, 영업이익 $3,510만도 공개됐다.[11] 2010년과 두 차례 주식분할이 있으므로 EPS의 명목 숫자만으로 주당 성장률을 계산하지 않는다.
+- 2025년 6월 30일: 미국 금융사업을 PEAC Solutions에 매각했다. 해외 금융법인은 유지했다. 매각가격은 제공된 자료에 공개되지 않았다.[12] 원문 현금창출 논지의 한 축이었던 미국 리스사업의 구조가 변경됐다.
 
-$25m cash 감소는 lease book 확대로 설명된다.
+## 6. 왜 성공 또는 실패했나
 
-**경제적 메커니즘**
+**Long 방향 논지: 교정 성공.** 원문의 명시적 매수 권고와 $30 이상의 상승 목표에 따라 SQL Short를 실제 Long으로 교정한다.
 
-$25m cash 감소는 lease book 확대로 설명된다.라는 기대가 net lease investment $34.3m→$66.2m를 통해 earnings·FCF 또는 valuation gap으로 전환되는 구조다.
+**비소구 차입금에 따른 기업가치 오류 논지: 강한 성공.** 공시가 비소구 채무의 계약상 성격을 확인해 준다. 다만 금융자산 및 이익을 함께 조정하지 않고 부채만 제거하는 평가의 한계는 남는다. $5,900만의 게시 시점 정확한 잔액은 독립 확인하지 못했다.
 
-**T0 근거**
+**현금 감소가 리스투자라는 논지: 성공.** 원문의 순리스투자 계산은 추가 자본 투입의 메커니즘을 보여주며, 후속 공시에서 현금과 비소구 차입의 감소가 확인된다. 다만 해당 시점의 전체 현금흐름표 조정과 리스 투자수익률은 확인하지 못했다.
 
-net lease investment $34.3m→$66.2m
+**VAR 회복과 FY2010 EPS 약 $2 논지: 장기 성공, 단기 전망 미달.** 연간 GAAP $1.50, 조정 $1.79는 원문 전망보다 낮았다. FY2011~FY2012의 이익은 크게 회복했다. 이후 성장을 이유로 FY2010의 예측 오류를 없었던 것으로 처리하지 않는다.
 
-**숨은 가정**
+**유형순자산 $19.51 하방 논지: 성공.** 장기 자기자본 증가와 사업 생존은 기존 판정을 지지한다. 다만 게시일 유형순자산의 상세 조정 및 실제 청산가능액, 가격 하한은 확인하지 못했다.
 
-credit quality·spread·residual 회수가 양호하다.
+**내부자 지분과 주주환원 논지: 부분 성공.** FY2010 약 $610만의 자사주 매입이 실현됐다. 2010년 결산 유통주식 약 812만 주와 2025년 약 2,650만 주를 두 차례 분할의 영향을 반영해 비교하면 순주식수는 대략 18% 감소했다.[1][11] 그러나 전체 자본배분의 수익률 및 특별배당 전망은 검증하지 못했다.
 
-**사전 반증조건**
+## 7. 처음부터 다시 분석한다면
 
-loss rate·residual shortfall이 spread를 소진하면 반증.
+기술사업과 금융사업의 기업가치를 분리한다. 소구·비소구 계약별로 차입금, 관련 자산 및 고객 신용위험을 연결하고 실제 주주가 투자한 순자본의 수익률을 계산한다. 금융부문을 순자산 가치로 별도 평가하면 기술사업의 기업가치와 영업이익에 금융부문을 이중 반영하는 오류를 피할 수 있다.
 
-**실제 결과**
+현금흐름은 영업 손실과 운전자본 변화, 리스 신규 취급 및 회수, 금융차입의 상환을 구분한다. 리스에 현금을 투입했다고 해서 반드시 높은 수익률을 얻는 것은 아니므로 신용손실과 잔존가치, 자본비용을 차감한 실제 수익을 검증한다.
 
-financing은 수익엔진으로 존속했다.
+2010년 6월 실적 발표는 원문의 단기 EPS 전망을 처음 검증할 수 있는 중요한 시점이었다. 예상보다 낮은 EPS에도 투자할 이유가 있는지는 장기 이익전망을 새로 검증한 뒤 판단해야 했다. 2012년 회계 재작성은 순액 매출과 총액 매출을 구분할 필요를 보여줬으며 특허 관련 항소심은 일회성 법률수익을 반복 이익에 포함해서는 안 된다는 근거였다.
 
-**판정과 재사용 교훈**
+2025년 미국 금융사업 매각 이후에는 과거의 리스 재투자 논리를 그대로 적용할 수 없다. 처분대가와 남은 기술사업의 현금창출 및 자본배분을 별도로 평가해야 한다.
 
-**성공** — cash-flow 변동을 asset build와 operating loss로 분리한다.
+## 8. 비슷한 사례와 재사용할 교훈
 
-### C4. VAR 회복으로 FY10 EPS 약 $2 — 장기 성공
+기존 분석에 적힌 사례 없음.
 
-**원문 주장**
+금융자산을 포함한 기업에서는 비소구 채무를 관련 자산 및 수익과 함께 평가한다. 운전자본과 신규 금융투자의 변화를 현금 소진과 구분한다. 단기 예측의 실패와 장기 사업 성공을 분리하며, 분할 전후 가격과 EPS를 동일 기준으로 환산한다.
 
-Q4 $0.50로 연간 약 $2를 예상한다.
+## 9. 최종 판단
 
-**경제적 메커니즘**
+기존 방향 교정·회계 해석·장기 사업논지 성공, 원래 기간 가격성과 미검증 판정을 유지한다. 논지 8.5/10, 분석과정 9.0/10, 결과조정 8.5/10도 유지한다.
 
-Q4 $0.50로 연간 약 $2를 예상한다.라는 기대가 $20m open orders·$10m deferred revenue를 통해 earnings·FCF 또는 valuation gap으로 전환되는 구조다.
+검토 필요: FY2010 EPS 전망의 명확한 미달, 2012년 매출 재작성 및 Lawson 소송 결과를 기존 사업논지에 반영한다. 분할 조정 월별 가격은 $30 목표 실현 가능성을 높이지만 정확한 일별 가격과 배당을 확보하기 전에는 수익률을 확정하지 않는다.
 
-**T0 근거**
+## 근거 자료
 
-$20m open orders·$10m deferred revenue
+[1] FY2010 실적 — https://www.sec.gov/Archives/edgar/data/1022408/000102240810000026/pressrelease.htm
 
-**숨은 가정**
+[2] FY2012 10-K — https://www.sec.gov/Archives/edgar/data/1022408/000102240812000020/form10k.htm
 
-backlog가 gross profit과 cash로 전환된다.
+[3] 월별 가격 — https://www.digrin.com/stocks/detail/PLUS/price ; https://macrotrends.net/stocks/charts/PLUS/eplus-inc/stock-price-history
 
-**사전 반증조건**
+[4] 주식분할 — https://www.globenewswire.com/news-release/2017/04/03/953539/11809/en/ePlus-2-For-1-Share-Split-Now-Effective.html ; https://eplus.com/about-us/press-releases/details/2021/11/09/eplus-reports-second-quarter-and-first-half-financial-results-and-announces-2-for-1-stock-split
 
-orders 취소·margin compression이면 반증.
+[5] FY2010 10-K — https://www.sec.gov/Archives/edgar/data/0001022408/000102240810000024/form10k.htm
 
-**실제 결과**
+[6] FY2011 3분기 실적 — https://www.sec.gov/Archives/edgar/data/0001022408/000102240811000006/ex99-1.htm
 
-장기 technology earnings는 크게 성장했다.
+[7] FY2011 10-K — https://www.sec.gov/Archives/edgar/data/0001022408/000102240811000019/form10k.htm
 
-**판정과 재사용 교훈**
+[8] 2012 Lawson 항소 — https://law.justia.com/cases/federal/appellate-courts/cafc/11-1396/11-1396-2012-11-21.html
 
-**장기 성공** — 매출가시성을 gross margin과 conversion까지 연결한다.
+[9] 2015 Lawson 판결 — https://cafc.uscourts.gov/opinions-orders/13-1506.opinion.6-16-2015.1.pdf
 
-### C5. $19.51 TBV가 liquidation support — 성공
+[10] 2024년 실적과 가격 — https://www.nasdaq.com/articles/why-eplus-stock-plunged-28-on-wednesday
 
-**원문 주장**
+[11] FY2025 실적 — https://www.sec.gov/Archives/edgar/data/1022408/000102240825000026/ex99-1.htm
 
-price $16은 cash·WC·lease 중심 TBV 아래다.
+[12] 미국 금융사업 매각 — https://www.sec.gov/Archives/edgar/data/1022408/000102240825000049/form8-k.htm
 
-**경제적 메커니즘**
-
-price $16은 cash·WC·lease 중심 TBV 아래다.라는 기대가 cash $9.59/share·TBV $19.51를 통해 earnings·FCF 또는 valuation gap으로 전환되는 구조다.
-
-**T0 근거**
-
-cash $9.59/share·TBV $19.51
-
-**숨은 가정**
-
-asset haircut과 corporate cost가 제한적이다.
-
-**사전 반증조건**
-
-claim-adjusted TBV가 price 아래면 반증.
-
-**실제 결과**
-
-기업은 장기 equity를 키웠다.
-
-**판정과 재사용 교훈**
-
-**성공** — TBV를 asset별 recovery rate로 재작성한다.
-
-### C6. insider 50%가 capital return — 부분 성공
-
-**원문 주장**
-
-좋은 용처가 없으면 buyback/특별배당한다.
-
-**경제적 메커니즘**
-
-좋은 용처가 없으면 buyback/특별배당한다.라는 기대가 CEO 26%·insiders 50%+를 통해 earnings·FCF 또는 valuation gap으로 전환되는 구조다.
-
-**T0 근거**
-
-CEO 26%·insiders 50%+
-
-**숨은 가정**
-
-지배주주와 minority의 유동성·세금 선호가 같다.
-
-**사전 반증조건**
-
-현금유보·저수익 deal이면 반증.
-
-**실제 결과**
-
-장기 buyback은 있었으나 원 horizon payout은 미검증이다.
-
-**판정과 재사용 교훈**
-
-**부분 성공** — ownership은 actual allocation record로 검증한다.
-
----
-
-## 4. 당시 Valuation과 Payoff Structure
-
-표면 EV는 equity $129m+debt $121m-cash $82m=$168m이지만 non-recourse notes $59m을 제외한 economic EV는 $109m이다. $16에서 cash 제외 P/E는 약 3.2x, TBV 대비 0.82x다. Direct-finance lease $107.6m의 약 60%인 $64.6m이 non-recourse였고, net economic lease investment는 2009-03 $34.3m에서 2009-12 $66.2m으로 늘어 cash 약 $25m 감소를 설명했다.
-
-### 시나리오 구조
-
-| 시나리오 | 조건 | payoff 해석 |
-|---|---|---|
-| Bear | 핵심 falsifier가 조기에 발생 | Long의 손실·duration 확대 |
-| Base | 핵심 KPI가 원문 bridge의 절반 이상 달성 | valuation gap 일부 축소 |
-| Bull | earnings/FCF 개선과 multiple·capital return 동시 실현 | 방향교정·회계해석·장기 사업논지 성공, 원 horizon 가격성과 미검증와 비교할 상단 |
-
-### 핵심 수치 감사
-
-| 지표 | T0 | 기대 | 실제 | 판정 |
-|---|---|---|---|---|
-| Entry/cash | $16 / $9.59 | downside 지지 | 정확한 return 없음 | 미검증 |
-| TBV/share | $19.51 | liquidation 이하 | 장기 equity 성장 | 성공 |
-| reported/adjusted EV | $168m / $109m | debt 오류 해소 | 구조해석 유효 | 성공 |
-| FY10 EPS | 약 $2 | 수년 내 $3 | 장기 earning power 확대 | 장기 성공 |
-| Target | $30+ | 수년 | 달성일/IRR 미복원 | 미검증 |
-
----
-
-## 5. 실제로 무슨 일이 일어났는가 — 사후 타임라인
-
-| 날짜 | 사건 | 논지에 미친 의미 |
-|---|---|---|
-| 2009-03 | net lease investment $34.3m | cash 사용 시작 |
-| 2009-12 | net lease investment $66.2m | $25m cash decline 설명 |
-| 2010-02-22 | VIC Long | raw Short 교정 |
-| 2010-03 | FY10 close | 약 $2 EPS 기대 |
-| 2010s | VAR/services scale | 장기 thesis 확인 |
-| 2025 | financing 사업 재편 | 원 cash engine 변화 |
-
-### 실제 사업·자본구조
-
-Company는 VAR와 financing을 계속 확장해 장기 earnings·book value를 크게 키웠다. 원문의 debt taxonomy와 cash-flow 해석은 높은 재사용 가치가 있다. 그러나 SQL에 performance가 없어 $16→$30+의 실제 달성일·IRR을 이 데이터만으로 확정하지 않는다.
-
----
-
-## 6. 실제 투자결과 — 방향 교정과 가격 경로
-
-performance row가 없다. 따라서 장기 기업성공을 투자수익으로 대체하지 않고 1/3/5년 corrected return을 null로 유지한다.
-
-성과값은 SQL의 multiplier를 사용했다. Long은 `multiplier-1`, Short는 `1-multiplier`로 부호를 교정했다. Short 수익률은 borrow fee·배당·margin call·position resizing을 제외한 단순치이므로 실제 운용수익과 다를 수 있다.
-
----
-
-## 7. Claim별 사후 판정
-
-| Claim | 내용 | Weight | 판정 | 재사용 교훈 |
-|---|---|---:|---|---|
-| C1 | raw Short가 아니라 Long | 20% | 교정 성공 | direction은 flag보다 action verb·payoff로 확정한다. |
-| C2 | non-recourse debt가 EV를 $59m 과대계상 | 18% | 강한 성공 | EV debt는 recourse와 matched asset을 함께 감사한다. |
-| C3 | cash 감소는 burn이 아니라 lease 투자 | 18% | 성공 | cash-flow 변동을 asset build와 operating loss로 분리한다. |
-| C4 | VAR 회복으로 FY10 EPS 약 $2 | 16% | 장기 성공 | 매출가시성을 gross margin과 conversion까지 연결한다. |
-| C5 | $19.51 TBV가 liquidation support | 16% | 성공 | TBV를 asset별 recovery rate로 재작성한다. |
-| C6 | insider 50%가 capital return | 12% | 부분 성공 | ownership은 actual allocation record로 검증한다. |
-
-가중치는 100%이며, 방향·사업·valuation·catalyst·timing을 한 점수로 뭉개지 않고 별도로 판정했다.
-
----
-
-## 8. 무엇이 실제 수익 또는 손실을 만들었는가
-
-headline EV 오류가 해소되고 lease investment가 earnings로 회수되며 VAR gross profit이 회복되는 것이 driver였다. 반면 현금은 전부 excess가 아니라 lease·working-capital에 재투자되는 운영자산이었다.
-
-### Counterfactual
-
-원문 방향을 반대로 두었을 때가 아니라, 핵심 catalyst를 제거하고도 $16에서 충분한 expected return이 남았는지를 묻는다. 남지 않으면 cheapness보다 event timing에 의존한 아이디어였다.
-
----
-
-## 9. 분석 오류 유형과 최초 경고
-
-좋은 회계 교정 뒤에도 $3 EPS의 시간표와 buyback/특별배당을 base case로 묶었고, insider concentration이 minority-friendly payout을 보장한다고 보았다.
-
-### 최초 관찰 가능한 경고/반증
-
-lease credit loss·residual recovery와 gross profit/CFO가 악화되거나, 현금이 낮은 ROIC lease growth에 계속 묶이면 반증이었다.
-
----
-
-## 10. 재사용 가능한 교훈과 다음 분석 체크리스트
-
-1. **Entity·direction audit:** raw Short와 실제 Long을 원문 action/payoff로 확정한다.
-2. **Expectation bridge:** valuation 배수와 정상 margin을 수량·가격·원가·현금으로 연결한다.
-3. **Catalyst clock:** event 성공 여부와 target price/IRR 성공을 분리한다.
-4. **Security waterfall:** debt·pension·규제자본·분리비용을 common 앞에서 차감한다.
-5. **Path risk:** 1/2/3/5년 결과가 다르면 사후에 가장 좋은 시점만 고르지 않는다.
-
-### 다시 분석한다면
-
-- 원문 수치와 공시 actual을 같은 통화·회계기준으로 맞춘다.
-- 각 claim마다 분기 KPI, 날짜와 exit/cover rule을 둔다.
-- 매출 성장과 FCF/share 증가를 분리한다.
-- M&A·buyback은 발표가 아니라 실제 ROIC·net share count로 검증한다.
-
----
-
-## 11. 최종 Scorecard
-
-| 평가축 | 판정 |
-|---|---|
-| Direction / entity | raw Short → research Long |
-| Business thesis | 강한 성공 |
-| Valuation thesis | 미검증 |
-| Catalyst / timing | 방향교정·회계해석·장기 사업논지 성공, 원 horizon 가격성과 미검증 |
-| Thesis score | 8.5/10 |
-| Process score | 9.0/10 |
-| Outcome-adjusted score | 8.5/10 |
-
-### 한 문장 교훈
-
-> direction은 flag보다 action verb·payoff로 확정한다.
-
----
-
-## 12. Sources / Validation Notes
-
-1. VIC source SQL original — Value Investors Club / supplied SQL, 2010-02-22. 원문 description·catalyst·작성자·raw direction·valuation 수치의 기준
-2. [ePlus FY2009 Form 10-K](https://www.sec.gov/Archives/edgar/data/1022408/000102240809000017/form10k.htm) — SEC / ePlus, 2009-06-16. filing 정상화·2008-09-03 NASDAQ 재상장과 당시 balance sheet 검증
-3. [ePlus FY2010 Form 10-K](https://www.sec.gov/Archives/edgar/data/1022408/000102240810000024/form10k.htm) — SEC / ePlus, 2010-06. technology/financing segment와 recourse/non-recourse 구조 검증
-4. [ePlus FY2025 results](https://www.eplus.com/who-we-are/investor-relations/press-releases/2025/05/eplus-reports-fourth-quarter-and-fiscal-year-2025-financial-results) — ePlus, 2025-05-22. 장기 technology/services scale와 financing mix 검증
-
-### 데이터 품질
-
-- 원문·metadata: **A/B** — 첨부 SQL description/catalyst와 공개 VIC link를 우선했다.
-- 사업·공시: **A** — SEC 또는 회사 공식 보고서를 사용했다.
-- 가격성과: **B/C** — SQL row 부재; 임의 수익률을 만들지 않음.
-- 데이터 교정: ticker=PLUS, entity=ePlus inc., raw=Short, research=Long.
+자료 한계: 인계된 VIC 원문·기존 분석·리서치 메모에 한정했다. 공시 원문 전체를 별도로 대조하지 않았고 2009년 12월의 10-Q, 정확한 일별 주가, 실제 매매, 경쟁사 대비 성과 및 금융자산의 개별 투자수익률은 미확인이다.
